@@ -1,0 +1,45 @@
+=== RESUMEN DE VENTAS ===
+Filas analizadas: 3000
+Rango de fechas: 2025-08-01 a 2026-06-27
+Ingresos totales: $351,152,200 COP
+Unidades vendidas: 4,756
+Ingreso promedio por día con ventas: $1,060,883 COP
+
+=== TOP 5 PRODUCTOS POR INGRESOS ===
+                      ingresos  unidades
+producto                                
+Chaqueta impermeable  98935200       629
+Tenis running         81171000       595
+Jean clásico          46066400       551
+Mochila urbana        42510000       582
+Sandalias             38272600       656
+
+=== VENTAS POR CIUDAD ===
+              ingresos
+ciudad                
+Cali          73043600
+Turbo         72261300
+Medellín      70422800
+Bogotá        69247300
+Barranquilla  66177200
+
+=== MIX DE INGRESOS POR CANAL ===
+                ingresos  pct_del_total
+canal                                  
+online         183672800           52.3
+marketplace     85927800           24.5
+tienda_fisica   81551600           23.2
+
+=== INGRESOS POR MES ===
+mes
+2025-08    35936800
+2025-09    32576200
+2025-10    30453900
+2025-11    29912000
+2025-12    28350100
+2026-01    32423300
+2026-02    28327600
+2026-03    36548000
+2026-04    30683500
+2026-05    31975800
+2026-06    33965000

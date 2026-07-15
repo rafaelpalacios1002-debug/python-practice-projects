@@ -1,0 +1,3001 @@
+fecha,producto,categoria,cantidad,precio_unitario,descuento_pct,ciudad,canal
+2026-01-13,Tenis running,Calzado,1,145000,0,Turbo,tienda_fisica
+2026-02-04,Camiseta básica,Ropa,3,35000,0,Medellín,marketplace
+2026-03-03,Jean clásico,Ropa,1,89000,0,Medellín,tienda_fisica
+2025-11-23,Camiseta básica,Ropa,1,35000,0,Bogotá,tienda_fisica
+2026-05-13,Tenis running,Calzado,1,145000,0,Medellín,online
+2026-05-14,Tenis running,Calzado,1,145000,0,Bogotá,online
+2025-09-19,Jean clásico,Ropa,1,89000,0,Barranquilla,marketplace
+2026-01-08,Medias pack x3,Accesorios,1,18000,0,Cali,online
+2025-11-01,Sandalias,Calzado,1,62000,0,Barranquilla,online
+2026-03-18,Mochila urbana,Accesorios,2,78000,0,Turbo,marketplace
+2025-10-24,Gorra,Accesorios,1,28000,0,Medellín,tienda_fisica
+2026-05-13,Gorra,Accesorios,1,28000,0,Barranquilla,marketplace
+2025-09-05,Jean clásico,Ropa,3,89000,0,Medellín,tienda_fisica
+2026-01-06,Medias pack x3,Accesorios,1,18000,0,Cali,tienda_fisica
+2026-03-25,Gorra,Accesorios,1,28000,0,Medellín,online
+2025-12-26,Tenis running,Calzado,2,145000,0,Barranquilla,tienda_fisica
+2025-10-25,Medias pack x3,Accesorios,1,18000,0,Bogotá,marketplace
+2026-05-09,Mochila urbana,Accesorios,2,54600,30,Barranquilla,online
+2025-10-17,Jean clásico,Ropa,1,89000,0,Bogotá,tienda_fisica
+2026-04-06,Tenis running,Calzado,1,145000,0,Barranquilla,online
+2026-06-09,Gorra,Accesorios,4,25200,10,Turbo,tienda_fisica
+2026-03-22,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,marketplace
+2025-09-01,Sandalias,Calzado,1,62000,0,Bogotá,tienda_fisica
+2026-01-22,Camiseta básica,Ropa,1,35000,0,Turbo,tienda_fisica
+2026-02-03,Camiseta básica,Ropa,1,35000,0,Barranquilla,online
+2026-06-21,Mochila urbana,Accesorios,4,78000,0,Barranquilla,tienda_fisica
+2025-09-29,Medias pack x3,Accesorios,4,18000,0,Barranquilla,online
+2025-09-13,Tenis running,Calzado,1,145000,0,Cali,marketplace
+2025-10-22,Camiseta básica,Ropa,1,24500,30,Cali,online
+2026-05-06,Camiseta básica,Ropa,2,35000,0,Medellín,online
+2026-04-23,Gorra,Accesorios,3,28000,0,Bogotá,online
+2026-06-22,Sandalias,Calzado,2,55800,10,Bogotá,online
+2026-02-22,Sandalias,Calzado,1,62000,0,Medellín,tienda_fisica
+2025-12-22,Medias pack x3,Accesorios,1,16200,10,Cali,marketplace
+2026-01-26,Gorra,Accesorios,1,28000,0,Barranquilla,online
+2026-01-20,Sandalias,Calzado,1,43400,30,Turbo,tienda_fisica
+2026-04-03,Gorra,Accesorios,2,28000,0,Medellín,marketplace
+2025-11-11,Medias pack x3,Accesorios,3,18000,0,Cali,tienda_fisica
+2026-02-19,Medias pack x3,Accesorios,1,12600,30,Bogotá,online
+2025-10-05,Camiseta básica,Ropa,1,28000,20,Bogotá,marketplace
+2026-01-27,Tenis running,Calzado,1,145000,0,Medellín,tienda_fisica
+2026-04-27,Tenis running,Calzado,1,116000,20,Bogotá,tienda_fisica
+2025-12-07,Sandalias,Calzado,1,62000,0,Turbo,online
+2025-12-11,Chaqueta impermeable,Ropa,2,168000,0,Cali,marketplace
+2026-05-26,Chaqueta impermeable,Ropa,2,134400,20,Bogotá,online
+2026-04-26,Camiseta básica,Ropa,3,31500,10,Turbo,tienda_fisica
+2025-10-16,Tenis running,Calzado,1,145000,0,Medellín,tienda_fisica
+2026-01-14,Medias pack x3,Accesorios,2,18000,0,Turbo,tienda_fisica
+2025-12-06,Sandalias,Calzado,1,55800,10,Turbo,marketplace
+2026-05-15,Camiseta básica,Ropa,2,28000,20,Barranquilla,online
+2026-06-10,Sandalias,Calzado,2,62000,0,Turbo,marketplace
+2026-04-17,Sandalias,Calzado,2,49600,20,Cali,online
+2026-03-18,Tenis running,Calzado,1,145000,0,Cali,tienda_fisica
+2025-12-02,Chaqueta impermeable,Ropa,1,151200,10,Medellín,online
+2026-06-26,Gorra,Accesorios,1,22400,20,Barranquilla,online
+2025-09-18,Chaqueta impermeable,Ropa,3,168000,0,Bogotá,online
+2026-03-09,Chaqueta impermeable,Ropa,1,168000,0,Cali,tienda_fisica
+2026-02-04,Camiseta básica,Ropa,1,35000,0,Medellín,marketplace
+2026-01-17,Mochila urbana,Accesorios,1,78000,0,Bogotá,tienda_fisica
+2025-09-13,Mochila urbana,Accesorios,1,62400,20,Bogotá,online
+2025-10-06,Chaqueta impermeable,Ropa,2,151200,10,Cali,marketplace
+2025-10-16,Medias pack x3,Accesorios,2,18000,0,Medellín,online
+2026-03-06,Jean clásico,Ropa,1,89000,0,Medellín,online
+2025-09-12,Sandalias,Calzado,1,49600,20,Barranquilla,tienda_fisica
+2026-01-21,Chaqueta impermeable,Ropa,3,168000,0,Bogotá,tienda_fisica
+2026-04-27,Sandalias,Calzado,3,43400,30,Cali,tienda_fisica
+2025-11-01,Sandalias,Calzado,3,62000,0,Turbo,online
+2025-12-27,Medias pack x3,Accesorios,1,18000,0,Cali,tienda_fisica
+2025-12-07,Camiseta básica,Ropa,1,31500,10,Turbo,online
+2026-04-21,Medias pack x3,Accesorios,1,18000,0,Barranquilla,marketplace
+2026-05-07,Chaqueta impermeable,Ropa,4,168000,0,Bogotá,online
+2026-01-23,Sandalias,Calzado,2,55800,10,Bogotá,marketplace
+2026-01-25,Camiseta básica,Ropa,2,35000,0,Cali,marketplace
+2025-10-23,Camiseta básica,Ropa,1,28000,20,Turbo,online
+2026-06-03,Sandalias,Calzado,2,62000,0,Bogotá,online
+2025-12-16,Medias pack x3,Accesorios,1,18000,0,Cali,online
+2025-12-04,Camiseta básica,Ropa,4,35000,0,Cali,online
+2025-08-01,Gorra,Accesorios,1,28000,0,Turbo,online
+2025-12-06,Camiseta básica,Ropa,1,28000,20,Bogotá,marketplace
+2026-05-28,Camiseta básica,Ropa,1,35000,0,Bogotá,tienda_fisica
+2026-05-27,Tenis running,Calzado,2,130500,10,Turbo,marketplace
+2026-01-14,Medias pack x3,Accesorios,1,16200,10,Bogotá,tienda_fisica
+2026-04-20,Chaqueta impermeable,Ropa,2,134400,20,Bogotá,tienda_fisica
+2026-05-27,Sandalias,Calzado,1,62000,0,Cali,tienda_fisica
+2026-02-09,Medias pack x3,Accesorios,1,18000,0,Turbo,online
+2026-04-08,Mochila urbana,Accesorios,1,70200,10,Turbo,tienda_fisica
+2026-04-27,Jean clásico,Ropa,2,89000,0,Medellín,online
+2025-11-29,Sandalias,Calzado,1,62000,0,Barranquilla,marketplace
+2026-02-12,Jean clásico,Ropa,1,80100,10,Medellín,online
+2025-09-09,Tenis running,Calzado,1,130500,10,Cali,online
+2025-08-07,Medias pack x3,Accesorios,1,18000,0,Medellín,online
+2026-04-08,Mochila urbana,Accesorios,2,78000,0,Barranquilla,marketplace
+2025-09-30,Sandalias,Calzado,1,62000,0,Barranquilla,tienda_fisica
+2025-12-27,Medias pack x3,Accesorios,1,18000,0,Barranquilla,online
+2026-02-15,Sandalias,Calzado,3,43400,30,Medellín,tienda_fisica
+2025-10-12,Mochila urbana,Accesorios,4,78000,0,Turbo,online
+2025-09-27,Gorra,Accesorios,1,22400,20,Barranquilla,marketplace
+2025-08-13,Tenis running,Calzado,1,145000,0,Barranquilla,marketplace
+2026-01-02,Tenis running,Calzado,1,145000,0,Medellín,online
+2025-08-01,Gorra,Accesorios,2,22400,20,Medellín,online
+2025-08-07,Mochila urbana,Accesorios,1,78000,0,Barranquilla,tienda_fisica
+2026-02-01,Chaqueta impermeable,Ropa,2,134400,20,Cali,tienda_fisica
+2025-08-27,Mochila urbana,Accesorios,2,78000,0,Cali,marketplace
+2026-04-19,Gorra,Accesorios,1,28000,0,Barranquilla,tienda_fisica
+2026-06-20,Chaqueta impermeable,Ropa,3,117600,30,Turbo,online
+2025-09-11,Camiseta básica,Ropa,3,35000,0,Turbo,online
+2026-06-26,Mochila urbana,Accesorios,1,62400,20,Turbo,online
+2025-10-27,Medias pack x3,Accesorios,1,18000,0,Cali,online
+2026-02-24,Sandalias,Calzado,1,62000,0,Barranquilla,tienda_fisica
+2025-10-25,Tenis running,Calzado,1,145000,0,Barranquilla,online
+2026-03-20,Gorra,Accesorios,4,28000,0,Bogotá,online
+2025-12-03,Jean clásico,Ropa,1,89000,0,Cali,online
+2026-02-05,Mochila urbana,Accesorios,2,78000,0,Medellín,marketplace
+2026-02-13,Chaqueta impermeable,Ropa,2,168000,0,Cali,online
+2025-09-01,Medias pack x3,Accesorios,1,12600,30,Bogotá,online
+2025-09-17,Mochila urbana,Accesorios,3,78000,0,Barranquilla,marketplace
+2026-01-07,Camiseta básica,Ropa,1,35000,0,Barranquilla,marketplace
+2025-08-01,Jean clásico,Ropa,1,62300,30,Turbo,marketplace
+2026-03-18,Sandalias,Calzado,2,62000,0,Bogotá,tienda_fisica
+2026-03-23,Jean clásico,Ropa,1,89000,0,Bogotá,online
+2026-05-19,Camiseta básica,Ropa,2,35000,0,Bogotá,online
+2026-04-28,Chaqueta impermeable,Ropa,2,168000,0,Medellín,online
+2026-04-26,Sandalias,Calzado,1,62000,0,Turbo,tienda_fisica
+2025-08-06,Mochila urbana,Accesorios,4,78000,0,Cali,online
+2026-04-01,Sandalias,Calzado,1,62000,0,Barranquilla,online
+2025-08-29,Camiseta básica,Ropa,1,28000,20,Barranquilla,tienda_fisica
+2025-12-10,Sandalias,Calzado,2,43400,30,Bogotá,marketplace
+2025-08-18,Gorra,Accesorios,2,28000,0,Barranquilla,online
+2025-08-04,Mochila urbana,Accesorios,2,78000,0,Bogotá,marketplace
+2025-11-11,Mochila urbana,Accesorios,2,78000,0,Barranquilla,online
+2025-12-14,Mochila urbana,Accesorios,1,78000,0,Turbo,online
+2025-11-23,Medias pack x3,Accesorios,1,16200,10,Turbo,online
+2026-02-18,Camiseta básica,Ropa,1,24500,30,Bogotá,marketplace
+2025-08-27,Camiseta básica,Ropa,1,35000,0,Cali,tienda_fisica
+2025-09-10,Tenis running,Calzado,1,145000,0,Turbo,marketplace
+2025-08-17,Mochila urbana,Accesorios,2,78000,0,Cali,online
+2026-03-15,Tenis running,Calzado,1,145000,0,Medellín,online
+2026-03-04,Jean clásico,Ropa,1,80100,10,Barranquilla,online
+2026-01-06,Chaqueta impermeable,Ropa,1,151200,10,Bogotá,online
+2026-05-05,Medias pack x3,Accesorios,1,18000,0,Barranquilla,tienda_fisica
+2026-06-20,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,tienda_fisica
+2026-02-09,Camiseta básica,Ropa,1,28000,20,Medellín,online
+2025-11-08,Jean clásico,Ropa,3,89000,0,Cali,online
+2026-06-12,Camiseta básica,Ropa,1,31500,10,Cali,online
+2025-12-31,Camiseta básica,Ropa,2,35000,0,Medellín,tienda_fisica
+2025-11-28,Jean clásico,Ropa,1,62300,30,Barranquilla,online
+2026-03-09,Medias pack x3,Accesorios,1,18000,0,Medellín,online
+2025-10-17,Sandalias,Calzado,1,62000,0,Cali,tienda_fisica
+2026-04-20,Sandalias,Calzado,1,62000,0,Barranquilla,tienda_fisica
+2025-08-18,Medias pack x3,Accesorios,1,18000,0,Barranquilla,tienda_fisica
+2025-09-06,Mochila urbana,Accesorios,2,78000,0,Barranquilla,marketplace
+2026-03-17,Tenis running,Calzado,1,145000,0,Turbo,online
+2026-05-03,Jean clásico,Ropa,2,89000,0,Cali,online
+2026-02-07,Mochila urbana,Accesorios,2,78000,0,Bogotá,online
+2025-12-04,Sandalias,Calzado,1,49600,20,Turbo,online
+2026-01-15,Jean clásico,Ropa,1,62300,30,Turbo,online
+2025-09-21,Medias pack x3,Accesorios,4,18000,0,Barranquilla,online
+2026-03-18,Gorra,Accesorios,1,28000,0,Medellín,tienda_fisica
+2025-11-06,Sandalias,Calzado,3,62000,0,Bogotá,marketplace
+2026-06-05,Mochila urbana,Accesorios,2,70200,10,Medellín,tienda_fisica
+2026-06-23,Gorra,Accesorios,1,28000,0,Bogotá,tienda_fisica
+2025-11-13,Mochila urbana,Accesorios,1,70200,10,Bogotá,tienda_fisica
+2026-01-15,Chaqueta impermeable,Ropa,2,168000,0,Cali,tienda_fisica
+2025-11-13,Camiseta básica,Ropa,2,35000,0,Medellín,marketplace
+2025-09-21,Chaqueta impermeable,Ropa,2,168000,0,Turbo,tienda_fisica
+2025-10-23,Chaqueta impermeable,Ropa,2,168000,0,Cali,online
+2026-03-02,Camiseta básica,Ropa,1,35000,0,Cali,marketplace
+2026-03-02,Camiseta básica,Ropa,3,24500,30,Cali,online
+2026-02-17,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,marketplace
+2025-09-28,Jean clásico,Ropa,1,71200,20,Barranquilla,online
+2025-10-06,Camiseta básica,Ropa,1,35000,0,Barranquilla,tienda_fisica
+2026-05-21,Gorra,Accesorios,2,28000,0,Cali,online
+2025-10-22,Tenis running,Calzado,3,145000,0,Barranquilla,online
+2026-01-02,Tenis running,Calzado,2,145000,0,Barranquilla,online
+2025-08-28,Chaqueta impermeable,Ropa,1,151200,10,Bogotá,online
+2026-06-14,Chaqueta impermeable,Ropa,2,168000,0,Barranquilla,online
+2026-05-17,Sandalias,Calzado,1,43400,30,Bogotá,marketplace
+2026-01-31,Jean clásico,Ropa,1,62300,30,Bogotá,tienda_fisica
+2026-05-15,Camiseta básica,Ropa,2,35000,0,Barranquilla,marketplace
+2026-05-09,Mochila urbana,Accesorios,2,78000,0,Bogotá,marketplace
+2026-02-16,Gorra,Accesorios,1,28000,0,Medellín,tienda_fisica
+2026-06-13,Medias pack x3,Accesorios,1,18000,0,Turbo,marketplace
+2025-10-31,Medias pack x3,Accesorios,1,18000,0,Cali,marketplace
+2026-02-04,Jean clásico,Ropa,2,89000,0,Medellín,tienda_fisica
+2026-06-22,Tenis running,Calzado,1,130500,10,Turbo,tienda_fisica
+2025-08-28,Chaqueta impermeable,Ropa,2,151200,10,Medellín,tienda_fisica
+2026-06-11,Jean clásico,Ropa,1,62300,30,Barranquilla,online
+2025-10-24,Sandalias,Calzado,1,62000,0,Cali,online
+2026-01-13,Mochila urbana,Accesorios,3,78000,0,Cali,marketplace
+2025-11-15,Mochila urbana,Accesorios,2,78000,0,Cali,tienda_fisica
+2025-11-10,Tenis running,Calzado,1,145000,0,Cali,online
+2026-02-09,Tenis running,Calzado,2,145000,0,Turbo,tienda_fisica
+2026-06-22,Gorra,Accesorios,4,28000,0,Turbo,tienda_fisica
+2025-12-08,Chaqueta impermeable,Ropa,2,168000,0,Barranquilla,online
+2026-05-23,Tenis running,Calzado,1,130500,10,Barranquilla,online
+2025-10-30,Camiseta básica,Ropa,1,35000,0,Cali,online
+2025-08-01,Camiseta básica,Ropa,1,35000,0,Barranquilla,marketplace
+2026-04-20,Gorra,Accesorios,3,28000,0,Bogotá,tienda_fisica
+2025-08-12,Camiseta básica,Ropa,1,35000,0,Medellín,online
+2026-05-01,Sandalias,Calzado,1,62000,0,Bogotá,online
+2026-02-04,Medias pack x3,Accesorios,1,18000,0,Bogotá,online
+2026-03-19,Jean clásico,Ropa,1,89000,0,Cali,marketplace
+2025-12-14,Camiseta básica,Ropa,1,28000,20,Cali,marketplace
+2026-06-05,Medias pack x3,Accesorios,1,14400,20,Medellín,tienda_fisica
+2026-04-30,Camiseta básica,Ropa,1,35000,0,Medellín,tienda_fisica
+2025-08-07,Sandalias,Calzado,1,62000,0,Turbo,marketplace
+2026-06-10,Tenis running,Calzado,1,145000,0,Medellín,marketplace
+2026-05-03,Camiseta básica,Ropa,1,35000,0,Barranquilla,tienda_fisica
+2026-03-20,Tenis running,Calzado,1,145000,0,Bogotá,tienda_fisica
+2025-10-03,Gorra,Accesorios,3,19600,30,Cali,tienda_fisica
+2025-12-15,Chaqueta impermeable,Ropa,2,134400,20,Cali,online
+2026-06-25,Sandalias,Calzado,1,62000,0,Bogotá,online
+2025-11-29,Sandalias,Calzado,3,55800,10,Cali,online
+2026-02-16,Gorra,Accesorios,2,28000,0,Turbo,marketplace
+2026-03-30,Camiseta básica,Ropa,3,35000,0,Bogotá,online
+2025-11-17,Chaqueta impermeable,Ropa,2,168000,0,Bogotá,online
+2025-08-17,Camiseta básica,Ropa,1,35000,0,Bogotá,online
+2025-10-12,Camiseta básica,Ropa,1,35000,0,Medellín,tienda_fisica
+2025-08-24,Jean clásico,Ropa,3,80100,10,Bogotá,tienda_fisica
+2026-02-13,Jean clásico,Ropa,1,89000,0,Medellín,tienda_fisica
+2026-06-21,Jean clásico,Ropa,2,89000,0,Cali,marketplace
+2025-09-21,Tenis running,Calzado,1,130500,10,Bogotá,online
+2026-01-11,Gorra,Accesorios,1,28000,0,Cali,online
+2025-08-25,Gorra,Accesorios,3,25200,10,Turbo,marketplace
+2025-12-26,Camiseta básica,Ropa,2,35000,0,Turbo,tienda_fisica
+2026-01-25,Medias pack x3,Accesorios,2,18000,0,Bogotá,tienda_fisica
+2026-05-22,Mochila urbana,Accesorios,1,78000,0,Bogotá,online
+2025-08-28,Camiseta básica,Ropa,1,35000,0,Bogotá,marketplace
+2026-05-31,Gorra,Accesorios,4,28000,0,Turbo,online
+2025-12-24,Sandalias,Calzado,3,62000,0,Bogotá,tienda_fisica
+2026-06-22,Jean clásico,Ropa,1,62300,30,Turbo,tienda_fisica
+2026-06-18,Gorra,Accesorios,1,28000,0,Barranquilla,tienda_fisica
+2026-03-05,Camiseta básica,Ropa,1,35000,0,Barranquilla,online
+2026-02-11,Sandalias,Calzado,3,62000,0,Turbo,tienda_fisica
+2026-01-26,Gorra,Accesorios,1,22400,20,Barranquilla,online
+2025-10-26,Medias pack x3,Accesorios,1,16200,10,Turbo,online
+2025-10-04,Gorra,Accesorios,1,22400,20,Bogotá,online
+2025-12-15,Mochila urbana,Accesorios,2,62400,20,Turbo,online
+2025-10-19,Sandalias,Calzado,2,62000,0,Cali,online
+2025-11-29,Gorra,Accesorios,4,28000,0,Medellín,online
+2025-09-22,Sandalias,Calzado,1,43400,30,Cali,online
+2026-03-11,Mochila urbana,Accesorios,1,78000,0,Medellín,online
+2025-11-14,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,online
+2026-04-14,Mochila urbana,Accesorios,1,78000,0,Turbo,marketplace
+2025-08-03,Sandalias,Calzado,3,62000,0,Turbo,marketplace
+2025-11-26,Sandalias,Calzado,2,62000,0,Barranquilla,marketplace
+2026-01-08,Mochila urbana,Accesorios,2,78000,0,Barranquilla,online
+2026-02-21,Tenis running,Calzado,1,145000,0,Barranquilla,tienda_fisica
+2026-06-15,Chaqueta impermeable,Ropa,1,151200,10,Bogotá,online
+2025-08-06,Chaqueta impermeable,Ropa,2,134400,20,Medellín,tienda_fisica
+2025-12-07,Sandalias,Calzado,1,55800,10,Bogotá,online
+2025-09-21,Medias pack x3,Accesorios,1,16200,10,Turbo,tienda_fisica
+2026-06-24,Gorra,Accesorios,1,28000,0,Barranquilla,online
+2025-11-03,Chaqueta impermeable,Ropa,1,117600,30,Turbo,online
+2026-06-23,Camiseta básica,Ropa,1,35000,0,Medellín,tienda_fisica
+2025-09-08,Chaqueta impermeable,Ropa,3,168000,0,Cali,online
+2025-09-25,Sandalias,Calzado,1,62000,0,Turbo,online
+2026-02-17,Medias pack x3,Accesorios,1,18000,0,Medellín,online
+2026-03-29,Sandalias,Calzado,2,62000,0,Barranquilla,marketplace
+2025-12-29,Tenis running,Calzado,2,145000,0,Bogotá,online
+2026-02-09,Mochila urbana,Accesorios,4,70200,10,Barranquilla,tienda_fisica
+2025-12-22,Gorra,Accesorios,1,28000,0,Barranquilla,marketplace
+2026-03-08,Jean clásico,Ropa,2,89000,0,Cali,marketplace
+2025-08-30,Jean clásico,Ropa,2,71200,20,Bogotá,online
+2026-06-21,Camiseta básica,Ropa,2,35000,0,Medellín,online
+2025-12-07,Jean clásico,Ropa,1,71200,20,Bogotá,marketplace
+2026-01-25,Tenis running,Calzado,1,145000,0,Turbo,online
+2026-06-09,Jean clásico,Ropa,2,71200,20,Cali,online
+2026-04-11,Sandalias,Calzado,1,55800,10,Barranquilla,tienda_fisica
+2026-05-12,Jean clásico,Ropa,1,89000,0,Bogotá,marketplace
+2026-04-10,Camiseta básica,Ropa,1,28000,20,Barranquilla,online
+2026-04-13,Tenis running,Calzado,1,116000,20,Medellín,online
+2026-01-12,Medias pack x3,Accesorios,2,18000,0,Cali,marketplace
+2026-02-08,Chaqueta impermeable,Ropa,1,117600,30,Medellín,online
+2026-06-23,Gorra,Accesorios,2,28000,0,Turbo,tienda_fisica
+2026-01-17,Jean clásico,Ropa,1,89000,0,Bogotá,tienda_fisica
+2025-11-18,Chaqueta impermeable,Ropa,2,168000,0,Cali,online
+2026-03-31,Sandalias,Calzado,1,62000,0,Cali,tienda_fisica
+2025-12-27,Mochila urbana,Accesorios,1,78000,0,Cali,online
+2026-04-17,Gorra,Accesorios,4,25200,10,Medellín,online
+2025-11-07,Gorra,Accesorios,2,28000,0,Medellín,tienda_fisica
+2026-02-21,Chaqueta impermeable,Ropa,1,168000,0,Cali,tienda_fisica
+2025-08-04,Camiseta básica,Ropa,1,24500,30,Turbo,tienda_fisica
+2026-04-14,Chaqueta impermeable,Ropa,2,168000,0,Turbo,tienda_fisica
+2025-11-17,Camiseta básica,Ropa,2,35000,0,Bogotá,tienda_fisica
+2025-11-01,Camiseta básica,Ropa,1,35000,0,Medellín,online
+2025-10-11,Mochila urbana,Accesorios,1,78000,0,Cali,online
+2026-03-04,Camiseta básica,Ropa,1,35000,0,Turbo,tienda_fisica
+2026-04-12,Camiseta básica,Ropa,2,31500,10,Barranquilla,marketplace
+2026-03-17,Jean clásico,Ropa,1,89000,0,Turbo,online
+2026-04-01,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,online
+2025-10-17,Camiseta básica,Ropa,1,35000,0,Medellín,tienda_fisica
+2025-11-20,Jean clásico,Ropa,1,89000,0,Turbo,online
+2026-03-19,Tenis running,Calzado,3,145000,0,Bogotá,tienda_fisica
+2025-12-29,Medias pack x3,Accesorios,1,12600,30,Cali,tienda_fisica
+2025-08-17,Camiseta básica,Ropa,1,28000,20,Turbo,tienda_fisica
+2026-02-16,Mochila urbana,Accesorios,1,78000,0,Barranquilla,tienda_fisica
+2026-01-09,Gorra,Accesorios,3,25200,10,Barranquilla,online
+2025-10-14,Jean clásico,Ropa,1,89000,0,Barranquilla,marketplace
+2026-02-14,Medias pack x3,Accesorios,3,16200,10,Turbo,online
+2025-12-28,Mochila urbana,Accesorios,1,54600,30,Turbo,online
+2026-06-07,Camiseta básica,Ropa,2,35000,0,Cali,marketplace
+2025-12-05,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,marketplace
+2025-12-24,Camiseta básica,Ropa,1,35000,0,Bogotá,tienda_fisica
+2025-12-26,Tenis running,Calzado,2,116000,20,Turbo,online
+2025-12-19,Medias pack x3,Accesorios,1,18000,0,Turbo,marketplace
+2026-02-12,Sandalias,Calzado,2,55800,10,Bogotá,online
+2026-06-07,Camiseta básica,Ropa,2,35000,0,Bogotá,online
+2026-05-28,Camiseta básica,Ropa,2,35000,0,Medellín,online
+2025-09-02,Sandalias,Calzado,1,62000,0,Cali,online
+2026-04-02,Sandalias,Calzado,1,62000,0,Bogotá,online
+2026-02-02,Gorra,Accesorios,1,28000,0,Bogotá,online
+2025-08-23,Medias pack x3,Accesorios,1,18000,0,Barranquilla,tienda_fisica
+2025-10-19,Gorra,Accesorios,1,28000,0,Turbo,tienda_fisica
+2025-09-18,Camiseta básica,Ropa,1,28000,20,Turbo,marketplace
+2026-05-28,Sandalias,Calzado,1,55800,10,Barranquilla,tienda_fisica
+2026-03-17,Tenis running,Calzado,1,145000,0,Bogotá,online
+2026-02-10,Jean clásico,Ropa,1,89000,0,Cali,marketplace
+2026-04-07,Jean clásico,Ropa,3,89000,0,Medellín,tienda_fisica
+2025-12-10,Gorra,Accesorios,1,28000,0,Turbo,marketplace
+2025-11-02,Medias pack x3,Accesorios,2,18000,0,Bogotá,online
+2025-10-28,Camiseta básica,Ropa,3,24500,30,Medellín,tienda_fisica
+2025-08-25,Mochila urbana,Accesorios,2,70200,10,Barranquilla,tienda_fisica
+2025-09-21,Tenis running,Calzado,1,145000,0,Bogotá,online
+2026-05-29,Medias pack x3,Accesorios,2,18000,0,Cali,online
+2025-12-10,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,marketplace
+2025-12-01,Tenis running,Calzado,3,116000,20,Barranquilla,online
+2025-08-19,Tenis running,Calzado,3,145000,0,Turbo,online
+2025-10-11,Medias pack x3,Accesorios,4,12600,30,Barranquilla,tienda_fisica
+2026-06-18,Jean clásico,Ropa,1,89000,0,Bogotá,marketplace
+2025-09-29,Gorra,Accesorios,1,28000,0,Medellín,online
+2026-03-20,Tenis running,Calzado,1,145000,0,Barranquilla,marketplace
+2025-12-05,Tenis running,Calzado,1,145000,0,Cali,online
+2025-10-25,Mochila urbana,Accesorios,1,78000,0,Barranquilla,tienda_fisica
+2025-10-18,Camiseta básica,Ropa,2,31500,10,Bogotá,marketplace
+2025-12-25,Jean clásico,Ropa,1,89000,0,Cali,marketplace
+2025-12-12,Sandalias,Calzado,3,62000,0,Cali,marketplace
+2025-10-23,Camiseta básica,Ropa,2,24500,30,Bogotá,tienda_fisica
+2026-03-15,Gorra,Accesorios,1,28000,0,Turbo,online
+2025-11-04,Gorra,Accesorios,1,22400,20,Bogotá,online
+2026-05-20,Tenis running,Calzado,1,145000,0,Bogotá,online
+2025-11-09,Jean clásico,Ropa,2,71200,20,Barranquilla,online
+2025-10-29,Sandalias,Calzado,1,55800,10,Bogotá,online
+2025-11-12,Camiseta básica,Ropa,1,31500,10,Barranquilla,tienda_fisica
+2026-04-23,Gorra,Accesorios,1,22400,20,Barranquilla,tienda_fisica
+2025-08-08,Chaqueta impermeable,Ropa,3,168000,0,Cali,online
+2025-11-04,Gorra,Accesorios,1,25200,10,Turbo,tienda_fisica
+2026-01-30,Medias pack x3,Accesorios,4,18000,0,Cali,online
+2026-01-12,Chaqueta impermeable,Ropa,1,134400,20,Cali,tienda_fisica
+2026-04-11,Medias pack x3,Accesorios,1,18000,0,Turbo,online
+2025-08-11,Sandalias,Calzado,4,62000,0,Bogotá,online
+2025-09-22,Mochila urbana,Accesorios,1,62400,20,Medellín,tienda_fisica
+2025-09-19,Sandalias,Calzado,1,49600,20,Turbo,marketplace
+2026-04-25,Sandalias,Calzado,2,62000,0,Medellín,online
+2025-08-24,Mochila urbana,Accesorios,1,78000,0,Turbo,online
+2025-09-26,Jean clásico,Ropa,1,71200,20,Turbo,online
+2025-11-25,Tenis running,Calzado,2,145000,0,Barranquilla,online
+2025-08-10,Chaqueta impermeable,Ropa,2,168000,0,Turbo,tienda_fisica
+2026-02-19,Camiseta básica,Ropa,2,35000,0,Bogotá,online
+2026-03-12,Gorra,Accesorios,2,22400,20,Medellín,online
+2026-04-22,Tenis running,Calzado,4,101500,30,Bogotá,marketplace
+2026-06-20,Camiseta básica,Ropa,1,35000,0,Medellín,online
+2026-03-10,Sandalias,Calzado,1,62000,0,Bogotá,marketplace
+2026-02-20,Medias pack x3,Accesorios,2,14400,20,Medellín,tienda_fisica
+2026-06-25,Mochila urbana,Accesorios,3,78000,0,Turbo,tienda_fisica
+2026-06-15,Jean clásico,Ropa,1,89000,0,Barranquilla,online
+2025-08-21,Mochila urbana,Accesorios,1,78000,0,Bogotá,tienda_fisica
+2025-08-31,Mochila urbana,Accesorios,1,78000,0,Bogotá,marketplace
+2025-10-03,Tenis running,Calzado,3,116000,20,Turbo,online
+2025-12-19,Sandalias,Calzado,2,55800,10,Cali,marketplace
+2026-06-09,Sandalias,Calzado,2,62000,0,Cali,marketplace
+2026-05-08,Mochila urbana,Accesorios,2,78000,0,Cali,tienda_fisica
+2025-12-03,Gorra,Accesorios,1,28000,0,Barranquilla,marketplace
+2025-08-07,Gorra,Accesorios,1,19600,30,Cali,online
+2026-04-09,Mochila urbana,Accesorios,1,54600,30,Cali,tienda_fisica
+2025-08-12,Tenis running,Calzado,1,145000,0,Cali,marketplace
+2025-09-01,Chaqueta impermeable,Ropa,2,168000,0,Medellín,online
+2025-10-19,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,online
+2026-04-23,Jean clásico,Ropa,2,80100,10,Barranquilla,online
+2026-06-19,Tenis running,Calzado,1,145000,0,Barranquilla,tienda_fisica
+2026-04-12,Chaqueta impermeable,Ropa,4,168000,0,Barranquilla,online
+2026-06-15,Jean clásico,Ropa,1,89000,0,Barranquilla,online
+2026-01-28,Mochila urbana,Accesorios,1,78000,0,Turbo,marketplace
+2026-01-12,Camiseta básica,Ropa,2,28000,20,Barranquilla,marketplace
+2026-03-16,Mochila urbana,Accesorios,1,78000,0,Bogotá,marketplace
+2026-05-22,Chaqueta impermeable,Ropa,1,168000,0,Cali,online
+2026-06-08,Sandalias,Calzado,4,62000,0,Barranquilla,tienda_fisica
+2025-08-14,Camiseta básica,Ropa,1,28000,20,Cali,online
+2026-05-03,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,marketplace
+2026-03-26,Gorra,Accesorios,1,25200,10,Barranquilla,tienda_fisica
+2025-09-04,Sandalias,Calzado,1,62000,0,Barranquilla,online
+2025-11-05,Chaqueta impermeable,Ropa,1,168000,0,Turbo,online
+2026-04-29,Jean clásico,Ropa,1,89000,0,Medellín,online
+2026-04-20,Tenis running,Calzado,1,116000,20,Cali,marketplace
+2026-06-20,Tenis running,Calzado,1,116000,20,Bogotá,online
+2026-02-28,Tenis running,Calzado,1,145000,0,Medellín,online
+2026-05-19,Camiseta básica,Ropa,2,35000,0,Medellín,online
+2026-05-11,Camiseta básica,Ropa,3,35000,0,Medellín,tienda_fisica
+2025-08-16,Sandalias,Calzado,1,55800,10,Turbo,online
+2026-04-30,Tenis running,Calzado,1,145000,0,Medellín,online
+2025-10-20,Jean clásico,Ropa,1,89000,0,Turbo,marketplace
+2026-03-28,Chaqueta impermeable,Ropa,2,168000,0,Medellín,online
+2025-10-13,Sandalias,Calzado,1,62000,0,Cali,tienda_fisica
+2026-05-26,Jean clásico,Ropa,1,89000,0,Barranquilla,tienda_fisica
+2025-08-28,Sandalias,Calzado,3,62000,0,Medellín,marketplace
+2025-08-28,Sandalias,Calzado,1,62000,0,Turbo,online
+2026-01-09,Camiseta básica,Ropa,3,28000,20,Cali,marketplace
+2026-06-05,Mochila urbana,Accesorios,4,78000,0,Medellín,online
+2026-02-16,Sandalias,Calzado,1,62000,0,Barranquilla,tienda_fisica
+2025-12-03,Jean clásico,Ropa,1,89000,0,Bogotá,tienda_fisica
+2025-12-27,Chaqueta impermeable,Ropa,1,168000,0,Turbo,marketplace
+2026-01-19,Chaqueta impermeable,Ropa,2,117600,30,Barranquilla,online
+2026-05-11,Sandalias,Calzado,1,62000,0,Cali,online
+2026-03-12,Camiseta básica,Ropa,1,35000,0,Bogotá,online
+2025-10-06,Jean clásico,Ropa,1,89000,0,Bogotá,marketplace
+2026-03-28,Sandalias,Calzado,1,62000,0,Barranquilla,marketplace
+2026-06-19,Sandalias,Calzado,1,62000,0,Bogotá,online
+2026-03-20,Tenis running,Calzado,3,101500,30,Turbo,marketplace
+2026-05-28,Gorra,Accesorios,1,28000,0,Turbo,online
+2025-10-04,Jean clásico,Ropa,2,89000,0,Cali,marketplace
+2025-08-15,Tenis running,Calzado,1,145000,0,Medellín,online
+2025-11-27,Gorra,Accesorios,1,22400,20,Medellín,online
+2026-04-14,Mochila urbana,Accesorios,1,70200,10,Medellín,online
+2025-12-26,Tenis running,Calzado,2,145000,0,Cali,marketplace
+2026-03-26,Tenis running,Calzado,3,145000,0,Cali,online
+2026-02-28,Camiseta básica,Ropa,2,31500,10,Bogotá,marketplace
+2026-01-28,Jean clásico,Ropa,1,89000,0,Turbo,online
+2025-08-21,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,online
+2025-10-19,Chaqueta impermeable,Ropa,2,168000,0,Bogotá,online
+2026-05-19,Medias pack x3,Accesorios,2,18000,0,Barranquilla,online
+2025-08-01,Jean clásico,Ropa,2,80100,10,Cali,tienda_fisica
+2026-05-27,Camiseta básica,Ropa,4,31500,10,Medellín,online
+2025-11-16,Gorra,Accesorios,2,28000,0,Barranquilla,online
+2025-12-22,Jean clásico,Ropa,1,62300,30,Barranquilla,online
+2026-04-15,Medias pack x3,Accesorios,1,16200,10,Bogotá,marketplace
+2026-04-20,Tenis running,Calzado,1,145000,0,Turbo,online
+2025-10-29,Tenis running,Calzado,4,145000,0,Turbo,online
+2025-12-06,Camiseta básica,Ropa,1,35000,0,Medellín,online
+2026-06-22,Mochila urbana,Accesorios,1,70200,10,Barranquilla,marketplace
+2025-11-30,Sandalias,Calzado,1,55800,10,Bogotá,online
+2026-01-01,Tenis running,Calzado,3,145000,0,Turbo,online
+2026-01-18,Jean clásico,Ropa,1,80100,10,Bogotá,online
+2026-06-03,Medias pack x3,Accesorios,2,18000,0,Bogotá,tienda_fisica
+2025-12-27,Camiseta básica,Ropa,1,35000,0,Medellín,online
+2026-01-03,Sandalias,Calzado,1,62000,0,Medellín,online
+2026-01-14,Medias pack x3,Accesorios,1,18000,0,Bogotá,tienda_fisica
+2025-08-24,Camiseta básica,Ropa,1,24500,30,Barranquilla,tienda_fisica
+2026-01-17,Mochila urbana,Accesorios,1,78000,0,Barranquilla,marketplace
+2025-11-06,Gorra,Accesorios,1,22400,20,Cali,online
+2025-12-04,Jean clásico,Ropa,1,89000,0,Barranquilla,online
+2025-12-30,Gorra,Accesorios,1,28000,0,Bogotá,tienda_fisica
+2026-01-06,Gorra,Accesorios,1,28000,0,Cali,online
+2025-11-26,Gorra,Accesorios,1,22400,20,Cali,online
+2025-08-30,Camiseta básica,Ropa,1,28000,20,Barranquilla,tienda_fisica
+2025-11-19,Medias pack x3,Accesorios,1,16200,10,Cali,tienda_fisica
+2025-10-12,Sandalias,Calzado,1,62000,0,Barranquilla,tienda_fisica
+2025-08-21,Medias pack x3,Accesorios,1,18000,0,Cali,tienda_fisica
+2025-08-17,Chaqueta impermeable,Ropa,1,168000,0,Medellín,marketplace
+2026-01-21,Jean clásico,Ropa,1,80100,10,Bogotá,online
+2026-02-10,Mochila urbana,Accesorios,1,62400,20,Cali,online
+2026-03-29,Jean clásico,Ropa,1,89000,0,Barranquilla,online
+2026-02-22,Jean clásico,Ropa,2,89000,0,Cali,online
+2026-05-17,Chaqueta impermeable,Ropa,4,168000,0,Bogotá,online
+2026-01-23,Camiseta básica,Ropa,2,35000,0,Barranquilla,tienda_fisica
+2025-10-15,Gorra,Accesorios,1,19600,30,Cali,online
+2026-05-17,Medias pack x3,Accesorios,1,18000,0,Bogotá,online
+2026-05-08,Jean clásico,Ropa,1,71200,20,Medellín,online
+2026-04-29,Mochila urbana,Accesorios,2,78000,0,Barranquilla,online
+2026-05-05,Jean clásico,Ropa,2,71200,20,Turbo,tienda_fisica
+2026-02-25,Jean clásico,Ropa,2,89000,0,Turbo,tienda_fisica
+2026-06-17,Jean clásico,Ropa,1,80100,10,Turbo,online
+2025-11-07,Medias pack x3,Accesorios,2,18000,0,Turbo,tienda_fisica
+2026-02-24,Sandalias,Calzado,1,62000,0,Turbo,online
+2026-03-24,Mochila urbana,Accesorios,1,78000,0,Medellín,online
+2026-05-16,Jean clásico,Ropa,3,71200,20,Bogotá,online
+2026-01-22,Camiseta básica,Ropa,2,35000,0,Cali,online
+2026-04-08,Camiseta básica,Ropa,2,35000,0,Cali,online
+2026-06-05,Jean clásico,Ropa,1,71200,20,Bogotá,online
+2026-01-29,Sandalias,Calzado,2,62000,0,Turbo,marketplace
+2025-09-28,Camiseta básica,Ropa,1,35000,0,Cali,online
+2025-10-16,Mochila urbana,Accesorios,3,70200,10,Bogotá,online
+2026-05-03,Mochila urbana,Accesorios,3,78000,0,Cali,online
+2026-04-07,Medias pack x3,Accesorios,3,14400,20,Medellín,tienda_fisica
+2025-11-02,Chaqueta impermeable,Ropa,2,117600,30,Barranquilla,marketplace
+2025-11-26,Jean clásico,Ropa,1,89000,0,Cali,online
+2026-05-29,Camiseta básica,Ropa,1,28000,20,Barranquilla,online
+2026-05-23,Medias pack x3,Accesorios,1,18000,0,Medellín,online
+2026-05-24,Medias pack x3,Accesorios,1,18000,0,Barranquilla,tienda_fisica
+2026-06-20,Tenis running,Calzado,2,145000,0,Barranquilla,online
+2025-09-02,Mochila urbana,Accesorios,1,78000,0,Turbo,online
+2025-08-18,Jean clásico,Ropa,3,80100,10,Turbo,tienda_fisica
+2026-02-02,Mochila urbana,Accesorios,2,78000,0,Bogotá,tienda_fisica
+2026-01-03,Gorra,Accesorios,2,28000,0,Bogotá,online
+2026-05-09,Chaqueta impermeable,Ropa,1,151200,10,Cali,marketplace
+2026-04-15,Gorra,Accesorios,3,22400,20,Cali,online
+2025-10-09,Sandalias,Calzado,1,49600,20,Barranquilla,marketplace
+2026-03-17,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,tienda_fisica
+2025-10-13,Mochila urbana,Accesorios,2,78000,0,Turbo,online
+2025-09-07,Sandalias,Calzado,1,62000,0,Bogotá,online
+2026-05-25,Gorra,Accesorios,4,28000,0,Barranquilla,tienda_fisica
+2026-04-06,Gorra,Accesorios,3,28000,0,Cali,tienda_fisica
+2025-10-24,Mochila urbana,Accesorios,1,78000,0,Medellín,marketplace
+2026-03-18,Sandalias,Calzado,3,62000,0,Turbo,tienda_fisica
+2025-11-09,Sandalias,Calzado,2,43400,30,Turbo,tienda_fisica
+2025-09-10,Jean clásico,Ropa,2,71200,20,Cali,online
+2025-08-03,Sandalias,Calzado,1,62000,0,Medellín,online
+2025-08-15,Sandalias,Calzado,1,49600,20,Medellín,marketplace
+2026-02-24,Gorra,Accesorios,1,22400,20,Medellín,tienda_fisica
+2026-06-17,Gorra,Accesorios,2,19600,30,Barranquilla,online
+2026-03-26,Camiseta básica,Ropa,1,35000,0,Cali,tienda_fisica
+2026-03-01,Gorra,Accesorios,1,28000,0,Bogotá,online
+2026-04-29,Jean clásico,Ropa,1,89000,0,Cali,online
+2026-06-05,Gorra,Accesorios,1,28000,0,Barranquilla,tienda_fisica
+2026-01-06,Medias pack x3,Accesorios,1,18000,0,Turbo,online
+2025-10-07,Mochila urbana,Accesorios,1,78000,0,Cali,online
+2026-06-18,Sandalias,Calzado,1,43400,30,Medellín,online
+2025-10-02,Camiseta básica,Ropa,1,35000,0,Bogotá,online
+2026-06-07,Gorra,Accesorios,2,22400,20,Bogotá,tienda_fisica
+2026-01-27,Sandalias,Calzado,1,49600,20,Bogotá,online
+2026-02-16,Medias pack x3,Accesorios,1,16200,10,Medellín,tienda_fisica
+2025-08-08,Jean clásico,Ropa,2,71200,20,Cali,tienda_fisica
+2025-11-25,Chaqueta impermeable,Ropa,1,134400,20,Bogotá,tienda_fisica
+2025-12-07,Camiseta básica,Ropa,1,35000,0,Bogotá,online
+2025-11-13,Gorra,Accesorios,2,28000,0,Cali,marketplace
+2025-11-19,Tenis running,Calzado,1,101500,30,Cali,online
+2026-01-01,Mochila urbana,Accesorios,1,78000,0,Bogotá,online
+2026-01-11,Medias pack x3,Accesorios,1,18000,0,Bogotá,online
+2025-08-24,Medias pack x3,Accesorios,1,14400,20,Cali,tienda_fisica
+2025-09-27,Tenis running,Calzado,4,145000,0,Cali,online
+2026-04-15,Gorra,Accesorios,1,28000,0,Barranquilla,tienda_fisica
+2026-03-01,Gorra,Accesorios,2,25200,10,Barranquilla,online
+2025-08-17,Sandalias,Calzado,1,62000,0,Medellín,tienda_fisica
+2025-10-09,Sandalias,Calzado,1,55800,10,Medellín,tienda_fisica
+2026-01-10,Jean clásico,Ropa,3,89000,0,Barranquilla,online
+2026-04-27,Chaqueta impermeable,Ropa,1,168000,0,Turbo,online
+2026-06-21,Jean clásico,Ropa,1,71200,20,Medellín,online
+2025-11-19,Sandalias,Calzado,2,62000,0,Bogotá,tienda_fisica
+2025-12-14,Mochila urbana,Accesorios,1,78000,0,Turbo,tienda_fisica
+2026-02-25,Gorra,Accesorios,1,28000,0,Medellín,marketplace
+2026-05-06,Mochila urbana,Accesorios,1,70200,10,Cali,marketplace
+2026-03-05,Gorra,Accesorios,1,28000,0,Bogotá,marketplace
+2026-02-14,Chaqueta impermeable,Ropa,2,134400,20,Medellín,online
+2026-06-08,Mochila urbana,Accesorios,2,70200,10,Bogotá,online
+2025-09-29,Jean clásico,Ropa,2,80100,10,Medellín,marketplace
+2026-05-13,Gorra,Accesorios,2,28000,0,Cali,marketplace
+2026-05-23,Camiseta básica,Ropa,1,35000,0,Barranquilla,online
+2026-05-31,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,online
+2025-09-02,Chaqueta impermeable,Ropa,4,168000,0,Cali,tienda_fisica
+2026-06-18,Sandalias,Calzado,3,55800,10,Cali,marketplace
+2026-01-26,Medias pack x3,Accesorios,1,12600,30,Medellín,online
+2026-04-26,Sandalias,Calzado,1,49600,20,Bogotá,online
+2025-10-18,Medias pack x3,Accesorios,1,12600,30,Medellín,online
+2026-02-12,Gorra,Accesorios,2,22400,20,Medellín,marketplace
+2025-10-18,Mochila urbana,Accesorios,1,78000,0,Turbo,online
+2026-03-20,Jean clásico,Ropa,1,89000,0,Barranquilla,tienda_fisica
+2026-03-19,Medias pack x3,Accesorios,2,18000,0,Turbo,online
+2025-08-04,Tenis running,Calzado,1,145000,0,Bogotá,online
+2026-04-25,Gorra,Accesorios,2,28000,0,Turbo,online
+2025-08-01,Mochila urbana,Accesorios,1,78000,0,Turbo,online
+2026-01-13,Mochila urbana,Accesorios,1,62400,20,Medellín,marketplace
+2025-09-15,Sandalias,Calzado,1,43400,30,Cali,online
+2025-08-23,Medias pack x3,Accesorios,1,18000,0,Cali,marketplace
+2026-03-09,Mochila urbana,Accesorios,1,78000,0,Turbo,online
+2026-06-13,Sandalias,Calzado,4,49600,20,Turbo,online
+2025-09-02,Sandalias,Calzado,1,62000,0,Barranquilla,marketplace
+2026-02-18,Chaqueta impermeable,Ropa,1,134400,20,Medellín,tienda_fisica
+2026-05-31,Medias pack x3,Accesorios,3,16200,10,Barranquilla,marketplace
+2026-03-31,Tenis running,Calzado,3,145000,0,Barranquilla,online
+2026-04-20,Camiseta básica,Ropa,2,31500,10,Barranquilla,tienda_fisica
+2025-12-29,Gorra,Accesorios,2,25200,10,Medellín,tienda_fisica
+2025-11-22,Jean clásico,Ropa,1,89000,0,Barranquilla,tienda_fisica
+2025-11-19,Medias pack x3,Accesorios,1,16200,10,Cali,marketplace
+2025-08-29,Chaqueta impermeable,Ropa,2,168000,0,Barranquilla,tienda_fisica
+2026-06-17,Tenis running,Calzado,1,145000,0,Medellín,online
+2026-05-03,Mochila urbana,Accesorios,1,78000,0,Barranquilla,online
+2025-12-31,Chaqueta impermeable,Ropa,1,168000,0,Medellín,online
+2026-01-03,Sandalias,Calzado,3,49600,20,Turbo,online
+2026-01-04,Sandalias,Calzado,1,62000,0,Cali,marketplace
+2026-04-08,Tenis running,Calzado,1,116000,20,Bogotá,marketplace
+2026-05-12,Camiseta básica,Ropa,2,35000,0,Medellín,marketplace
+2026-05-17,Gorra,Accesorios,1,28000,0,Barranquilla,online
+2025-11-11,Sandalias,Calzado,2,62000,0,Barranquilla,marketplace
+2026-03-16,Sandalias,Calzado,3,62000,0,Barranquilla,tienda_fisica
+2025-08-26,Tenis running,Calzado,3,145000,0,Turbo,marketplace
+2025-11-01,Camiseta básica,Ropa,3,35000,0,Bogotá,marketplace
+2025-11-22,Mochila urbana,Accesorios,2,78000,0,Bogotá,online
+2025-11-14,Jean clásico,Ropa,1,89000,0,Medellín,tienda_fisica
+2026-03-01,Sandalias,Calzado,2,62000,0,Barranquilla,marketplace
+2025-10-19,Camiseta básica,Ropa,3,35000,0,Bogotá,marketplace
+2025-12-29,Sandalias,Calzado,3,55800,10,Turbo,online
+2026-01-06,Mochila urbana,Accesorios,1,62400,20,Bogotá,online
+2026-02-17,Camiseta básica,Ropa,1,35000,0,Cali,online
+2026-05-07,Jean clásico,Ropa,1,89000,0,Bogotá,marketplace
+2026-01-18,Chaqueta impermeable,Ropa,1,134400,20,Medellín,online
+2026-04-26,Jean clásico,Ropa,1,89000,0,Barranquilla,tienda_fisica
+2025-11-11,Medias pack x3,Accesorios,1,18000,0,Turbo,tienda_fisica
+2025-11-12,Tenis running,Calzado,1,130500,10,Bogotá,online
+2025-08-17,Jean clásico,Ropa,4,89000,0,Bogotá,online
+2025-08-26,Tenis running,Calzado,1,145000,0,Bogotá,online
+2026-02-03,Tenis running,Calzado,1,116000,20,Medellín,marketplace
+2025-09-18,Jean clásico,Ropa,2,89000,0,Barranquilla,tienda_fisica
+2025-08-18,Camiseta básica,Ropa,1,35000,0,Bogotá,marketplace
+2026-05-23,Gorra,Accesorios,1,25200,10,Bogotá,online
+2025-10-26,Jean clásico,Ropa,1,71200,20,Barranquilla,online
+2025-10-16,Mochila urbana,Accesorios,1,62400,20,Medellín,online
+2026-04-12,Mochila urbana,Accesorios,1,78000,0,Barranquilla,online
+2025-10-23,Camiseta básica,Ropa,1,35000,0,Bogotá,online
+2026-02-23,Sandalias,Calzado,4,49600,20,Turbo,online
+2025-09-18,Camiseta básica,Ropa,1,35000,0,Turbo,online
+2025-11-26,Jean clásico,Ropa,2,89000,0,Cali,tienda_fisica
+2026-03-06,Chaqueta impermeable,Ropa,2,168000,0,Turbo,tienda_fisica
+2025-09-13,Sandalias,Calzado,1,62000,0,Turbo,tienda_fisica
+2025-12-04,Jean clásico,Ropa,1,62300,30,Medellín,online
+2026-06-13,Tenis running,Calzado,2,145000,0,Barranquilla,online
+2025-08-06,Gorra,Accesorios,3,28000,0,Barranquilla,tienda_fisica
+2025-09-15,Sandalias,Calzado,1,62000,0,Bogotá,online
+2026-01-24,Tenis running,Calzado,1,101500,30,Cali,tienda_fisica
+2025-08-02,Medias pack x3,Accesorios,1,18000,0,Cali,tienda_fisica
+2026-06-05,Jean clásico,Ropa,1,89000,0,Cali,marketplace
+2025-09-17,Gorra,Accesorios,1,22400,20,Barranquilla,marketplace
+2025-10-09,Mochila urbana,Accesorios,2,54600,30,Medellín,marketplace
+2026-05-30,Tenis running,Calzado,1,116000,20,Turbo,online
+2026-05-31,Jean clásico,Ropa,1,80100,10,Cali,online
+2025-12-01,Sandalias,Calzado,1,62000,0,Barranquilla,tienda_fisica
+2026-02-17,Chaqueta impermeable,Ropa,2,151200,10,Cali,marketplace
+2026-02-24,Jean clásico,Ropa,1,80100,10,Cali,marketplace
+2026-01-04,Camiseta básica,Ropa,1,35000,0,Medellín,marketplace
+2026-03-03,Chaqueta impermeable,Ropa,2,168000,0,Cali,online
+2025-09-12,Gorra,Accesorios,1,28000,0,Medellín,online
+2026-01-19,Jean clásico,Ropa,4,89000,0,Barranquilla,marketplace
+2026-05-03,Sandalias,Calzado,1,55800,10,Medellín,marketplace
+2025-11-03,Chaqueta impermeable,Ropa,1,117600,30,Cali,online
+2025-11-23,Gorra,Accesorios,3,28000,0,Barranquilla,online
+2026-04-13,Gorra,Accesorios,4,28000,0,Turbo,online
+2025-10-23,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,tienda_fisica
+2025-12-04,Medias pack x3,Accesorios,1,16200,10,Cali,tienda_fisica
+2026-05-10,Chaqueta impermeable,Ropa,1,151200,10,Cali,marketplace
+2025-09-08,Gorra,Accesorios,1,19600,30,Cali,online
+2026-06-20,Chaqueta impermeable,Ropa,3,134400,20,Medellín,marketplace
+2026-04-10,Gorra,Accesorios,2,28000,0,Medellín,marketplace
+2026-03-18,Mochila urbana,Accesorios,2,62400,20,Turbo,marketplace
+2025-08-18,Gorra,Accesorios,1,28000,0,Cali,online
+2025-11-05,Camiseta básica,Ropa,4,35000,0,Turbo,online
+2026-06-18,Sandalias,Calzado,1,62000,0,Barranquilla,marketplace
+2025-09-13,Chaqueta impermeable,Ropa,1,117600,30,Cali,online
+2026-01-13,Tenis running,Calzado,2,145000,0,Medellín,online
+2025-10-11,Sandalias,Calzado,1,49600,20,Bogotá,online
+2026-04-24,Tenis running,Calzado,2,116000,20,Turbo,online
+2026-02-13,Gorra,Accesorios,4,28000,0,Cali,marketplace
+2025-11-10,Gorra,Accesorios,3,28000,0,Cali,online
+2026-02-18,Gorra,Accesorios,1,19600,30,Cali,tienda_fisica
+2025-11-13,Medias pack x3,Accesorios,1,18000,0,Bogotá,online
+2025-08-23,Tenis running,Calzado,1,145000,0,Turbo,marketplace
+2025-09-09,Mochila urbana,Accesorios,1,70200,10,Barranquilla,online
+2026-06-19,Jean clásico,Ropa,1,80100,10,Medellín,online
+2026-01-29,Gorra,Accesorios,1,28000,0,Medellín,tienda_fisica
+2026-06-05,Chaqueta impermeable,Ropa,2,151200,10,Cali,online
+2026-06-27,Tenis running,Calzado,4,145000,0,Medellín,marketplace
+2026-02-18,Gorra,Accesorios,1,28000,0,Cali,online
+2025-11-04,Tenis running,Calzado,1,145000,0,Cali,online
+2025-11-18,Gorra,Accesorios,2,19600,30,Medellín,tienda_fisica
+2026-05-21,Sandalias,Calzado,1,62000,0,Turbo,online
+2025-10-07,Tenis running,Calzado,1,116000,20,Bogotá,tienda_fisica
+2025-12-23,Camiseta básica,Ropa,2,28000,20,Barranquilla,online
+2025-10-07,Chaqueta impermeable,Ropa,2,168000,0,Medellín,online
+2026-06-08,Sandalias,Calzado,3,62000,0,Cali,tienda_fisica
+2026-02-01,Camiseta básica,Ropa,2,35000,0,Cali,online
+2025-08-02,Medias pack x3,Accesorios,2,18000,0,Cali,tienda_fisica
+2026-03-17,Camiseta básica,Ropa,1,28000,20,Medellín,marketplace
+2025-11-23,Mochila urbana,Accesorios,2,78000,0,Cali,online
+2025-11-20,Sandalias,Calzado,1,43400,30,Turbo,tienda_fisica
+2025-11-23,Tenis running,Calzado,1,145000,0,Barranquilla,online
+2025-09-02,Mochila urbana,Accesorios,2,78000,0,Barranquilla,marketplace
+2026-04-20,Chaqueta impermeable,Ropa,1,134400,20,Medellín,online
+2026-04-30,Gorra,Accesorios,2,28000,0,Barranquilla,online
+2026-03-09,Medias pack x3,Accesorios,4,14400,20,Turbo,marketplace
+2025-11-06,Gorra,Accesorios,2,28000,0,Bogotá,online
+2025-11-08,Jean clásico,Ropa,2,89000,0,Barranquilla,online
+2025-11-09,Mochila urbana,Accesorios,1,70200,10,Cali,tienda_fisica
+2026-06-10,Camiseta básica,Ropa,1,35000,0,Medellín,online
+2026-05-13,Gorra,Accesorios,2,28000,0,Cali,online
+2026-01-04,Jean clásico,Ropa,1,89000,0,Cali,marketplace
+2025-08-16,Medias pack x3,Accesorios,2,18000,0,Bogotá,online
+2026-03-30,Medias pack x3,Accesorios,4,14400,20,Cali,marketplace
+2025-10-05,Jean clásico,Ropa,1,89000,0,Barranquilla,online
+2026-01-29,Mochila urbana,Accesorios,2,54600,30,Bogotá,online
+2026-04-23,Chaqueta impermeable,Ropa,2,151200,10,Bogotá,marketplace
+2025-10-08,Tenis running,Calzado,1,145000,0,Turbo,marketplace
+2025-08-15,Camiseta básica,Ropa,2,24500,30,Medellín,marketplace
+2025-08-23,Sandalias,Calzado,3,62000,0,Medellín,online
+2026-01-21,Medias pack x3,Accesorios,1,18000,0,Bogotá,tienda_fisica
+2025-12-03,Sandalias,Calzado,3,62000,0,Medellín,tienda_fisica
+2026-05-30,Tenis running,Calzado,3,145000,0,Turbo,marketplace
+2025-09-04,Camiseta básica,Ropa,3,35000,0,Bogotá,marketplace
+2026-03-30,Tenis running,Calzado,1,145000,0,Barranquilla,tienda_fisica
+2025-12-01,Sandalias,Calzado,1,62000,0,Bogotá,tienda_fisica
+2025-12-03,Jean clásico,Ropa,3,89000,0,Medellín,tienda_fisica
+2026-03-27,Camiseta básica,Ropa,1,24500,30,Bogotá,tienda_fisica
+2026-05-12,Chaqueta impermeable,Ropa,1,168000,0,Medellín,marketplace
+2025-09-23,Jean clásico,Ropa,1,71200,20,Bogotá,online
+2025-09-24,Chaqueta impermeable,Ropa,3,168000,0,Medellín,tienda_fisica
+2026-04-15,Jean clásico,Ropa,2,80100,10,Turbo,online
+2026-03-23,Chaqueta impermeable,Ropa,2,168000,0,Bogotá,tienda_fisica
+2025-11-04,Medias pack x3,Accesorios,1,16200,10,Bogotá,marketplace
+2025-09-26,Jean clásico,Ropa,1,89000,0,Medellín,tienda_fisica
+2025-12-01,Jean clásico,Ropa,1,89000,0,Cali,online
+2025-10-15,Medias pack x3,Accesorios,2,12600,30,Bogotá,tienda_fisica
+2025-09-10,Jean clásico,Ropa,1,80100,10,Turbo,online
+2026-04-24,Chaqueta impermeable,Ropa,1,168000,0,Turbo,online
+2025-09-10,Camiseta básica,Ropa,2,31500,10,Medellín,online
+2026-03-09,Camiseta básica,Ropa,1,24500,30,Barranquilla,online
+2025-10-08,Mochila urbana,Accesorios,2,62400,20,Medellín,online
+2026-02-12,Jean clásico,Ropa,1,89000,0,Barranquilla,online
+2025-12-19,Sandalias,Calzado,1,62000,0,Cali,online
+2026-05-06,Gorra,Accesorios,3,28000,0,Bogotá,online
+2025-09-10,Tenis running,Calzado,1,116000,20,Cali,marketplace
+2026-06-18,Gorra,Accesorios,1,28000,0,Barranquilla,online
+2025-11-17,Camiseta básica,Ropa,2,35000,0,Barranquilla,tienda_fisica
+2025-11-17,Sandalias,Calzado,1,49600,20,Medellín,online
+2026-03-09,Jean clásico,Ropa,4,89000,0,Barranquilla,online
+2025-12-24,Chaqueta impermeable,Ropa,1,168000,0,Medellín,tienda_fisica
+2025-11-16,Mochila urbana,Accesorios,2,70200,10,Turbo,online
+2025-09-05,Jean clásico,Ropa,2,89000,0,Medellín,tienda_fisica
+2026-05-02,Camiseta básica,Ropa,1,35000,0,Turbo,tienda_fisica
+2026-04-10,Mochila urbana,Accesorios,3,78000,0,Medellín,online
+2026-01-03,Chaqueta impermeable,Ropa,1,151200,10,Barranquilla,tienda_fisica
+2026-03-24,Gorra,Accesorios,1,28000,0,Barranquilla,online
+2025-09-24,Sandalias,Calzado,2,55800,10,Cali,tienda_fisica
+2025-11-06,Jean clásico,Ropa,3,89000,0,Turbo,online
+2025-12-13,Tenis running,Calzado,1,145000,0,Medellín,marketplace
+2025-12-09,Jean clásico,Ropa,1,89000,0,Medellín,online
+2025-08-08,Mochila urbana,Accesorios,3,78000,0,Cali,online
+2026-05-05,Tenis running,Calzado,1,130500,10,Cali,online
+2026-02-04,Tenis running,Calzado,1,145000,0,Bogotá,online
+2025-12-25,Chaqueta impermeable,Ropa,3,168000,0,Bogotá,online
+2026-02-13,Gorra,Accesorios,1,22400,20,Cali,tienda_fisica
+2025-08-26,Jean clásico,Ropa,2,71200,20,Bogotá,online
+2025-08-16,Medias pack x3,Accesorios,1,18000,0,Barranquilla,marketplace
+2025-09-17,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,online
+2026-03-07,Medias pack x3,Accesorios,1,18000,0,Cali,online
+2026-03-16,Medias pack x3,Accesorios,1,18000,0,Medellín,tienda_fisica
+2026-04-18,Sandalias,Calzado,1,62000,0,Turbo,marketplace
+2025-09-26,Camiseta básica,Ropa,3,35000,0,Bogotá,online
+2026-04-19,Gorra,Accesorios,1,28000,0,Cali,marketplace
+2026-03-24,Tenis running,Calzado,1,145000,0,Cali,tienda_fisica
+2025-11-14,Mochila urbana,Accesorios,2,78000,0,Medellín,marketplace
+2026-04-04,Mochila urbana,Accesorios,1,78000,0,Turbo,tienda_fisica
+2026-06-26,Medias pack x3,Accesorios,2,18000,0,Bogotá,marketplace
+2026-06-06,Tenis running,Calzado,2,145000,0,Cali,tienda_fisica
+2026-02-05,Tenis running,Calzado,2,145000,0,Barranquilla,tienda_fisica
+2026-03-19,Sandalias,Calzado,3,62000,0,Bogotá,online
+2026-01-03,Gorra,Accesorios,1,19600,30,Barranquilla,tienda_fisica
+2025-10-24,Camiseta básica,Ropa,1,35000,0,Medellín,marketplace
+2026-02-08,Medias pack x3,Accesorios,2,18000,0,Bogotá,online
+2026-03-29,Sandalias,Calzado,1,55800,10,Cali,online
+2026-01-12,Camiseta básica,Ropa,1,35000,0,Medellín,online
+2025-10-22,Sandalias,Calzado,2,62000,0,Turbo,online
+2026-06-07,Medias pack x3,Accesorios,1,18000,0,Barranquilla,online
+2025-12-12,Sandalias,Calzado,1,62000,0,Barranquilla,online
+2025-10-10,Tenis running,Calzado,1,116000,20,Medellín,online
+2025-11-28,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,marketplace
+2025-12-08,Sandalias,Calzado,3,43400,30,Cali,marketplace
+2025-09-18,Camiseta básica,Ropa,1,28000,20,Medellín,online
+2025-09-06,Mochila urbana,Accesorios,2,78000,0,Bogotá,marketplace
+2025-09-07,Chaqueta impermeable,Ropa,2,134400,20,Turbo,tienda_fisica
+2026-03-17,Sandalias,Calzado,1,62000,0,Cali,online
+2026-03-12,Jean clásico,Ropa,1,89000,0,Barranquilla,online
+2025-12-09,Sandalias,Calzado,1,43400,30,Cali,tienda_fisica
+2025-08-30,Medias pack x3,Accesorios,1,18000,0,Medellín,marketplace
+2026-04-01,Gorra,Accesorios,2,25200,10,Bogotá,marketplace
+2026-01-14,Sandalias,Calzado,4,62000,0,Bogotá,marketplace
+2026-02-22,Tenis running,Calzado,3,145000,0,Cali,marketplace
+2026-04-11,Gorra,Accesorios,1,28000,0,Bogotá,online
+2025-09-27,Camiseta básica,Ropa,1,28000,20,Turbo,marketplace
+2026-06-27,Jean clásico,Ropa,1,89000,0,Cali,online
+2026-01-24,Chaqueta impermeable,Ropa,1,134400,20,Medellín,online
+2026-02-18,Gorra,Accesorios,1,28000,0,Cali,online
+2026-06-21,Sandalias,Calzado,2,43400,30,Bogotá,online
+2026-01-02,Mochila urbana,Accesorios,1,78000,0,Barranquilla,tienda_fisica
+2025-11-10,Camiseta básica,Ropa,1,35000,0,Turbo,online
+2025-08-15,Jean clásico,Ropa,2,71200,20,Medellín,online
+2025-08-03,Tenis running,Calzado,1,145000,0,Bogotá,tienda_fisica
+2025-08-13,Jean clásico,Ropa,1,89000,0,Bogotá,online
+2026-03-29,Gorra,Accesorios,1,28000,0,Cali,marketplace
+2026-04-03,Mochila urbana,Accesorios,1,54600,30,Cali,online
+2025-12-14,Jean clásico,Ropa,1,89000,0,Cali,online
+2026-01-16,Gorra,Accesorios,1,28000,0,Turbo,tienda_fisica
+2025-10-18,Chaqueta impermeable,Ropa,1,151200,10,Bogotá,online
+2025-09-06,Medias pack x3,Accesorios,1,18000,0,Bogotá,marketplace
+2026-03-28,Sandalias,Calzado,2,49600,20,Barranquilla,marketplace
+2025-10-10,Camiseta básica,Ropa,1,35000,0,Medellín,marketplace
+2025-12-02,Mochila urbana,Accesorios,1,78000,0,Cali,tienda_fisica
+2025-08-16,Sandalias,Calzado,2,62000,0,Cali,online
+2026-06-24,Medias pack x3,Accesorios,2,14400,20,Bogotá,online
+2025-12-12,Tenis running,Calzado,1,145000,0,Cali,online
+2026-02-20,Gorra,Accesorios,1,28000,0,Turbo,online
+2025-09-15,Mochila urbana,Accesorios,1,78000,0,Bogotá,online
+2026-06-19,Sandalias,Calzado,1,62000,0,Medellín,online
+2026-04-01,Mochila urbana,Accesorios,2,78000,0,Medellín,marketplace
+2026-03-12,Medias pack x3,Accesorios,1,14400,20,Turbo,online
+2026-03-19,Gorra,Accesorios,3,19600,30,Barranquilla,online
+2026-05-01,Medias pack x3,Accesorios,2,16200,10,Cali,tienda_fisica
+2025-09-23,Medias pack x3,Accesorios,1,12600,30,Bogotá,tienda_fisica
+2026-05-13,Tenis running,Calzado,1,130500,10,Medellín,online
+2025-09-05,Gorra,Accesorios,1,28000,0,Barranquilla,tienda_fisica
+2025-08-27,Camiseta básica,Ropa,1,31500,10,Bogotá,tienda_fisica
+2025-09-06,Gorra,Accesorios,1,28000,0,Barranquilla,online
+2025-12-01,Tenis running,Calzado,1,116000,20,Cali,online
+2025-10-03,Sandalias,Calzado,1,62000,0,Medellín,online
+2026-02-14,Medias pack x3,Accesorios,1,18000,0,Cali,marketplace
+2026-02-18,Sandalias,Calzado,2,62000,0,Bogotá,marketplace
+2025-09-24,Gorra,Accesorios,2,28000,0,Turbo,marketplace
+2025-10-16,Gorra,Accesorios,1,25200,10,Cali,online
+2026-03-03,Camiseta básica,Ropa,2,28000,20,Turbo,online
+2025-08-06,Mochila urbana,Accesorios,2,62400,20,Cali,online
+2026-01-10,Mochila urbana,Accesorios,3,78000,0,Turbo,online
+2026-02-18,Chaqueta impermeable,Ropa,1,117600,30,Medellín,marketplace
+2026-06-22,Sandalias,Calzado,2,62000,0,Medellín,online
+2025-10-17,Mochila urbana,Accesorios,1,70200,10,Barranquilla,marketplace
+2026-01-05,Tenis running,Calzado,1,130500,10,Medellín,online
+2025-10-28,Gorra,Accesorios,3,28000,0,Turbo,tienda_fisica
+2026-05-08,Medias pack x3,Accesorios,3,18000,0,Barranquilla,online
+2026-01-22,Gorra,Accesorios,1,28000,0,Cali,tienda_fisica
+2025-08-14,Sandalias,Calzado,1,62000,0,Barranquilla,tienda_fisica
+2025-11-10,Medias pack x3,Accesorios,2,18000,0,Barranquilla,marketplace
+2026-01-06,Medias pack x3,Accesorios,1,18000,0,Cali,online
+2026-05-21,Jean clásico,Ropa,1,62300,30,Turbo,tienda_fisica
+2026-04-05,Medias pack x3,Accesorios,1,14400,20,Bogotá,online
+2025-11-15,Gorra,Accesorios,1,19600,30,Medellín,tienda_fisica
+2026-03-25,Chaqueta impermeable,Ropa,1,168000,0,Medellín,online
+2026-04-26,Mochila urbana,Accesorios,2,70200,10,Cali,tienda_fisica
+2025-11-22,Camiseta básica,Ropa,1,28000,20,Barranquilla,online
+2026-02-11,Jean clásico,Ropa,3,89000,0,Cali,online
+2026-04-21,Tenis running,Calzado,1,130500,10,Medellín,online
+2026-06-06,Chaqueta impermeable,Ropa,4,168000,0,Bogotá,online
+2025-08-09,Jean clásico,Ropa,3,89000,0,Medellín,online
+2026-04-16,Camiseta básica,Ropa,3,28000,20,Bogotá,marketplace
+2025-10-19,Sandalias,Calzado,1,62000,0,Medellín,marketplace
+2025-10-09,Mochila urbana,Accesorios,2,78000,0,Bogotá,marketplace
+2025-08-28,Jean clásico,Ropa,2,71200,20,Bogotá,online
+2026-05-03,Mochila urbana,Accesorios,1,62400,20,Bogotá,online
+2025-11-12,Jean clásico,Ropa,2,80100,10,Bogotá,online
+2026-03-06,Camiseta básica,Ropa,1,35000,0,Medellín,tienda_fisica
+2026-05-14,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,online
+2026-02-26,Sandalias,Calzado,4,62000,0,Barranquilla,online
+2026-06-13,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,marketplace
+2025-09-13,Tenis running,Calzado,1,145000,0,Turbo,online
+2025-11-03,Chaqueta impermeable,Ropa,1,168000,0,Turbo,marketplace
+2026-03-31,Mochila urbana,Accesorios,1,78000,0,Turbo,online
+2026-04-14,Tenis running,Calzado,1,145000,0,Barranquilla,tienda_fisica
+2026-02-23,Jean clásico,Ropa,1,89000,0,Cali,marketplace
+2026-06-27,Tenis running,Calzado,1,116000,20,Turbo,tienda_fisica
+2025-08-22,Medias pack x3,Accesorios,1,18000,0,Barranquilla,marketplace
+2026-06-14,Mochila urbana,Accesorios,1,70200,10,Medellín,online
+2026-06-17,Gorra,Accesorios,2,28000,0,Cali,online
+2026-01-22,Tenis running,Calzado,1,145000,0,Bogotá,online
+2025-09-29,Tenis running,Calzado,3,116000,20,Medellín,online
+2026-04-03,Medias pack x3,Accesorios,1,18000,0,Medellín,online
+2026-05-09,Gorra,Accesorios,2,28000,0,Cali,online
+2026-02-15,Mochila urbana,Accesorios,1,62400,20,Medellín,online
+2026-06-18,Camiseta básica,Ropa,1,35000,0,Barranquilla,online
+2026-02-10,Camiseta básica,Ropa,1,35000,0,Bogotá,online
+2026-01-07,Sandalias,Calzado,1,62000,0,Medellín,tienda_fisica
+2025-10-13,Jean clásico,Ropa,2,89000,0,Bogotá,tienda_fisica
+2026-04-12,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,online
+2026-01-02,Camiseta básica,Ropa,1,35000,0,Medellín,tienda_fisica
+2026-01-15,Tenis running,Calzado,1,145000,0,Bogotá,online
+2026-06-08,Gorra,Accesorios,2,19600,30,Cali,tienda_fisica
+2026-03-11,Gorra,Accesorios,1,28000,0,Bogotá,marketplace
+2025-08-13,Tenis running,Calzado,1,116000,20,Cali,tienda_fisica
+2026-03-17,Camiseta básica,Ropa,2,35000,0,Turbo,tienda_fisica
+2026-03-20,Medias pack x3,Accesorios,3,18000,0,Cali,marketplace
+2026-04-19,Tenis running,Calzado,3,116000,20,Turbo,online
+2026-04-12,Tenis running,Calzado,2,145000,0,Medellín,tienda_fisica
+2026-02-02,Chaqueta impermeable,Ropa,2,168000,0,Barranquilla,marketplace
+2026-01-18,Medias pack x3,Accesorios,4,12600,30,Turbo,online
+2026-01-09,Chaqueta impermeable,Ropa,1,117600,30,Bogotá,tienda_fisica
+2026-05-24,Gorra,Accesorios,1,25200,10,Cali,online
+2025-10-21,Medias pack x3,Accesorios,4,14400,20,Medellín,marketplace
+2025-08-24,Tenis running,Calzado,1,145000,0,Barranquilla,online
+2026-05-28,Chaqueta impermeable,Ropa,2,168000,0,Turbo,online
+2025-09-22,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,marketplace
+2025-12-10,Jean clásico,Ropa,2,89000,0,Medellín,tienda_fisica
+2026-04-10,Mochila urbana,Accesorios,1,70200,10,Cali,online
+2025-11-14,Chaqueta impermeable,Ropa,2,151200,10,Cali,marketplace
+2026-06-26,Gorra,Accesorios,1,19600,30,Barranquilla,tienda_fisica
+2025-08-24,Tenis running,Calzado,2,145000,0,Turbo,online
+2026-01-28,Chaqueta impermeable,Ropa,3,168000,0,Turbo,tienda_fisica
+2026-03-16,Medias pack x3,Accesorios,1,18000,0,Medellín,online
+2026-03-26,Medias pack x3,Accesorios,3,18000,0,Cali,online
+2026-06-08,Tenis running,Calzado,4,145000,0,Medellín,online
+2026-04-14,Mochila urbana,Accesorios,1,78000,0,Bogotá,marketplace
+2025-11-23,Mochila urbana,Accesorios,1,78000,0,Bogotá,online
+2025-09-02,Chaqueta impermeable,Ropa,1,134400,20,Barranquilla,online
+2025-09-20,Chaqueta impermeable,Ropa,3,134400,20,Medellín,marketplace
+2025-11-27,Medias pack x3,Accesorios,1,18000,0,Bogotá,online
+2025-10-22,Jean clásico,Ropa,1,89000,0,Bogotá,online
+2026-03-29,Medias pack x3,Accesorios,1,18000,0,Cali,tienda_fisica
+2026-05-11,Medias pack x3,Accesorios,2,18000,0,Bogotá,online
+2025-09-18,Gorra,Accesorios,1,28000,0,Bogotá,marketplace
+2026-05-26,Mochila urbana,Accesorios,4,78000,0,Turbo,online
+2026-01-08,Camiseta básica,Ropa,1,35000,0,Cali,marketplace
+2026-06-19,Gorra,Accesorios,1,19600,30,Cali,marketplace
+2026-06-21,Sandalias,Calzado,1,49600,20,Bogotá,online
+2025-11-05,Sandalias,Calzado,1,43400,30,Bogotá,tienda_fisica
+2026-03-04,Camiseta básica,Ropa,1,35000,0,Turbo,tienda_fisica
+2025-11-30,Jean clásico,Ropa,2,62300,30,Bogotá,tienda_fisica
+2025-12-15,Camiseta básica,Ropa,4,35000,0,Cali,online
+2026-05-19,Camiseta básica,Ropa,1,35000,0,Turbo,online
+2025-08-07,Sandalias,Calzado,4,49600,20,Bogotá,tienda_fisica
+2025-11-16,Jean clásico,Ropa,1,71200,20,Turbo,online
+2026-02-13,Chaqueta impermeable,Ropa,4,168000,0,Turbo,marketplace
+2025-09-26,Mochila urbana,Accesorios,1,78000,0,Medellín,tienda_fisica
+2025-08-28,Chaqueta impermeable,Ropa,2,151200,10,Bogotá,online
+2026-02-04,Tenis running,Calzado,1,116000,20,Cali,online
+2025-10-23,Tenis running,Calzado,1,145000,0,Medellín,online
+2026-01-06,Jean clásico,Ropa,1,89000,0,Turbo,tienda_fisica
+2025-08-30,Sandalias,Calzado,1,62000,0,Medellín,online
+2026-01-30,Sandalias,Calzado,2,49600,20,Turbo,marketplace
+2026-03-08,Gorra,Accesorios,1,28000,0,Medellín,marketplace
+2026-04-15,Sandalias,Calzado,3,62000,0,Bogotá,online
+2025-09-05,Mochila urbana,Accesorios,1,78000,0,Medellín,online
+2025-09-10,Chaqueta impermeable,Ropa,2,168000,0,Barranquilla,online
+2025-10-19,Tenis running,Calzado,1,145000,0,Medellín,marketplace
+2025-10-24,Camiseta básica,Ropa,1,24500,30,Bogotá,tienda_fisica
+2025-12-24,Camiseta básica,Ropa,1,35000,0,Bogotá,marketplace
+2025-10-26,Sandalias,Calzado,2,62000,0,Barranquilla,tienda_fisica
+2025-12-01,Medias pack x3,Accesorios,1,18000,0,Barranquilla,tienda_fisica
+2025-11-10,Chaqueta impermeable,Ropa,1,151200,10,Cali,online
+2025-12-06,Mochila urbana,Accesorios,2,78000,0,Medellín,marketplace
+2026-03-02,Chaqueta impermeable,Ropa,1,168000,0,Medellín,online
+2025-12-13,Jean clásico,Ropa,1,80100,10,Cali,online
+2025-09-20,Medias pack x3,Accesorios,1,18000,0,Medellín,marketplace
+2025-10-04,Tenis running,Calzado,1,145000,0,Medellín,online
+2026-05-24,Camiseta básica,Ropa,2,31500,10,Medellín,tienda_fisica
+2026-01-12,Sandalias,Calzado,1,62000,0,Cali,online
+2025-10-27,Gorra,Accesorios,1,22400,20,Bogotá,marketplace
+2026-03-13,Tenis running,Calzado,1,145000,0,Barranquilla,online
+2026-06-23,Tenis running,Calzado,2,145000,0,Medellín,tienda_fisica
+2026-02-11,Jean clásico,Ropa,2,89000,0,Medellín,online
+2025-09-13,Mochila urbana,Accesorios,4,78000,0,Turbo,marketplace
+2026-06-26,Sandalias,Calzado,1,62000,0,Cali,online
+2026-02-08,Gorra,Accesorios,1,28000,0,Bogotá,online
+2026-04-15,Tenis running,Calzado,1,145000,0,Turbo,online
+2025-08-23,Mochila urbana,Accesorios,1,70200,10,Barranquilla,online
+2026-04-22,Medias pack x3,Accesorios,1,12600,30,Turbo,marketplace
+2026-05-06,Mochila urbana,Accesorios,1,62400,20,Medellín,online
+2026-04-05,Gorra,Accesorios,2,28000,0,Barranquilla,online
+2026-01-04,Medias pack x3,Accesorios,1,16200,10,Bogotá,online
+2026-03-10,Mochila urbana,Accesorios,2,70200,10,Cali,tienda_fisica
+2026-01-22,Gorra,Accesorios,1,28000,0,Turbo,online
+2025-11-26,Gorra,Accesorios,1,28000,0,Bogotá,marketplace
+2025-09-22,Gorra,Accesorios,1,22400,20,Medellín,online
+2026-01-21,Chaqueta impermeable,Ropa,3,168000,0,Barranquilla,online
+2026-01-08,Tenis running,Calzado,4,145000,0,Bogotá,online
+2025-12-22,Camiseta básica,Ropa,3,28000,20,Cali,tienda_fisica
+2025-10-28,Camiseta básica,Ropa,1,35000,0,Cali,tienda_fisica
+2025-09-27,Mochila urbana,Accesorios,1,78000,0,Turbo,online
+2025-08-11,Chaqueta impermeable,Ropa,1,168000,0,Medellín,online
+2025-09-28,Gorra,Accesorios,1,25200,10,Turbo,online
+2025-11-14,Camiseta básica,Ropa,1,35000,0,Bogotá,online
+2025-09-20,Sandalias,Calzado,2,49600,20,Bogotá,online
+2026-03-30,Gorra,Accesorios,1,28000,0,Turbo,tienda_fisica
+2026-04-19,Medias pack x3,Accesorios,1,18000,0,Cali,marketplace
+2026-02-02,Camiseta básica,Ropa,3,35000,0,Barranquilla,online
+2026-03-05,Sandalias,Calzado,1,62000,0,Medellín,online
+2025-12-16,Medias pack x3,Accesorios,2,18000,0,Medellín,tienda_fisica
+2026-02-11,Medias pack x3,Accesorios,1,18000,0,Turbo,marketplace
+2026-05-08,Chaqueta impermeable,Ropa,1,117600,30,Cali,marketplace
+2025-09-16,Mochila urbana,Accesorios,1,78000,0,Medellín,tienda_fisica
+2025-09-17,Jean clásico,Ropa,1,89000,0,Barranquilla,marketplace
+2025-12-27,Gorra,Accesorios,1,19600,30,Bogotá,tienda_fisica
+2026-04-19,Medias pack x3,Accesorios,1,18000,0,Turbo,online
+2025-11-21,Chaqueta impermeable,Ropa,1,168000,0,Turbo,online
+2025-12-24,Jean clásico,Ropa,2,80100,10,Medellín,online
+2026-04-30,Gorra,Accesorios,1,25200,10,Medellín,online
+2025-10-22,Chaqueta impermeable,Ropa,1,134400,20,Bogotá,marketplace
+2025-08-02,Tenis running,Calzado,4,145000,0,Turbo,marketplace
+2026-02-01,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,online
+2026-02-08,Camiseta básica,Ropa,1,35000,0,Cali,marketplace
+2025-08-22,Medias pack x3,Accesorios,1,14400,20,Turbo,online
+2025-09-04,Tenis running,Calzado,2,145000,0,Turbo,online
+2026-06-10,Tenis running,Calzado,2,116000,20,Cali,online
+2026-04-05,Jean clásico,Ropa,1,89000,0,Bogotá,online
+2026-03-15,Gorra,Accesorios,1,25200,10,Cali,marketplace
+2026-03-18,Tenis running,Calzado,2,130500,10,Medellín,tienda_fisica
+2026-06-10,Camiseta básica,Ropa,1,31500,10,Turbo,online
+2025-12-15,Jean clásico,Ropa,1,71200,20,Turbo,tienda_fisica
+2025-08-09,Sandalias,Calzado,1,49600,20,Barranquilla,online
+2025-11-02,Sandalias,Calzado,1,62000,0,Turbo,tienda_fisica
+2025-10-07,Gorra,Accesorios,1,22400,20,Medellín,tienda_fisica
+2025-08-26,Tenis running,Calzado,2,130500,10,Cali,tienda_fisica
+2025-11-13,Medias pack x3,Accesorios,2,12600,30,Turbo,tienda_fisica
+2025-08-31,Mochila urbana,Accesorios,1,78000,0,Turbo,marketplace
+2026-06-10,Tenis running,Calzado,1,145000,0,Barranquilla,marketplace
+2025-11-09,Sandalias,Calzado,1,55800,10,Turbo,online
+2025-10-08,Mochila urbana,Accesorios,1,78000,0,Bogotá,marketplace
+2026-02-05,Medias pack x3,Accesorios,1,18000,0,Medellín,online
+2026-02-22,Sandalias,Calzado,1,62000,0,Barranquilla,online
+2026-04-26,Tenis running,Calzado,1,145000,0,Turbo,online
+2025-11-10,Sandalias,Calzado,1,49600,20,Medellín,online
+2025-12-20,Gorra,Accesorios,2,28000,0,Barranquilla,online
+2026-01-09,Chaqueta impermeable,Ropa,2,134400,20,Cali,online
+2025-10-10,Tenis running,Calzado,2,145000,0,Medellín,marketplace
+2026-03-28,Chaqueta impermeable,Ropa,2,151200,10,Barranquilla,online
+2025-09-21,Tenis running,Calzado,1,145000,0,Bogotá,online
+2025-11-22,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,online
+2025-10-22,Medias pack x3,Accesorios,1,18000,0,Turbo,marketplace
+2025-09-20,Camiseta básica,Ropa,4,28000,20,Barranquilla,tienda_fisica
+2026-06-27,Jean clásico,Ropa,1,89000,0,Cali,online
+2026-05-21,Tenis running,Calzado,2,145000,0,Barranquilla,tienda_fisica
+2026-06-26,Tenis running,Calzado,2,145000,0,Turbo,tienda_fisica
+2025-08-31,Camiseta básica,Ropa,1,35000,0,Cali,online
+2025-09-14,Mochila urbana,Accesorios,1,78000,0,Cali,marketplace
+2025-11-23,Gorra,Accesorios,1,22400,20,Barranquilla,tienda_fisica
+2025-11-23,Camiseta básica,Ropa,1,31500,10,Barranquilla,marketplace
+2025-08-12,Sandalias,Calzado,1,62000,0,Barranquilla,marketplace
+2026-05-01,Chaqueta impermeable,Ropa,1,168000,0,Turbo,marketplace
+2026-03-12,Medias pack x3,Accesorios,1,14400,20,Barranquilla,online
+2025-08-26,Sandalias,Calzado,1,62000,0,Bogotá,tienda_fisica
+2025-09-10,Gorra,Accesorios,3,28000,0,Medellín,tienda_fisica
+2025-12-11,Medias pack x3,Accesorios,2,14400,20,Barranquilla,online
+2026-01-01,Chaqueta impermeable,Ropa,2,151200,10,Bogotá,online
+2026-06-26,Chaqueta impermeable,Ropa,2,151200,10,Medellín,marketplace
+2026-03-15,Gorra,Accesorios,1,28000,0,Medellín,online
+2025-08-25,Jean clásico,Ropa,1,80100,10,Cali,online
+2025-09-29,Jean clásico,Ropa,2,89000,0,Cali,tienda_fisica
+2026-02-05,Tenis running,Calzado,2,145000,0,Barranquilla,tienda_fisica
+2025-09-30,Medias pack x3,Accesorios,1,12600,30,Barranquilla,tienda_fisica
+2026-03-11,Sandalias,Calzado,1,62000,0,Barranquilla,marketplace
+2026-02-18,Mochila urbana,Accesorios,2,78000,0,Barranquilla,online
+2025-11-12,Tenis running,Calzado,1,130500,10,Cali,online
+2025-10-18,Tenis running,Calzado,1,101500,30,Bogotá,tienda_fisica
+2026-05-15,Camiseta básica,Ropa,1,35000,0,Barranquilla,online
+2026-05-28,Medias pack x3,Accesorios,2,18000,0,Medellín,marketplace
+2026-01-02,Camiseta básica,Ropa,2,35000,0,Barranquilla,tienda_fisica
+2025-08-09,Camiseta básica,Ropa,1,35000,0,Medellín,tienda_fisica
+2026-05-11,Sandalias,Calzado,2,62000,0,Cali,marketplace
+2026-03-14,Mochila urbana,Accesorios,1,78000,0,Medellín,tienda_fisica
+2026-05-06,Chaqueta impermeable,Ropa,1,168000,0,Medellín,tienda_fisica
+2026-03-08,Jean clásico,Ropa,1,89000,0,Cali,marketplace
+2025-12-27,Tenis running,Calzado,1,145000,0,Barranquilla,online
+2026-01-01,Mochila urbana,Accesorios,2,78000,0,Medellín,marketplace
+2026-01-22,Sandalias,Calzado,1,62000,0,Turbo,online
+2026-01-05,Gorra,Accesorios,1,22400,20,Turbo,online
+2026-06-01,Sandalias,Calzado,4,43400,30,Cali,online
+2025-10-09,Tenis running,Calzado,2,145000,0,Medellín,online
+2025-10-29,Gorra,Accesorios,1,28000,0,Bogotá,marketplace
+2026-03-25,Tenis running,Calzado,2,145000,0,Medellín,online
+2026-04-01,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,marketplace
+2026-03-06,Sandalias,Calzado,1,55800,10,Cali,marketplace
+2026-05-19,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,online
+2026-05-12,Medias pack x3,Accesorios,1,18000,0,Medellín,online
+2026-02-01,Mochila urbana,Accesorios,3,78000,0,Cali,online
+2026-06-04,Gorra,Accesorios,4,22400,20,Bogotá,online
+2025-10-27,Jean clásico,Ropa,1,89000,0,Bogotá,marketplace
+2026-01-20,Jean clásico,Ropa,1,89000,0,Turbo,online
+2026-01-16,Mochila urbana,Accesorios,1,78000,0,Barranquilla,tienda_fisica
+2026-03-11,Sandalias,Calzado,1,62000,0,Barranquilla,tienda_fisica
+2025-09-18,Sandalias,Calzado,1,62000,0,Turbo,tienda_fisica
+2026-03-25,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,marketplace
+2025-12-25,Sandalias,Calzado,4,62000,0,Medellín,tienda_fisica
+2026-05-30,Camiseta básica,Ropa,2,35000,0,Barranquilla,online
+2026-02-21,Tenis running,Calzado,3,145000,0,Cali,marketplace
+2025-10-22,Sandalias,Calzado,1,43400,30,Cali,marketplace
+2025-11-08,Mochila urbana,Accesorios,1,78000,0,Turbo,online
+2026-04-17,Jean clásico,Ropa,1,89000,0,Cali,online
+2026-03-09,Medias pack x3,Accesorios,1,18000,0,Turbo,online
+2025-09-26,Tenis running,Calzado,2,145000,0,Bogotá,online
+2025-10-09,Sandalias,Calzado,1,62000,0,Cali,marketplace
+2026-04-04,Camiseta básica,Ropa,2,35000,0,Medellín,online
+2026-03-17,Jean clásico,Ropa,1,89000,0,Barranquilla,marketplace
+2026-04-16,Jean clásico,Ropa,1,71200,20,Medellín,marketplace
+2025-11-30,Gorra,Accesorios,1,28000,0,Barranquilla,tienda_fisica
+2026-06-27,Camiseta básica,Ropa,1,35000,0,Barranquilla,online
+2025-11-22,Gorra,Accesorios,4,28000,0,Medellín,marketplace
+2026-04-08,Medias pack x3,Accesorios,4,14400,20,Turbo,marketplace
+2026-05-25,Gorra,Accesorios,1,28000,0,Cali,marketplace
+2026-06-14,Jean clásico,Ropa,1,89000,0,Medellín,marketplace
+2025-09-20,Chaqueta impermeable,Ropa,2,168000,0,Barranquilla,tienda_fisica
+2025-09-29,Medias pack x3,Accesorios,3,12600,30,Cali,tienda_fisica
+2026-06-07,Chaqueta impermeable,Ropa,2,168000,0,Medellín,marketplace
+2025-12-05,Gorra,Accesorios,1,28000,0,Cali,tienda_fisica
+2026-01-17,Mochila urbana,Accesorios,1,54600,30,Turbo,marketplace
+2026-05-17,Camiseta básica,Ropa,1,28000,20,Turbo,online
+2026-06-16,Medias pack x3,Accesorios,1,14400,20,Medellín,online
+2025-08-08,Tenis running,Calzado,1,116000,20,Medellín,online
+2025-08-16,Tenis running,Calzado,2,145000,0,Barranquilla,online
+2026-04-28,Gorra,Accesorios,2,28000,0,Medellín,online
+2026-03-13,Chaqueta impermeable,Ropa,4,168000,0,Barranquilla,online
+2026-05-13,Mochila urbana,Accesorios,3,78000,0,Cali,marketplace
+2025-08-27,Jean clásico,Ropa,1,71200,20,Barranquilla,tienda_fisica
+2026-01-15,Gorra,Accesorios,1,28000,0,Cali,tienda_fisica
+2026-05-25,Jean clásico,Ropa,3,89000,0,Bogotá,marketplace
+2025-10-01,Sandalias,Calzado,3,62000,0,Cali,online
+2025-08-01,Camiseta básica,Ropa,3,28000,20,Medellín,online
+2026-03-13,Gorra,Accesorios,4,28000,0,Bogotá,online
+2026-02-18,Tenis running,Calzado,2,145000,0,Cali,online
+2026-06-06,Tenis running,Calzado,1,116000,20,Bogotá,online
+2025-08-11,Jean clásico,Ropa,1,89000,0,Medellín,online
+2026-01-13,Jean clásico,Ropa,2,62300,30,Barranquilla,online
+2026-03-15,Jean clásico,Ropa,1,89000,0,Bogotá,online
+2025-11-15,Jean clásico,Ropa,3,89000,0,Barranquilla,tienda_fisica
+2025-10-04,Sandalias,Calzado,1,62000,0,Barranquilla,marketplace
+2025-09-29,Camiseta básica,Ropa,1,35000,0,Turbo,marketplace
+2026-01-25,Medias pack x3,Accesorios,1,16200,10,Bogotá,marketplace
+2025-09-04,Mochila urbana,Accesorios,1,78000,0,Medellín,online
+2026-03-12,Gorra,Accesorios,1,28000,0,Barranquilla,online
+2026-02-11,Jean clásico,Ropa,3,89000,0,Turbo,marketplace
+2026-03-07,Mochila urbana,Accesorios,1,78000,0,Bogotá,online
+2026-04-19,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,online
+2026-02-09,Jean clásico,Ropa,1,80100,10,Medellín,marketplace
+2025-10-19,Mochila urbana,Accesorios,1,78000,0,Cali,marketplace
+2026-03-28,Mochila urbana,Accesorios,3,62400,20,Turbo,marketplace
+2026-06-10,Tenis running,Calzado,1,145000,0,Turbo,tienda_fisica
+2026-02-28,Camiseta básica,Ropa,1,35000,0,Barranquilla,online
+2025-11-18,Chaqueta impermeable,Ropa,2,168000,0,Barranquilla,online
+2025-09-17,Jean clásico,Ropa,2,62300,30,Cali,marketplace
+2025-11-12,Chaqueta impermeable,Ropa,1,151200,10,Barranquilla,marketplace
+2026-02-04,Chaqueta impermeable,Ropa,1,168000,0,Turbo,tienda_fisica
+2026-05-26,Medias pack x3,Accesorios,2,12600,30,Cali,marketplace
+2026-06-20,Tenis running,Calzado,1,145000,0,Turbo,marketplace
+2026-01-16,Mochila urbana,Accesorios,1,54600,30,Barranquilla,tienda_fisica
+2026-04-13,Sandalias,Calzado,2,49600,20,Medellín,online
+2025-12-31,Jean clásico,Ropa,3,89000,0,Cali,marketplace
+2026-05-03,Chaqueta impermeable,Ropa,1,168000,0,Medellín,online
+2025-11-15,Jean clásico,Ropa,1,71200,20,Cali,online
+2025-09-04,Tenis running,Calzado,1,130500,10,Bogotá,tienda_fisica
+2025-08-23,Jean clásico,Ropa,1,89000,0,Barranquilla,online
+2026-02-07,Medias pack x3,Accesorios,4,18000,0,Barranquilla,online
+2025-10-21,Medias pack x3,Accesorios,3,14400,20,Bogotá,marketplace
+2026-05-15,Jean clásico,Ropa,1,62300,30,Cali,online
+2026-06-24,Jean clásico,Ropa,1,89000,0,Turbo,online
+2025-08-07,Camiseta básica,Ropa,1,28000,20,Cali,online
+2026-04-13,Sandalias,Calzado,1,62000,0,Bogotá,online
+2026-05-15,Medias pack x3,Accesorios,1,14400,20,Barranquilla,tienda_fisica
+2025-08-06,Camiseta básica,Ropa,1,31500,10,Cali,marketplace
+2025-11-15,Chaqueta impermeable,Ropa,2,168000,0,Bogotá,marketplace
+2025-08-19,Medias pack x3,Accesorios,2,18000,0,Barranquilla,tienda_fisica
+2025-12-11,Mochila urbana,Accesorios,2,70200,10,Barranquilla,online
+2025-12-24,Medias pack x3,Accesorios,1,16200,10,Bogotá,online
+2026-02-20,Gorra,Accesorios,1,28000,0,Bogotá,online
+2025-10-28,Chaqueta impermeable,Ropa,2,168000,0,Turbo,online
+2025-09-19,Mochila urbana,Accesorios,1,78000,0,Cali,marketplace
+2025-12-24,Gorra,Accesorios,1,19600,30,Medellín,online
+2026-01-17,Sandalias,Calzado,1,62000,0,Barranquilla,online
+2026-01-23,Camiseta básica,Ropa,2,35000,0,Cali,tienda_fisica
+2026-04-20,Mochila urbana,Accesorios,1,78000,0,Cali,online
+2025-10-01,Tenis running,Calzado,1,145000,0,Barranquilla,marketplace
+2026-01-04,Gorra,Accesorios,1,25200,10,Medellín,online
+2026-03-04,Mochila urbana,Accesorios,1,78000,0,Cali,online
+2025-12-04,Mochila urbana,Accesorios,2,78000,0,Bogotá,online
+2025-08-18,Sandalias,Calzado,2,62000,0,Turbo,marketplace
+2026-01-27,Medias pack x3,Accesorios,1,18000,0,Bogotá,marketplace
+2026-04-23,Medias pack x3,Accesorios,1,16200,10,Medellín,tienda_fisica
+2025-12-19,Gorra,Accesorios,1,28000,0,Turbo,online
+2026-06-20,Jean clásico,Ropa,1,89000,0,Barranquilla,online
+2026-01-03,Sandalias,Calzado,1,62000,0,Medellín,marketplace
+2026-01-21,Chaqueta impermeable,Ropa,1,151200,10,Medellín,marketplace
+2026-04-08,Sandalias,Calzado,1,62000,0,Medellín,marketplace
+2025-11-23,Jean clásico,Ropa,1,89000,0,Bogotá,online
+2026-02-02,Jean clásico,Ropa,1,80100,10,Medellín,online
+2026-06-17,Chaqueta impermeable,Ropa,2,168000,0,Cali,online
+2026-01-02,Camiseta básica,Ropa,1,35000,0,Bogotá,online
+2026-05-25,Chaqueta impermeable,Ropa,1,151200,10,Medellín,tienda_fisica
+2026-04-28,Camiseta básica,Ropa,2,35000,0,Barranquilla,marketplace
+2026-06-01,Mochila urbana,Accesorios,1,78000,0,Turbo,online
+2026-04-28,Camiseta básica,Ropa,1,35000,0,Bogotá,online
+2025-12-03,Tenis running,Calzado,1,145000,0,Turbo,online
+2025-10-07,Medias pack x3,Accesorios,1,12600,30,Medellín,marketplace
+2026-03-03,Camiseta básica,Ropa,1,24500,30,Barranquilla,tienda_fisica
+2026-02-24,Tenis running,Calzado,1,145000,0,Bogotá,marketplace
+2025-10-07,Chaqueta impermeable,Ropa,1,168000,0,Medellín,marketplace
+2026-02-03,Jean clásico,Ropa,3,89000,0,Turbo,online
+2026-04-23,Sandalias,Calzado,1,62000,0,Bogotá,online
+2025-11-25,Jean clásico,Ropa,1,89000,0,Medellín,marketplace
+2026-04-05,Sandalias,Calzado,2,62000,0,Bogotá,online
+2026-05-12,Medias pack x3,Accesorios,2,18000,0,Cali,online
+2026-01-19,Jean clásico,Ropa,2,89000,0,Medellín,online
+2026-04-24,Tenis running,Calzado,3,145000,0,Cali,tienda_fisica
+2026-04-10,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,marketplace
+2025-09-04,Chaqueta impermeable,Ropa,1,168000,0,Turbo,marketplace
+2025-10-15,Chaqueta impermeable,Ropa,1,168000,0,Turbo,tienda_fisica
+2026-03-14,Camiseta básica,Ropa,1,35000,0,Barranquilla,marketplace
+2025-10-29,Jean clásico,Ropa,1,89000,0,Medellín,online
+2025-08-27,Mochila urbana,Accesorios,3,70200,10,Medellín,online
+2025-12-02,Medias pack x3,Accesorios,1,16200,10,Barranquilla,marketplace
+2026-02-15,Jean clásico,Ropa,1,80100,10,Cali,tienda_fisica
+2026-01-26,Medias pack x3,Accesorios,3,12600,30,Barranquilla,online
+2025-09-05,Medias pack x3,Accesorios,2,18000,0,Turbo,online
+2025-09-21,Camiseta básica,Ropa,1,35000,0,Medellín,online
+2026-03-14,Gorra,Accesorios,1,22400,20,Medellín,marketplace
+2026-06-10,Tenis running,Calzado,2,145000,0,Medellín,online
+2026-06-07,Camiseta básica,Ropa,1,35000,0,Turbo,online
+2026-06-23,Gorra,Accesorios,2,28000,0,Cali,online
+2025-10-27,Mochila urbana,Accesorios,1,78000,0,Turbo,online
+2025-12-09,Mochila urbana,Accesorios,1,70200,10,Cali,online
+2026-03-13,Sandalias,Calzado,3,62000,0,Bogotá,marketplace
+2025-10-07,Sandalias,Calzado,2,62000,0,Cali,marketplace
+2026-04-01,Chaqueta impermeable,Ropa,1,168000,0,Medellín,marketplace
+2026-06-27,Mochila urbana,Accesorios,1,62400,20,Cali,online
+2026-02-12,Mochila urbana,Accesorios,2,78000,0,Cali,marketplace
+2026-04-20,Sandalias,Calzado,1,62000,0,Turbo,online
+2025-08-02,Chaqueta impermeable,Ropa,1,117600,30,Medellín,online
+2025-09-25,Mochila urbana,Accesorios,1,78000,0,Bogotá,online
+2025-12-22,Gorra,Accesorios,2,25200,10,Medellín,tienda_fisica
+2026-05-21,Camiseta básica,Ropa,1,35000,0,Turbo,tienda_fisica
+2026-06-19,Chaqueta impermeable,Ropa,1,168000,0,Turbo,online
+2026-03-21,Camiseta básica,Ropa,2,35000,0,Medellín,marketplace
+2026-01-30,Mochila urbana,Accesorios,2,70200,10,Turbo,online
+2025-12-23,Mochila urbana,Accesorios,1,78000,0,Medellín,tienda_fisica
+2026-06-10,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,online
+2025-12-16,Sandalias,Calzado,2,49600,20,Turbo,online
+2025-10-31,Jean clásico,Ropa,1,89000,0,Cali,marketplace
+2025-10-09,Chaqueta impermeable,Ropa,3,168000,0,Medellín,online
+2025-09-14,Camiseta básica,Ropa,2,28000,20,Medellín,tienda_fisica
+2025-11-03,Tenis running,Calzado,1,116000,20,Medellín,online
+2026-02-26,Tenis running,Calzado,1,145000,0,Bogotá,online
+2026-03-18,Tenis running,Calzado,1,145000,0,Cali,marketplace
+2025-10-09,Gorra,Accesorios,1,28000,0,Medellín,online
+2026-06-07,Medias pack x3,Accesorios,3,12600,30,Turbo,tienda_fisica
+2026-05-18,Mochila urbana,Accesorios,2,78000,0,Cali,online
+2026-02-25,Camiseta básica,Ropa,1,35000,0,Barranquilla,online
+2026-01-10,Camiseta básica,Ropa,1,31500,10,Medellín,online
+2026-01-25,Gorra,Accesorios,2,19600,30,Barranquilla,marketplace
+2025-08-23,Gorra,Accesorios,1,25200,10,Medellín,online
+2025-08-29,Gorra,Accesorios,2,28000,0,Cali,online
+2026-03-19,Mochila urbana,Accesorios,1,78000,0,Cali,tienda_fisica
+2025-11-08,Chaqueta impermeable,Ropa,1,134400,20,Turbo,online
+2026-05-11,Tenis running,Calzado,1,145000,0,Medellín,online
+2025-12-06,Jean clásico,Ropa,2,62300,30,Barranquilla,tienda_fisica
+2025-11-30,Camiseta básica,Ropa,1,31500,10,Bogotá,marketplace
+2026-04-30,Tenis running,Calzado,1,145000,0,Turbo,marketplace
+2026-04-03,Mochila urbana,Accesorios,1,62400,20,Bogotá,online
+2026-01-03,Medias pack x3,Accesorios,3,18000,0,Barranquilla,online
+2026-06-16,Medias pack x3,Accesorios,1,18000,0,Turbo,online
+2025-08-04,Medias pack x3,Accesorios,1,18000,0,Medellín,online
+2026-04-02,Chaqueta impermeable,Ropa,1,117600,30,Barranquilla,tienda_fisica
+2025-10-03,Medias pack x3,Accesorios,1,18000,0,Cali,online
+2025-12-12,Medias pack x3,Accesorios,2,18000,0,Turbo,marketplace
+2026-05-24,Mochila urbana,Accesorios,1,78000,0,Barranquilla,online
+2026-03-09,Jean clásico,Ropa,1,89000,0,Bogotá,marketplace
+2025-11-15,Sandalias,Calzado,1,62000,0,Medellín,marketplace
+2025-12-19,Mochila urbana,Accesorios,1,78000,0,Cali,marketplace
+2026-06-02,Mochila urbana,Accesorios,2,78000,0,Bogotá,marketplace
+2026-03-21,Medias pack x3,Accesorios,3,18000,0,Medellín,marketplace
+2026-06-12,Gorra,Accesorios,1,22400,20,Medellín,marketplace
+2025-10-29,Sandalias,Calzado,1,55800,10,Turbo,tienda_fisica
+2026-01-16,Camiseta básica,Ropa,1,28000,20,Barranquilla,tienda_fisica
+2026-01-21,Gorra,Accesorios,3,28000,0,Cali,online
+2025-10-30,Camiseta básica,Ropa,1,28000,20,Medellín,marketplace
+2026-05-05,Gorra,Accesorios,4,19600,30,Medellín,tienda_fisica
+2026-02-08,Sandalias,Calzado,4,62000,0,Cali,online
+2026-05-01,Camiseta básica,Ropa,1,35000,0,Turbo,online
+2025-09-07,Chaqueta impermeable,Ropa,3,168000,0,Medellín,online
+2026-03-02,Camiseta básica,Ropa,3,35000,0,Cali,tienda_fisica
+2026-05-25,Camiseta básica,Ropa,1,31500,10,Barranquilla,tienda_fisica
+2026-06-01,Gorra,Accesorios,1,25200,10,Cali,tienda_fisica
+2025-10-13,Jean clásico,Ropa,2,80100,10,Barranquilla,marketplace
+2025-11-29,Tenis running,Calzado,3,145000,0,Cali,online
+2026-03-31,Mochila urbana,Accesorios,1,78000,0,Bogotá,tienda_fisica
+2025-08-13,Camiseta básica,Ropa,1,24500,30,Barranquilla,online
+2025-11-03,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,online
+2025-08-02,Jean clásico,Ropa,2,89000,0,Bogotá,online
+2026-03-15,Tenis running,Calzado,2,101500,30,Medellín,online
+2026-01-11,Camiseta básica,Ropa,1,35000,0,Bogotá,tienda_fisica
+2026-03-19,Sandalias,Calzado,3,62000,0,Bogotá,tienda_fisica
+2025-11-26,Sandalias,Calzado,1,62000,0,Medellín,online
+2026-03-11,Gorra,Accesorios,4,19600,30,Barranquilla,marketplace
+2025-10-20,Gorra,Accesorios,1,28000,0,Turbo,tienda_fisica
+2026-06-18,Jean clásico,Ropa,1,71200,20,Medellín,tienda_fisica
+2025-12-02,Gorra,Accesorios,3,28000,0,Barranquilla,marketplace
+2026-03-30,Chaqueta impermeable,Ropa,2,168000,0,Barranquilla,marketplace
+2025-11-04,Medias pack x3,Accesorios,1,18000,0,Turbo,online
+2026-01-16,Gorra,Accesorios,1,28000,0,Bogotá,online
+2026-03-17,Chaqueta impermeable,Ropa,1,168000,0,Turbo,online
+2025-11-13,Sandalias,Calzado,1,43400,30,Medellín,tienda_fisica
+2026-01-04,Jean clásico,Ropa,1,80100,10,Barranquilla,tienda_fisica
+2026-02-23,Jean clásico,Ropa,1,89000,0,Bogotá,tienda_fisica
+2026-04-27,Tenis running,Calzado,1,116000,20,Barranquilla,online
+2025-11-16,Gorra,Accesorios,2,28000,0,Cali,online
+2025-08-03,Sandalias,Calzado,4,55800,10,Turbo,tienda_fisica
+2025-08-19,Mochila urbana,Accesorios,1,70200,10,Medellín,tienda_fisica
+2026-02-16,Chaqueta impermeable,Ropa,2,168000,0,Medellín,marketplace
+2025-10-12,Camiseta básica,Ropa,1,28000,20,Barranquilla,online
+2026-05-20,Mochila urbana,Accesorios,2,62400,20,Barranquilla,tienda_fisica
+2025-12-26,Gorra,Accesorios,3,28000,0,Medellín,marketplace
+2025-08-03,Chaqueta impermeable,Ropa,3,151200,10,Barranquilla,tienda_fisica
+2025-10-01,Mochila urbana,Accesorios,1,78000,0,Turbo,online
+2026-02-19,Sandalias,Calzado,1,62000,0,Medellín,marketplace
+2026-05-18,Tenis running,Calzado,4,130500,10,Medellín,tienda_fisica
+2025-10-30,Sandalias,Calzado,1,62000,0,Cali,marketplace
+2025-08-31,Gorra,Accesorios,1,28000,0,Barranquilla,online
+2026-01-03,Camiseta básica,Ropa,2,35000,0,Barranquilla,online
+2026-03-19,Sandalias,Calzado,1,49600,20,Barranquilla,online
+2026-02-25,Chaqueta impermeable,Ropa,1,168000,0,Cali,tienda_fisica
+2026-04-06,Camiseta básica,Ropa,3,35000,0,Turbo,tienda_fisica
+2025-11-14,Camiseta básica,Ropa,2,28000,20,Turbo,online
+2026-06-14,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,online
+2026-06-20,Medias pack x3,Accesorios,3,18000,0,Cali,marketplace
+2025-08-31,Mochila urbana,Accesorios,1,78000,0,Cali,online
+2025-08-01,Tenis running,Calzado,1,101500,30,Bogotá,tienda_fisica
+2025-10-22,Medias pack x3,Accesorios,1,18000,0,Cali,marketplace
+2025-11-14,Medias pack x3,Accesorios,1,18000,0,Bogotá,online
+2025-10-09,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,tienda_fisica
+2026-04-16,Mochila urbana,Accesorios,2,78000,0,Medellín,online
+2025-09-11,Medias pack x3,Accesorios,1,18000,0,Barranquilla,online
+2025-10-02,Medias pack x3,Accesorios,1,18000,0,Cali,online
+2026-06-13,Sandalias,Calzado,2,62000,0,Barranquilla,tienda_fisica
+2025-08-09,Sandalias,Calzado,2,49600,20,Cali,tienda_fisica
+2025-09-29,Tenis running,Calzado,1,145000,0,Turbo,marketplace
+2025-12-21,Sandalias,Calzado,1,62000,0,Barranquilla,online
+2025-12-08,Chaqueta impermeable,Ropa,1,168000,0,Turbo,online
+2025-10-23,Tenis running,Calzado,3,145000,0,Bogotá,online
+2026-04-10,Tenis running,Calzado,1,145000,0,Barranquilla,tienda_fisica
+2026-03-29,Gorra,Accesorios,2,28000,0,Medellín,online
+2025-09-02,Camiseta básica,Ropa,1,35000,0,Turbo,tienda_fisica
+2025-09-23,Gorra,Accesorios,1,28000,0,Turbo,online
+2026-02-08,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,tienda_fisica
+2026-01-01,Sandalias,Calzado,1,62000,0,Barranquilla,online
+2026-03-09,Medias pack x3,Accesorios,1,16200,10,Barranquilla,marketplace
+2026-02-28,Mochila urbana,Accesorios,2,54600,30,Barranquilla,online
+2026-04-11,Camiseta básica,Ropa,1,35000,0,Medellín,marketplace
+2025-10-23,Mochila urbana,Accesorios,1,78000,0,Medellín,tienda_fisica
+2025-10-27,Medias pack x3,Accesorios,1,18000,0,Turbo,online
+2026-04-29,Gorra,Accesorios,1,28000,0,Medellín,tienda_fisica
+2026-02-04,Mochila urbana,Accesorios,1,70200,10,Cali,marketplace
+2026-04-10,Camiseta básica,Ropa,1,24500,30,Cali,online
+2026-02-21,Gorra,Accesorios,1,19600,30,Barranquilla,tienda_fisica
+2026-06-25,Sandalias,Calzado,1,62000,0,Bogotá,tienda_fisica
+2026-01-05,Gorra,Accesorios,1,28000,0,Barranquilla,online
+2025-11-12,Mochila urbana,Accesorios,1,78000,0,Barranquilla,online
+2025-10-31,Medias pack x3,Accesorios,2,18000,0,Bogotá,marketplace
+2025-09-08,Chaqueta impermeable,Ropa,1,151200,10,Cali,tienda_fisica
+2025-09-30,Jean clásico,Ropa,1,71200,20,Barranquilla,tienda_fisica
+2026-04-02,Gorra,Accesorios,1,28000,0,Barranquilla,online
+2025-08-26,Tenis running,Calzado,2,145000,0,Barranquilla,online
+2025-11-23,Medias pack x3,Accesorios,1,18000,0,Barranquilla,online
+2025-11-29,Mochila urbana,Accesorios,3,54600,30,Turbo,tienda_fisica
+2025-12-07,Tenis running,Calzado,3,145000,0,Turbo,marketplace
+2025-10-08,Medias pack x3,Accesorios,1,18000,0,Turbo,online
+2026-01-06,Mochila urbana,Accesorios,2,54600,30,Cali,marketplace
+2025-09-05,Sandalias,Calzado,1,62000,0,Cali,tienda_fisica
+2025-10-10,Sandalias,Calzado,1,43400,30,Barranquilla,online
+2025-09-23,Gorra,Accesorios,1,28000,0,Bogotá,online
+2025-10-18,Mochila urbana,Accesorios,4,78000,0,Turbo,marketplace
+2025-09-18,Jean clásico,Ropa,2,89000,0,Bogotá,online
+2025-09-23,Sandalias,Calzado,1,62000,0,Medellín,marketplace
+2026-04-24,Gorra,Accesorios,1,25200,10,Turbo,online
+2026-05-04,Jean clásico,Ropa,1,80100,10,Cali,tienda_fisica
+2026-01-15,Jean clásico,Ropa,1,89000,0,Medellín,online
+2025-12-13,Camiseta básica,Ropa,4,28000,20,Medellín,marketplace
+2025-12-03,Medias pack x3,Accesorios,1,18000,0,Bogotá,tienda_fisica
+2026-06-09,Tenis running,Calzado,2,116000,20,Medellín,tienda_fisica
+2025-09-09,Tenis running,Calzado,1,145000,0,Medellín,tienda_fisica
+2026-01-20,Sandalias,Calzado,1,62000,0,Medellín,online
+2026-06-07,Sandalias,Calzado,2,55800,10,Turbo,tienda_fisica
+2025-09-28,Jean clásico,Ropa,1,80100,10,Medellín,tienda_fisica
+2025-12-26,Mochila urbana,Accesorios,2,78000,0,Barranquilla,online
+2026-04-01,Camiseta básica,Ropa,1,35000,0,Turbo,marketplace
+2025-08-30,Gorra,Accesorios,2,28000,0,Barranquilla,marketplace
+2025-11-01,Camiseta básica,Ropa,1,35000,0,Barranquilla,tienda_fisica
+2025-10-16,Camiseta básica,Ropa,3,35000,0,Turbo,marketplace
+2026-03-28,Jean clásico,Ropa,1,89000,0,Turbo,tienda_fisica
+2026-04-30,Sandalias,Calzado,1,49600,20,Bogotá,online
+2026-01-16,Mochila urbana,Accesorios,1,78000,0,Cali,online
+2026-01-06,Jean clásico,Ropa,1,89000,0,Medellín,online
+2026-01-20,Medias pack x3,Accesorios,1,18000,0,Barranquilla,online
+2025-11-26,Jean clásico,Ropa,2,89000,0,Medellín,tienda_fisica
+2025-11-20,Mochila urbana,Accesorios,3,78000,0,Turbo,marketplace
+2026-04-06,Chaqueta impermeable,Ropa,1,168000,0,Cali,tienda_fisica
+2026-03-26,Camiseta básica,Ropa,3,35000,0,Medellín,online
+2026-01-29,Sandalias,Calzado,1,62000,0,Turbo,marketplace
+2026-01-31,Sandalias,Calzado,2,62000,0,Medellín,online
+2026-02-12,Jean clásico,Ropa,2,89000,0,Medellín,marketplace
+2026-03-20,Camiseta básica,Ropa,2,35000,0,Medellín,tienda_fisica
+2026-05-07,Tenis running,Calzado,1,116000,20,Medellín,online
+2026-03-26,Chaqueta impermeable,Ropa,1,168000,0,Turbo,online
+2025-08-04,Jean clásico,Ropa,1,89000,0,Turbo,marketplace
+2025-09-23,Gorra,Accesorios,1,28000,0,Bogotá,marketplace
+2025-08-24,Sandalias,Calzado,3,55800,10,Medellín,marketplace
+2026-02-01,Medias pack x3,Accesorios,4,18000,0,Bogotá,online
+2026-04-10,Gorra,Accesorios,1,28000,0,Bogotá,marketplace
+2026-05-16,Mochila urbana,Accesorios,3,78000,0,Turbo,online
+2025-10-22,Tenis running,Calzado,1,145000,0,Barranquilla,tienda_fisica
+2025-12-17,Medias pack x3,Accesorios,4,18000,0,Cali,tienda_fisica
+2025-09-13,Jean clásico,Ropa,1,71200,20,Cali,tienda_fisica
+2026-06-14,Chaqueta impermeable,Ropa,1,151200,10,Turbo,online
+2025-09-07,Medias pack x3,Accesorios,1,18000,0,Medellín,marketplace
+2026-04-10,Tenis running,Calzado,1,145000,0,Medellín,online
+2026-02-12,Camiseta básica,Ropa,1,35000,0,Medellín,online
+2025-10-21,Medias pack x3,Accesorios,3,18000,0,Medellín,online
+2026-06-06,Mochila urbana,Accesorios,1,62400,20,Bogotá,online
+2025-08-06,Chaqueta impermeable,Ropa,1,168000,0,Turbo,online
+2026-04-08,Chaqueta impermeable,Ropa,1,134400,20,Medellín,tienda_fisica
+2026-01-31,Jean clásico,Ropa,2,89000,0,Barranquilla,online
+2025-11-23,Camiseta básica,Ropa,1,24500,30,Cali,online
+2026-06-06,Sandalias,Calzado,1,62000,0,Medellín,tienda_fisica
+2026-03-26,Sandalias,Calzado,1,62000,0,Medellín,online
+2025-09-05,Sandalias,Calzado,1,62000,0,Turbo,online
+2026-04-27,Gorra,Accesorios,3,28000,0,Medellín,tienda_fisica
+2026-04-10,Jean clásico,Ropa,1,80100,10,Turbo,marketplace
+2025-08-08,Sandalias,Calzado,1,62000,0,Cali,online
+2025-10-06,Gorra,Accesorios,2,25200,10,Cali,online
+2026-05-08,Medias pack x3,Accesorios,2,14400,20,Turbo,online
+2026-01-21,Jean clásico,Ropa,1,71200,20,Bogotá,online
+2026-04-04,Camiseta básica,Ropa,1,35000,0,Medellín,online
+2026-01-31,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,marketplace
+2026-05-08,Medias pack x3,Accesorios,2,18000,0,Turbo,marketplace
+2025-10-12,Sandalias,Calzado,1,62000,0,Barranquilla,marketplace
+2025-08-23,Camiseta básica,Ropa,1,28000,20,Medellín,online
+2025-12-12,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,online
+2026-02-23,Mochila urbana,Accesorios,1,78000,0,Bogotá,online
+2025-11-08,Gorra,Accesorios,1,25200,10,Cali,online
+2026-01-01,Chaqueta impermeable,Ropa,1,168000,0,Medellín,online
+2026-04-09,Chaqueta impermeable,Ropa,2,168000,0,Bogotá,marketplace
+2026-05-26,Gorra,Accesorios,2,25200,10,Barranquilla,marketplace
+2025-09-13,Mochila urbana,Accesorios,1,78000,0,Bogotá,online
+2026-01-22,Sandalias,Calzado,3,62000,0,Bogotá,online
+2026-03-26,Tenis running,Calzado,2,130500,10,Cali,tienda_fisica
+2025-09-07,Medias pack x3,Accesorios,1,18000,0,Turbo,marketplace
+2025-09-16,Gorra,Accesorios,1,19600,30,Medellín,tienda_fisica
+2025-09-15,Chaqueta impermeable,Ropa,2,134400,20,Cali,online
+2026-02-07,Mochila urbana,Accesorios,1,62400,20,Medellín,online
+2026-02-08,Medias pack x3,Accesorios,3,14400,20,Medellín,online
+2025-11-07,Gorra,Accesorios,3,28000,0,Turbo,online
+2026-03-12,Tenis running,Calzado,1,145000,0,Turbo,marketplace
+2025-12-19,Sandalias,Calzado,1,49600,20,Turbo,online
+2026-05-23,Mochila urbana,Accesorios,1,78000,0,Bogotá,online
+2025-08-30,Jean clásico,Ropa,1,62300,30,Bogotá,marketplace
+2025-11-03,Mochila urbana,Accesorios,1,78000,0,Bogotá,online
+2025-08-17,Jean clásico,Ropa,4,89000,0,Cali,tienda_fisica
+2026-04-21,Medias pack x3,Accesorios,1,12600,30,Turbo,tienda_fisica
+2026-03-04,Camiseta básica,Ropa,1,31500,10,Cali,tienda_fisica
+2025-12-24,Tenis running,Calzado,2,130500,10,Barranquilla,tienda_fisica
+2026-05-10,Sandalias,Calzado,1,62000,0,Bogotá,tienda_fisica
+2026-02-16,Camiseta básica,Ropa,2,35000,0,Turbo,tienda_fisica
+2026-05-15,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,tienda_fisica
+2025-11-18,Medias pack x3,Accesorios,1,18000,0,Medellín,marketplace
+2025-11-21,Camiseta básica,Ropa,2,35000,0,Barranquilla,tienda_fisica
+2026-03-07,Mochila urbana,Accesorios,1,78000,0,Cali,online
+2025-12-12,Medias pack x3,Accesorios,3,12600,30,Bogotá,online
+2026-04-29,Camiseta básica,Ropa,2,28000,20,Turbo,marketplace
+2026-02-19,Mochila urbana,Accesorios,2,70200,10,Turbo,online
+2025-08-17,Camiseta básica,Ropa,1,35000,0,Turbo,online
+2025-09-15,Camiseta básica,Ropa,3,35000,0,Bogotá,online
+2026-02-27,Camiseta básica,Ropa,1,24500,30,Turbo,tienda_fisica
+2026-05-04,Chaqueta impermeable,Ropa,1,168000,0,Medellín,marketplace
+2026-06-18,Jean clásico,Ropa,1,89000,0,Medellín,tienda_fisica
+2026-04-27,Tenis running,Calzado,1,145000,0,Bogotá,marketplace
+2025-10-14,Medias pack x3,Accesorios,1,18000,0,Turbo,online
+2026-03-18,Chaqueta impermeable,Ropa,1,134400,20,Barranquilla,tienda_fisica
+2026-03-03,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,online
+2026-04-10,Camiseta básica,Ropa,1,35000,0,Turbo,online
+2025-10-24,Sandalias,Calzado,3,62000,0,Cali,online
+2025-09-16,Tenis running,Calzado,1,145000,0,Turbo,online
+2025-10-29,Mochila urbana,Accesorios,1,54600,30,Turbo,online
+2026-06-02,Jean clásico,Ropa,1,89000,0,Turbo,tienda_fisica
+2026-05-08,Medias pack x3,Accesorios,1,16200,10,Turbo,online
+2026-06-07,Tenis running,Calzado,1,145000,0,Bogotá,tienda_fisica
+2026-04-29,Chaqueta impermeable,Ropa,1,117600,30,Turbo,tienda_fisica
+2026-04-28,Mochila urbana,Accesorios,1,62400,20,Cali,marketplace
+2025-09-08,Tenis running,Calzado,1,116000,20,Bogotá,tienda_fisica
+2026-01-08,Gorra,Accesorios,3,28000,0,Bogotá,online
+2025-09-07,Camiseta básica,Ropa,2,35000,0,Bogotá,online
+2025-08-04,Jean clásico,Ropa,1,89000,0,Turbo,marketplace
+2025-10-06,Gorra,Accesorios,1,28000,0,Turbo,tienda_fisica
+2025-10-27,Medias pack x3,Accesorios,3,14400,20,Turbo,online
+2025-10-27,Sandalias,Calzado,1,62000,0,Bogotá,online
+2026-06-11,Camiseta básica,Ropa,1,31500,10,Turbo,online
+2025-09-14,Gorra,Accesorios,2,28000,0,Bogotá,marketplace
+2026-05-31,Mochila urbana,Accesorios,1,78000,0,Medellín,online
+2026-06-20,Mochila urbana,Accesorios,2,78000,0,Barranquilla,marketplace
+2026-05-13,Jean clásico,Ropa,4,89000,0,Turbo,online
+2026-04-07,Sandalias,Calzado,1,62000,0,Turbo,online
+2025-08-02,Mochila urbana,Accesorios,1,70200,10,Medellín,marketplace
+2026-03-29,Mochila urbana,Accesorios,1,78000,0,Barranquilla,tienda_fisica
+2025-10-27,Medias pack x3,Accesorios,3,18000,0,Medellín,marketplace
+2025-08-11,Jean clásico,Ropa,2,89000,0,Medellín,online
+2026-03-27,Chaqueta impermeable,Ropa,3,134400,20,Cali,online
+2026-04-27,Chaqueta impermeable,Ropa,2,168000,0,Turbo,online
+2025-12-12,Medias pack x3,Accesorios,2,14400,20,Cali,tienda_fisica
+2026-04-19,Tenis running,Calzado,2,145000,0,Barranquilla,online
+2026-03-12,Sandalias,Calzado,1,62000,0,Cali,online
+2026-03-21,Tenis running,Calzado,1,130500,10,Barranquilla,online
+2025-12-10,Chaqueta impermeable,Ropa,1,168000,0,Turbo,online
+2025-08-06,Jean clásico,Ropa,1,80100,10,Barranquilla,tienda_fisica
+2025-09-09,Sandalias,Calzado,1,62000,0,Bogotá,online
+2026-04-27,Jean clásico,Ropa,2,89000,0,Medellín,online
+2026-01-22,Sandalias,Calzado,1,62000,0,Barranquilla,online
+2025-10-08,Jean clásico,Ropa,1,89000,0,Medellín,tienda_fisica
+2025-09-29,Medias pack x3,Accesorios,2,18000,0,Bogotá,online
+2026-01-09,Camiseta básica,Ropa,2,35000,0,Turbo,online
+2025-12-28,Mochila urbana,Accesorios,2,62400,20,Medellín,online
+2026-05-29,Jean clásico,Ropa,1,89000,0,Cali,tienda_fisica
+2025-09-24,Medias pack x3,Accesorios,3,18000,0,Barranquilla,online
+2026-03-22,Tenis running,Calzado,1,145000,0,Barranquilla,online
+2025-12-23,Mochila urbana,Accesorios,3,78000,0,Turbo,tienda_fisica
+2025-12-02,Tenis running,Calzado,2,145000,0,Turbo,online
+2025-12-26,Mochila urbana,Accesorios,1,62400,20,Bogotá,tienda_fisica
+2026-06-04,Mochila urbana,Accesorios,2,78000,0,Bogotá,tienda_fisica
+2026-04-18,Gorra,Accesorios,3,28000,0,Medellín,tienda_fisica
+2026-06-02,Medias pack x3,Accesorios,2,16200,10,Cali,tienda_fisica
+2026-02-22,Jean clásico,Ropa,1,89000,0,Cali,online
+2025-10-04,Camiseta básica,Ropa,1,35000,0,Bogotá,online
+2026-04-06,Sandalias,Calzado,1,43400,30,Barranquilla,online
+2025-09-01,Gorra,Accesorios,3,25200,10,Turbo,online
+2026-05-30,Medias pack x3,Accesorios,2,18000,0,Cali,online
+2025-11-20,Sandalias,Calzado,1,62000,0,Bogotá,online
+2026-04-28,Camiseta básica,Ropa,1,35000,0,Barranquilla,tienda_fisica
+2026-04-22,Camiseta básica,Ropa,2,31500,10,Medellín,online
+2026-02-27,Gorra,Accesorios,1,28000,0,Cali,marketplace
+2025-12-04,Mochila urbana,Accesorios,1,70200,10,Cali,online
+2026-06-19,Mochila urbana,Accesorios,4,78000,0,Medellín,online
+2025-10-13,Medias pack x3,Accesorios,2,18000,0,Cali,online
+2026-03-26,Chaqueta impermeable,Ropa,3,134400,20,Cali,online
+2026-02-06,Tenis running,Calzado,1,145000,0,Cali,online
+2026-04-01,Medias pack x3,Accesorios,1,16200,10,Barranquilla,online
+2025-12-05,Gorra,Accesorios,2,28000,0,Medellín,online
+2025-12-29,Mochila urbana,Accesorios,1,78000,0,Medellín,tienda_fisica
+2026-05-08,Sandalias,Calzado,1,62000,0,Barranquilla,online
+2026-06-13,Jean clásico,Ropa,2,89000,0,Bogotá,online
+2025-12-06,Sandalias,Calzado,1,49600,20,Medellín,online
+2025-11-05,Tenis running,Calzado,1,101500,30,Medellín,online
+2025-10-18,Jean clásico,Ropa,1,89000,0,Barranquilla,online
+2025-09-20,Camiseta básica,Ropa,1,31500,10,Cali,tienda_fisica
+2025-08-20,Jean clásico,Ropa,1,89000,0,Bogotá,marketplace
+2025-12-21,Sandalias,Calzado,2,55800,10,Medellín,online
+2025-10-04,Camiseta básica,Ropa,1,31500,10,Bogotá,tienda_fisica
+2025-11-10,Mochila urbana,Accesorios,1,78000,0,Barranquilla,tienda_fisica
+2025-10-23,Gorra,Accesorios,3,28000,0,Barranquilla,marketplace
+2026-04-08,Camiseta básica,Ropa,1,35000,0,Bogotá,online
+2026-02-18,Camiseta básica,Ropa,1,35000,0,Bogotá,marketplace
+2025-11-23,Tenis running,Calzado,1,145000,0,Medellín,marketplace
+2026-03-20,Tenis running,Calzado,3,130500,10,Barranquilla,tienda_fisica
+2026-01-25,Jean clásico,Ropa,1,89000,0,Cali,online
+2026-05-10,Tenis running,Calzado,2,145000,0,Turbo,online
+2025-11-06,Jean clásico,Ropa,1,80100,10,Turbo,online
+2026-04-07,Mochila urbana,Accesorios,2,62400,20,Medellín,online
+2025-08-29,Camiseta básica,Ropa,4,35000,0,Medellín,online
+2026-03-03,Jean clásico,Ropa,3,89000,0,Turbo,tienda_fisica
+2026-06-22,Gorra,Accesorios,1,22400,20,Bogotá,online
+2026-03-03,Tenis running,Calzado,2,101500,30,Turbo,online
+2026-02-12,Chaqueta impermeable,Ropa,2,151200,10,Medellín,marketplace
+2025-09-01,Camiseta básica,Ropa,1,24500,30,Bogotá,tienda_fisica
+2026-01-01,Gorra,Accesorios,1,28000,0,Medellín,online
+2025-11-08,Chaqueta impermeable,Ropa,1,168000,0,Cali,tienda_fisica
+2026-06-05,Tenis running,Calzado,1,145000,0,Turbo,tienda_fisica
+2026-02-18,Jean clásico,Ropa,1,89000,0,Cali,tienda_fisica
+2026-06-06,Medias pack x3,Accesorios,1,18000,0,Turbo,marketplace
+2025-08-29,Chaqueta impermeable,Ropa,1,168000,0,Medellín,marketplace
+2026-04-17,Mochila urbana,Accesorios,2,70200,10,Barranquilla,tienda_fisica
+2025-11-11,Sandalias,Calzado,2,62000,0,Bogotá,online
+2026-01-06,Gorra,Accesorios,3,28000,0,Medellín,tienda_fisica
+2026-01-27,Jean clásico,Ropa,3,89000,0,Medellín,tienda_fisica
+2025-11-05,Gorra,Accesorios,2,28000,0,Medellín,tienda_fisica
+2026-04-25,Chaqueta impermeable,Ropa,2,151200,10,Bogotá,online
+2025-11-19,Mochila urbana,Accesorios,1,78000,0,Barranquilla,marketplace
+2026-03-28,Jean clásico,Ropa,1,89000,0,Bogotá,marketplace
+2026-02-02,Medias pack x3,Accesorios,1,14400,20,Barranquilla,marketplace
+2025-12-03,Camiseta básica,Ropa,1,35000,0,Medellín,marketplace
+2026-06-22,Gorra,Accesorios,1,25200,10,Bogotá,online
+2026-03-03,Tenis running,Calzado,1,145000,0,Bogotá,marketplace
+2026-01-19,Chaqueta impermeable,Ropa,2,151200,10,Turbo,online
+2025-10-07,Medias pack x3,Accesorios,2,18000,0,Barranquilla,online
+2026-03-11,Gorra,Accesorios,1,28000,0,Bogotá,online
+2025-11-29,Gorra,Accesorios,3,28000,0,Turbo,tienda_fisica
+2026-04-07,Chaqueta impermeable,Ropa,1,151200,10,Barranquilla,marketplace
+2026-01-19,Sandalias,Calzado,4,62000,0,Bogotá,online
+2026-01-12,Medias pack x3,Accesorios,1,12600,30,Medellín,marketplace
+2025-11-24,Camiseta básica,Ropa,2,35000,0,Turbo,marketplace
+2026-05-12,Medias pack x3,Accesorios,1,16200,10,Cali,online
+2026-06-11,Camiseta básica,Ropa,1,35000,0,Cali,online
+2025-10-10,Mochila urbana,Accesorios,2,78000,0,Turbo,online
+2025-08-10,Sandalias,Calzado,1,55800,10,Cali,tienda_fisica
+2025-11-09,Sandalias,Calzado,2,62000,0,Barranquilla,marketplace
+2025-11-20,Tenis running,Calzado,1,145000,0,Turbo,online
+2025-09-18,Mochila urbana,Accesorios,1,70200,10,Barranquilla,tienda_fisica
+2025-10-17,Medias pack x3,Accesorios,1,18000,0,Bogotá,online
+2026-06-18,Medias pack x3,Accesorios,1,18000,0,Bogotá,tienda_fisica
+2026-01-09,Camiseta básica,Ropa,1,35000,0,Bogotá,online
+2026-03-09,Camiseta básica,Ropa,2,31500,10,Bogotá,marketplace
+2026-01-21,Gorra,Accesorios,1,19600,30,Medellín,tienda_fisica
+2026-04-20,Sandalias,Calzado,2,62000,0,Bogotá,online
+2025-09-10,Mochila urbana,Accesorios,1,78000,0,Turbo,tienda_fisica
+2025-12-14,Medias pack x3,Accesorios,1,14400,20,Turbo,marketplace
+2025-12-09,Medias pack x3,Accesorios,2,18000,0,Cali,tienda_fisica
+2026-02-15,Mochila urbana,Accesorios,2,70200,10,Bogotá,tienda_fisica
+2025-10-29,Mochila urbana,Accesorios,2,78000,0,Medellín,online
+2025-10-11,Medias pack x3,Accesorios,3,18000,0,Cali,marketplace
+2026-04-28,Tenis running,Calzado,1,145000,0,Medellín,tienda_fisica
+2026-02-20,Medias pack x3,Accesorios,1,18000,0,Medellín,online
+2026-05-11,Mochila urbana,Accesorios,1,78000,0,Turbo,marketplace
+2025-08-02,Medias pack x3,Accesorios,1,12600,30,Medellín,marketplace
+2026-05-11,Gorra,Accesorios,1,22400,20,Bogotá,marketplace
+2025-09-29,Tenis running,Calzado,2,145000,0,Barranquilla,marketplace
+2025-08-29,Sandalias,Calzado,2,62000,0,Turbo,tienda_fisica
+2026-01-23,Gorra,Accesorios,1,25200,10,Medellín,online
+2025-10-23,Medias pack x3,Accesorios,1,16200,10,Cali,marketplace
+2026-02-17,Medias pack x3,Accesorios,1,12600,30,Turbo,tienda_fisica
+2025-10-17,Chaqueta impermeable,Ropa,3,168000,0,Turbo,tienda_fisica
+2025-12-28,Sandalias,Calzado,1,62000,0,Medellín,tienda_fisica
+2025-12-05,Gorra,Accesorios,3,28000,0,Bogotá,marketplace
+2025-10-09,Mochila urbana,Accesorios,3,78000,0,Cali,online
+2025-12-20,Jean clásico,Ropa,1,80100,10,Turbo,online
+2026-02-14,Gorra,Accesorios,2,28000,0,Barranquilla,tienda_fisica
+2026-04-11,Tenis running,Calzado,1,145000,0,Barranquilla,online
+2025-09-26,Sandalias,Calzado,1,62000,0,Cali,tienda_fisica
+2025-12-29,Mochila urbana,Accesorios,1,78000,0,Barranquilla,online
+2025-09-06,Camiseta básica,Ropa,1,24500,30,Barranquilla,online
+2026-02-04,Sandalias,Calzado,1,62000,0,Cali,tienda_fisica
+2025-08-14,Camiseta básica,Ropa,1,35000,0,Bogotá,online
+2026-03-10,Sandalias,Calzado,1,55800,10,Medellín,marketplace
+2026-06-26,Tenis running,Calzado,1,145000,0,Medellín,online
+2025-10-11,Tenis running,Calzado,1,101500,30,Medellín,tienda_fisica
+2026-06-13,Mochila urbana,Accesorios,1,70200,10,Cali,online
+2025-08-02,Mochila urbana,Accesorios,2,54600,30,Turbo,online
+2026-02-04,Gorra,Accesorios,1,22400,20,Barranquilla,online
+2025-11-22,Sandalias,Calzado,4,62000,0,Barranquilla,marketplace
+2026-01-07,Tenis running,Calzado,4,145000,0,Medellín,marketplace
+2025-12-13,Chaqueta impermeable,Ropa,2,134400,20,Cali,online
+2025-10-12,Chaqueta impermeable,Ropa,1,168000,0,Cali,online
+2025-08-01,Tenis running,Calzado,4,145000,0,Cali,tienda_fisica
+2026-02-01,Camiseta básica,Ropa,2,31500,10,Barranquilla,tienda_fisica
+2025-10-19,Medias pack x3,Accesorios,2,18000,0,Barranquilla,marketplace
+2026-01-08,Medias pack x3,Accesorios,1,16200,10,Barranquilla,online
+2026-05-27,Sandalias,Calzado,1,55800,10,Barranquilla,tienda_fisica
+2025-09-24,Chaqueta impermeable,Ropa,4,134400,20,Turbo,tienda_fisica
+2026-05-07,Mochila urbana,Accesorios,3,78000,0,Turbo,online
+2026-02-02,Chaqueta impermeable,Ropa,2,151200,10,Barranquilla,tienda_fisica
+2025-11-08,Tenis running,Calzado,2,145000,0,Barranquilla,marketplace
+2026-04-21,Gorra,Accesorios,2,22400,20,Barranquilla,marketplace
+2026-06-17,Sandalias,Calzado,4,49600,20,Bogotá,online
+2025-08-22,Chaqueta impermeable,Ropa,2,151200,10,Cali,online
+2026-06-03,Sandalias,Calzado,1,55800,10,Barranquilla,tienda_fisica
+2025-12-22,Sandalias,Calzado,1,49600,20,Turbo,tienda_fisica
+2026-06-27,Sandalias,Calzado,2,49600,20,Barranquilla,marketplace
+2026-02-16,Chaqueta impermeable,Ropa,1,117600,30,Bogotá,online
+2026-03-03,Mochila urbana,Accesorios,1,78000,0,Barranquilla,online
+2025-09-01,Tenis running,Calzado,4,130500,10,Turbo,online
+2025-10-09,Chaqueta impermeable,Ropa,3,151200,10,Cali,tienda_fisica
+2026-04-29,Medias pack x3,Accesorios,2,16200,10,Medellín,online
+2026-05-22,Mochila urbana,Accesorios,1,78000,0,Cali,online
+2026-06-05,Gorra,Accesorios,3,28000,0,Barranquilla,online
+2025-08-17,Jean clásico,Ropa,1,89000,0,Turbo,marketplace
+2025-08-05,Chaqueta impermeable,Ropa,2,168000,0,Bogotá,marketplace
+2026-06-02,Tenis running,Calzado,1,145000,0,Barranquilla,online
+2026-04-03,Sandalias,Calzado,1,62000,0,Medellín,tienda_fisica
+2026-01-03,Mochila urbana,Accesorios,1,62400,20,Bogotá,marketplace
+2025-12-26,Jean clásico,Ropa,1,89000,0,Cali,online
+2025-12-28,Camiseta básica,Ropa,1,35000,0,Medellín,online
+2025-08-25,Gorra,Accesorios,2,28000,0,Bogotá,tienda_fisica
+2025-10-22,Chaqueta impermeable,Ropa,1,168000,0,Medellín,online
+2025-08-18,Medias pack x3,Accesorios,1,18000,0,Barranquilla,marketplace
+2026-01-02,Chaqueta impermeable,Ropa,1,168000,0,Cali,online
+2026-01-20,Chaqueta impermeable,Ropa,3,134400,20,Medellín,online
+2025-11-05,Medias pack x3,Accesorios,1,18000,0,Turbo,online
+2025-09-29,Medias pack x3,Accesorios,2,18000,0,Bogotá,marketplace
+2025-11-27,Mochila urbana,Accesorios,3,54600,30,Cali,marketplace
+2026-03-23,Sandalias,Calzado,2,62000,0,Barranquilla,tienda_fisica
+2026-02-18,Sandalias,Calzado,2,55800,10,Turbo,marketplace
+2026-05-24,Camiseta básica,Ropa,1,35000,0,Barranquilla,marketplace
+2025-12-13,Medias pack x3,Accesorios,1,18000,0,Medellín,online
+2026-04-10,Gorra,Accesorios,3,19600,30,Medellín,tienda_fisica
+2026-06-02,Jean clásico,Ropa,4,62300,30,Barranquilla,marketplace
+2025-09-22,Gorra,Accesorios,1,22400,20,Medellín,marketplace
+2025-09-22,Mochila urbana,Accesorios,1,78000,0,Turbo,tienda_fisica
+2025-11-26,Sandalias,Calzado,1,62000,0,Medellín,tienda_fisica
+2025-11-18,Camiseta básica,Ropa,1,28000,20,Barranquilla,online
+2025-08-15,Jean clásico,Ropa,1,89000,0,Turbo,online
+2026-03-22,Gorra,Accesorios,1,28000,0,Turbo,online
+2026-02-04,Jean clásico,Ropa,2,89000,0,Barranquilla,online
+2026-03-26,Tenis running,Calzado,1,145000,0,Cali,tienda_fisica
+2025-09-13,Tenis running,Calzado,2,130500,10,Barranquilla,online
+2026-06-04,Jean clásico,Ropa,3,71200,20,Barranquilla,tienda_fisica
+2026-04-20,Medias pack x3,Accesorios,2,18000,0,Cali,tienda_fisica
+2025-08-17,Mochila urbana,Accesorios,1,78000,0,Bogotá,online
+2025-11-16,Gorra,Accesorios,2,28000,0,Medellín,marketplace
+2026-04-23,Jean clásico,Ropa,2,89000,0,Bogotá,marketplace
+2026-04-15,Mochila urbana,Accesorios,1,78000,0,Cali,tienda_fisica
+2025-10-08,Camiseta básica,Ropa,1,28000,20,Barranquilla,tienda_fisica
+2026-01-12,Mochila urbana,Accesorios,3,54600,30,Barranquilla,tienda_fisica
+2026-03-18,Camiseta básica,Ropa,2,35000,0,Bogotá,online
+2025-09-18,Chaqueta impermeable,Ropa,1,168000,0,Medellín,online
+2026-02-12,Chaqueta impermeable,Ropa,1,151200,10,Barranquilla,tienda_fisica
+2025-11-02,Chaqueta impermeable,Ropa,3,168000,0,Cali,online
+2025-08-24,Camiseta básica,Ropa,4,35000,0,Medellín,online
+2026-06-17,Mochila urbana,Accesorios,1,54600,30,Medellín,online
+2025-10-26,Jean clásico,Ropa,1,62300,30,Cali,marketplace
+2026-04-06,Medias pack x3,Accesorios,3,18000,0,Barranquilla,online
+2025-11-12,Camiseta básica,Ropa,3,35000,0,Barranquilla,tienda_fisica
+2025-10-17,Gorra,Accesorios,1,28000,0,Barranquilla,tienda_fisica
+2026-03-17,Jean clásico,Ropa,4,62300,30,Turbo,tienda_fisica
+2026-05-17,Camiseta básica,Ropa,2,31500,10,Cali,online
+2026-03-22,Jean clásico,Ropa,1,71200,20,Cali,marketplace
+2026-05-02,Chaqueta impermeable,Ropa,2,168000,0,Cali,marketplace
+2025-10-06,Gorra,Accesorios,1,25200,10,Bogotá,marketplace
+2026-05-06,Jean clásico,Ropa,1,89000,0,Barranquilla,tienda_fisica
+2025-10-15,Sandalias,Calzado,1,62000,0,Turbo,marketplace
+2026-06-12,Tenis running,Calzado,2,145000,0,Turbo,online
+2026-01-19,Chaqueta impermeable,Ropa,3,168000,0,Barranquilla,marketplace
+2025-08-02,Jean clásico,Ropa,2,80100,10,Cali,marketplace
+2026-03-20,Medias pack x3,Accesorios,1,18000,0,Barranquilla,online
+2025-11-09,Gorra,Accesorios,1,28000,0,Cali,online
+2026-01-12,Camiseta básica,Ropa,1,31500,10,Barranquilla,online
+2026-02-17,Camiseta básica,Ropa,2,31500,10,Cali,marketplace
+2025-11-04,Mochila urbana,Accesorios,1,78000,0,Cali,marketplace
+2026-01-21,Gorra,Accesorios,2,28000,0,Barranquilla,online
+2025-10-29,Tenis running,Calzado,1,145000,0,Medellín,online
+2026-05-28,Medias pack x3,Accesorios,1,12600,30,Medellín,marketplace
+2026-01-10,Chaqueta impermeable,Ropa,2,151200,10,Barranquilla,online
+2026-05-16,Tenis running,Calzado,2,101500,30,Bogotá,online
+2025-12-15,Gorra,Accesorios,2,22400,20,Medellín,online
+2025-12-11,Medias pack x3,Accesorios,1,18000,0,Barranquilla,online
+2025-11-02,Sandalias,Calzado,1,49600,20,Bogotá,online
+2025-12-27,Camiseta básica,Ropa,1,35000,0,Turbo,marketplace
+2026-02-19,Jean clásico,Ropa,1,62300,30,Bogotá,online
+2025-10-09,Jean clásico,Ropa,1,89000,0,Barranquilla,tienda_fisica
+2026-05-17,Sandalias,Calzado,1,43400,30,Barranquilla,online
+2026-01-16,Mochila urbana,Accesorios,1,62400,20,Medellín,tienda_fisica
+2026-02-25,Chaqueta impermeable,Ropa,2,117600,30,Barranquilla,marketplace
+2025-09-20,Jean clásico,Ropa,4,89000,0,Cali,online
+2025-10-13,Jean clásico,Ropa,1,89000,0,Medellín,online
+2026-03-08,Sandalias,Calzado,1,62000,0,Medellín,online
+2025-11-18,Mochila urbana,Accesorios,1,78000,0,Turbo,online
+2025-12-24,Gorra,Accesorios,1,25200,10,Barranquilla,online
+2026-04-16,Tenis running,Calzado,1,145000,0,Turbo,tienda_fisica
+2025-11-27,Chaqueta impermeable,Ropa,1,168000,0,Medellín,online
+2025-10-19,Jean clásico,Ropa,1,89000,0,Turbo,online
+2026-02-26,Sandalias,Calzado,3,62000,0,Medellín,online
+2025-11-11,Jean clásico,Ropa,3,89000,0,Cali,marketplace
+2026-03-26,Gorra,Accesorios,1,25200,10,Bogotá,online
+2025-10-22,Chaqueta impermeable,Ropa,1,151200,10,Barranquilla,marketplace
+2025-09-26,Gorra,Accesorios,1,28000,0,Barranquilla,online
+2026-03-04,Mochila urbana,Accesorios,1,78000,0,Barranquilla,marketplace
+2026-02-28,Jean clásico,Ropa,1,89000,0,Barranquilla,marketplace
+2026-03-15,Medias pack x3,Accesorios,3,12600,30,Medellín,marketplace
+2026-03-24,Mochila urbana,Accesorios,3,62400,20,Turbo,tienda_fisica
+2026-01-04,Chaqueta impermeable,Ropa,1,168000,0,Medellín,online
+2025-10-16,Jean clásico,Ropa,1,89000,0,Barranquilla,marketplace
+2025-12-27,Medias pack x3,Accesorios,1,16200,10,Medellín,tienda_fisica
+2026-03-05,Jean clásico,Ropa,3,89000,0,Medellín,online
+2026-04-09,Gorra,Accesorios,1,28000,0,Turbo,online
+2026-05-05,Gorra,Accesorios,1,28000,0,Medellín,marketplace
+2025-12-15,Jean clásico,Ropa,1,89000,0,Cali,marketplace
+2026-02-17,Jean clásico,Ropa,1,89000,0,Medellín,online
+2026-03-02,Gorra,Accesorios,1,28000,0,Cali,marketplace
+2026-02-17,Gorra,Accesorios,1,19600,30,Barranquilla,online
+2025-10-26,Medias pack x3,Accesorios,1,18000,0,Cali,online
+2026-03-08,Medias pack x3,Accesorios,1,14400,20,Cali,online
+2026-05-18,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,online
+2026-05-18,Chaqueta impermeable,Ropa,2,168000,0,Medellín,online
+2026-03-11,Sandalias,Calzado,1,62000,0,Turbo,tienda_fisica
+2025-08-25,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,marketplace
+2026-06-03,Mochila urbana,Accesorios,1,62400,20,Cali,marketplace
+2026-03-05,Tenis running,Calzado,1,145000,0,Cali,marketplace
+2026-06-08,Gorra,Accesorios,1,25200,10,Barranquilla,marketplace
+2025-08-02,Jean clásico,Ropa,1,89000,0,Barranquilla,marketplace
+2026-06-18,Medias pack x3,Accesorios,1,12600,30,Medellín,marketplace
+2025-08-25,Medias pack x3,Accesorios,1,18000,0,Turbo,online
+2026-06-27,Mochila urbana,Accesorios,2,54600,30,Medellín,online
+2025-09-22,Chaqueta impermeable,Ropa,1,168000,0,Medellín,online
+2025-12-19,Medias pack x3,Accesorios,2,16200,10,Medellín,tienda_fisica
+2026-03-26,Chaqueta impermeable,Ropa,1,168000,0,Medellín,online
+2026-01-15,Medias pack x3,Accesorios,2,18000,0,Medellín,marketplace
+2025-08-16,Camiseta básica,Ropa,1,35000,0,Barranquilla,online
+2026-04-16,Medias pack x3,Accesorios,2,18000,0,Cali,online
+2025-08-09,Tenis running,Calzado,1,145000,0,Turbo,online
+2026-06-19,Jean clásico,Ropa,1,89000,0,Cali,online
+2026-05-06,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,marketplace
+2026-03-13,Jean clásico,Ropa,1,80100,10,Bogotá,online
+2026-01-18,Sandalias,Calzado,1,62000,0,Turbo,marketplace
+2025-12-02,Sandalias,Calzado,1,62000,0,Medellín,online
+2025-11-22,Camiseta básica,Ropa,1,35000,0,Bogotá,online
+2026-05-08,Chaqueta impermeable,Ropa,3,134400,20,Turbo,online
+2025-12-27,Camiseta básica,Ropa,1,31500,10,Turbo,tienda_fisica
+2026-03-22,Gorra,Accesorios,3,28000,0,Bogotá,online
+2026-05-07,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,marketplace
+2026-02-15,Mochila urbana,Accesorios,1,54600,30,Bogotá,online
+2025-12-24,Chaqueta impermeable,Ropa,2,168000,0,Cali,marketplace
+2026-01-31,Medias pack x3,Accesorios,4,18000,0,Cali,online
+2025-10-21,Medias pack x3,Accesorios,1,18000,0,Turbo,online
+2025-12-12,Chaqueta impermeable,Ropa,1,117600,30,Barranquilla,online
+2026-01-09,Tenis running,Calzado,4,145000,0,Medellín,marketplace
+2025-12-15,Sandalias,Calzado,1,62000,0,Turbo,marketplace
+2025-10-07,Mochila urbana,Accesorios,4,54600,30,Medellín,online
+2026-04-25,Camiseta básica,Ropa,2,35000,0,Cali,marketplace
+2026-01-18,Chaqueta impermeable,Ropa,2,168000,0,Barranquilla,online
+2025-10-15,Gorra,Accesorios,1,28000,0,Medellín,marketplace
+2026-03-26,Medias pack x3,Accesorios,1,18000,0,Turbo,online
+2026-05-18,Camiseta básica,Ropa,2,35000,0,Barranquilla,online
+2025-11-05,Chaqueta impermeable,Ropa,1,168000,0,Cali,online
+2026-03-25,Camiseta básica,Ropa,2,35000,0,Turbo,marketplace
+2026-05-25,Sandalias,Calzado,1,43400,30,Turbo,tienda_fisica
+2026-05-17,Sandalias,Calzado,2,62000,0,Cali,online
+2026-06-01,Camiseta básica,Ropa,1,35000,0,Turbo,online
+2026-01-06,Mochila urbana,Accesorios,2,78000,0,Turbo,online
+2026-02-27,Jean clásico,Ropa,1,71200,20,Cali,marketplace
+2025-09-15,Mochila urbana,Accesorios,2,78000,0,Turbo,online
+2025-10-14,Chaqueta impermeable,Ropa,2,168000,0,Bogotá,online
+2025-10-11,Camiseta básica,Ropa,4,35000,0,Turbo,marketplace
+2025-11-18,Sandalias,Calzado,2,62000,0,Barranquilla,tienda_fisica
+2026-05-12,Sandalias,Calzado,2,55800,10,Cali,marketplace
+2025-09-24,Sandalias,Calzado,4,62000,0,Bogotá,online
+2025-11-01,Medias pack x3,Accesorios,1,18000,0,Medellín,tienda_fisica
+2026-03-09,Sandalias,Calzado,1,55800,10,Cali,marketplace
+2026-04-02,Medias pack x3,Accesorios,1,18000,0,Cali,online
+2025-12-30,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,tienda_fisica
+2026-02-27,Mochila urbana,Accesorios,2,62400,20,Bogotá,online
+2025-08-27,Sandalias,Calzado,1,55800,10,Turbo,online
+2025-11-25,Camiseta básica,Ropa,1,35000,0,Barranquilla,tienda_fisica
+2025-10-11,Tenis running,Calzado,1,116000,20,Turbo,marketplace
+2026-03-21,Camiseta básica,Ropa,1,35000,0,Barranquilla,online
+2025-08-16,Camiseta básica,Ropa,1,35000,0,Bogotá,tienda_fisica
+2026-03-02,Chaqueta impermeable,Ropa,2,168000,0,Bogotá,online
+2025-11-26,Sandalias,Calzado,1,62000,0,Bogotá,tienda_fisica
+2025-11-04,Chaqueta impermeable,Ropa,1,168000,0,Medellín,online
+2025-12-13,Sandalias,Calzado,1,49600,20,Bogotá,marketplace
+2025-10-31,Mochila urbana,Accesorios,1,78000,0,Turbo,tienda_fisica
+2025-11-17,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,tienda_fisica
+2026-03-29,Gorra,Accesorios,1,28000,0,Turbo,online
+2025-09-23,Jean clásico,Ropa,2,89000,0,Cali,marketplace
+2025-12-05,Chaqueta impermeable,Ropa,3,168000,0,Turbo,online
+2026-03-27,Camiseta básica,Ropa,1,35000,0,Turbo,tienda_fisica
+2025-09-30,Chaqueta impermeable,Ropa,1,168000,0,Turbo,marketplace
+2026-05-31,Mochila urbana,Accesorios,3,78000,0,Barranquilla,tienda_fisica
+2025-09-30,Chaqueta impermeable,Ropa,2,168000,0,Barranquilla,online
+2026-06-05,Medias pack x3,Accesorios,1,12600,30,Barranquilla,online
+2026-02-07,Camiseta básica,Ropa,1,35000,0,Barranquilla,online
+2026-04-16,Camiseta básica,Ropa,1,35000,0,Bogotá,online
+2025-10-09,Gorra,Accesorios,1,25200,10,Bogotá,marketplace
+2025-08-29,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,online
+2025-11-12,Camiseta básica,Ropa,1,31500,10,Barranquilla,marketplace
+2026-01-31,Mochila urbana,Accesorios,1,78000,0,Cali,online
+2026-04-09,Mochila urbana,Accesorios,1,78000,0,Barranquilla,tienda_fisica
+2026-02-03,Jean clásico,Ropa,1,89000,0,Turbo,tienda_fisica
+2025-08-01,Jean clásico,Ropa,1,71200,20,Turbo,tienda_fisica
+2025-11-23,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,tienda_fisica
+2025-08-04,Camiseta básica,Ropa,3,31500,10,Barranquilla,online
+2026-01-27,Sandalias,Calzado,4,49600,20,Cali,online
+2026-06-12,Sandalias,Calzado,4,62000,0,Turbo,online
+2026-03-10,Gorra,Accesorios,1,28000,0,Cali,online
+2025-12-12,Tenis running,Calzado,3,116000,20,Turbo,marketplace
+2026-01-02,Gorra,Accesorios,1,28000,0,Barranquilla,online
+2025-08-11,Mochila urbana,Accesorios,1,62400,20,Turbo,online
+2025-12-28,Mochila urbana,Accesorios,1,78000,0,Bogotá,tienda_fisica
+2025-12-13,Sandalias,Calzado,4,62000,0,Bogotá,online
+2026-05-05,Camiseta básica,Ropa,2,35000,0,Medellín,online
+2026-05-13,Chaqueta impermeable,Ropa,1,168000,0,Turbo,tienda_fisica
+2026-05-04,Medias pack x3,Accesorios,1,14400,20,Bogotá,tienda_fisica
+2026-03-29,Gorra,Accesorios,1,28000,0,Medellín,online
+2025-11-24,Gorra,Accesorios,1,28000,0,Cali,online
+2025-08-03,Chaqueta impermeable,Ropa,2,151200,10,Turbo,online
+2026-06-04,Mochila urbana,Accesorios,1,78000,0,Bogotá,marketplace
+2026-01-21,Gorra,Accesorios,2,25200,10,Bogotá,marketplace
+2025-09-06,Chaqueta impermeable,Ropa,1,168000,0,Medellín,tienda_fisica
+2026-05-11,Camiseta básica,Ropa,1,35000,0,Cali,tienda_fisica
+2026-02-07,Chaqueta impermeable,Ropa,2,168000,0,Turbo,marketplace
+2025-08-06,Medias pack x3,Accesorios,2,18000,0,Turbo,online
+2025-09-18,Tenis running,Calzado,2,145000,0,Medellín,online
+2025-08-17,Camiseta básica,Ropa,1,35000,0,Medellín,online
+2026-04-15,Medias pack x3,Accesorios,1,18000,0,Cali,tienda_fisica
+2026-05-08,Mochila urbana,Accesorios,1,78000,0,Bogotá,online
+2025-08-18,Medias pack x3,Accesorios,1,18000,0,Barranquilla,tienda_fisica
+2026-02-27,Mochila urbana,Accesorios,1,70200,10,Bogotá,marketplace
+2026-01-11,Jean clásico,Ropa,1,89000,0,Turbo,online
+2026-06-15,Tenis running,Calzado,3,145000,0,Cali,online
+2026-05-28,Chaqueta impermeable,Ropa,1,168000,0,Medellín,online
+2026-06-12,Camiseta básica,Ropa,2,35000,0,Turbo,tienda_fisica
+2025-12-25,Mochila urbana,Accesorios,1,78000,0,Cali,marketplace
+2026-03-11,Sandalias,Calzado,1,62000,0,Barranquilla,tienda_fisica
+2026-05-27,Medias pack x3,Accesorios,2,18000,0,Barranquilla,online
+2026-01-04,Gorra,Accesorios,1,19600,30,Bogotá,online
+2025-12-30,Tenis running,Calzado,2,101500,30,Bogotá,marketplace
+2025-10-04,Mochila urbana,Accesorios,2,78000,0,Medellín,tienda_fisica
+2025-11-08,Sandalias,Calzado,1,62000,0,Medellín,marketplace
+2025-08-11,Jean clásico,Ropa,2,89000,0,Medellín,online
+2026-05-20,Medias pack x3,Accesorios,2,18000,0,Turbo,marketplace
+2026-01-19,Jean clásico,Ropa,1,89000,0,Barranquilla,tienda_fisica
+2026-02-21,Sandalias,Calzado,3,62000,0,Medellín,tienda_fisica
+2025-11-13,Chaqueta impermeable,Ropa,3,151200,10,Medellín,marketplace
+2025-12-25,Chaqueta impermeable,Ropa,3,168000,0,Medellín,online
+2026-04-29,Chaqueta impermeable,Ropa,1,168000,0,Turbo,tienda_fisica
+2025-10-31,Mochila urbana,Accesorios,1,70200,10,Turbo,online
+2026-01-29,Jean clásico,Ropa,1,89000,0,Cali,online
+2026-03-29,Tenis running,Calzado,1,145000,0,Medellín,online
+2026-02-13,Sandalias,Calzado,1,62000,0,Barranquilla,marketplace
+2026-04-17,Chaqueta impermeable,Ropa,1,168000,0,Cali,online
+2025-10-24,Sandalias,Calzado,1,62000,0,Medellín,online
+2026-04-20,Gorra,Accesorios,1,25200,10,Barranquilla,marketplace
+2026-04-24,Tenis running,Calzado,1,101500,30,Bogotá,online
+2026-01-07,Sandalias,Calzado,1,62000,0,Turbo,tienda_fisica
+2025-11-01,Sandalias,Calzado,1,49600,20,Medellín,tienda_fisica
+2025-11-25,Medias pack x3,Accesorios,2,14400,20,Turbo,online
+2026-02-23,Medias pack x3,Accesorios,1,18000,0,Cali,online
+2025-09-13,Camiseta básica,Ropa,2,31500,10,Barranquilla,online
+2026-04-01,Gorra,Accesorios,2,19600,30,Medellín,online
+2026-03-20,Jean clásico,Ropa,3,71200,20,Cali,online
+2025-12-02,Chaqueta impermeable,Ropa,1,151200,10,Cali,online
+2026-03-06,Tenis running,Calzado,2,145000,0,Medellín,online
+2026-06-12,Mochila urbana,Accesorios,4,70200,10,Barranquilla,marketplace
+2026-05-30,Mochila urbana,Accesorios,1,70200,10,Turbo,tienda_fisica
+2025-12-25,Chaqueta impermeable,Ropa,1,151200,10,Bogotá,tienda_fisica
+2025-12-22,Chaqueta impermeable,Ropa,2,134400,20,Cali,marketplace
+2025-08-13,Chaqueta impermeable,Ropa,1,168000,0,Medellín,online
+2025-09-18,Gorra,Accesorios,2,25200,10,Turbo,online
+2025-12-06,Tenis running,Calzado,2,145000,0,Turbo,marketplace
+2026-01-29,Sandalias,Calzado,3,62000,0,Cali,tienda_fisica
+2026-03-01,Tenis running,Calzado,1,116000,20,Barranquilla,online
+2026-06-21,Medias pack x3,Accesorios,3,16200,10,Barranquilla,marketplace
+2026-02-13,Sandalias,Calzado,1,62000,0,Bogotá,online
+2025-11-27,Jean clásico,Ropa,2,80100,10,Cali,marketplace
+2026-02-14,Chaqueta impermeable,Ropa,2,168000,0,Cali,marketplace
+2026-02-20,Sandalias,Calzado,1,62000,0,Barranquilla,online
+2026-06-24,Jean clásico,Ropa,4,89000,0,Turbo,online
+2025-12-11,Jean clásico,Ropa,2,89000,0,Barranquilla,tienda_fisica
+2026-03-18,Sandalias,Calzado,3,62000,0,Bogotá,marketplace
+2026-03-14,Gorra,Accesorios,1,25200,10,Turbo,online
+2026-02-04,Medias pack x3,Accesorios,1,18000,0,Turbo,marketplace
+2025-09-29,Camiseta básica,Ropa,1,35000,0,Bogotá,tienda_fisica
+2026-04-26,Medias pack x3,Accesorios,1,18000,0,Bogotá,online
+2025-08-05,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,online
+2025-09-03,Gorra,Accesorios,3,28000,0,Turbo,marketplace
+2026-03-24,Camiseta básica,Ropa,1,31500,10,Turbo,online
+2026-01-12,Chaqueta impermeable,Ropa,3,168000,0,Medellín,online
+2025-09-14,Jean clásico,Ropa,2,89000,0,Barranquilla,online
+2025-08-28,Jean clásico,Ropa,1,89000,0,Bogotá,marketplace
+2026-06-04,Sandalias,Calzado,1,62000,0,Medellín,marketplace
+2026-04-24,Gorra,Accesorios,2,28000,0,Cali,online
+2025-11-05,Mochila urbana,Accesorios,3,78000,0,Turbo,tienda_fisica
+2026-06-09,Tenis running,Calzado,4,145000,0,Turbo,marketplace
+2026-01-16,Tenis running,Calzado,2,145000,0,Barranquilla,online
+2026-05-06,Camiseta básica,Ropa,2,24500,30,Cali,online
+2026-05-30,Camiseta básica,Ropa,3,35000,0,Medellín,marketplace
+2026-03-14,Jean clásico,Ropa,4,89000,0,Barranquilla,online
+2025-08-26,Sandalias,Calzado,1,43400,30,Barranquilla,tienda_fisica
+2026-01-05,Sandalias,Calzado,3,62000,0,Cali,online
+2026-03-19,Medias pack x3,Accesorios,1,16200,10,Medellín,tienda_fisica
+2026-02-07,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,online
+2025-08-29,Tenis running,Calzado,1,145000,0,Cali,online
+2025-12-27,Mochila urbana,Accesorios,2,78000,0,Bogotá,marketplace
+2025-09-25,Camiseta básica,Ropa,2,28000,20,Barranquilla,online
+2025-11-05,Medias pack x3,Accesorios,1,12600,30,Bogotá,tienda_fisica
+2026-05-20,Jean clásico,Ropa,1,89000,0,Cali,online
+2026-04-18,Chaqueta impermeable,Ropa,4,168000,0,Barranquilla,online
+2025-10-04,Medias pack x3,Accesorios,1,16200,10,Barranquilla,online
+2025-12-02,Medias pack x3,Accesorios,2,14400,20,Medellín,online
+2025-09-12,Chaqueta impermeable,Ropa,3,168000,0,Turbo,online
+2026-01-22,Chaqueta impermeable,Ropa,2,168000,0,Bogotá,tienda_fisica
+2026-04-17,Gorra,Accesorios,2,25200,10,Bogotá,online
+2026-02-26,Sandalias,Calzado,1,62000,0,Medellín,tienda_fisica
+2026-05-16,Jean clásico,Ropa,1,89000,0,Medellín,online
+2026-03-28,Jean clásico,Ropa,3,89000,0,Barranquilla,marketplace
+2026-06-24,Sandalias,Calzado,2,62000,0,Turbo,marketplace
+2026-02-08,Camiseta básica,Ropa,2,35000,0,Bogotá,online
+2025-12-09,Gorra,Accesorios,1,22400,20,Cali,tienda_fisica
+2025-10-15,Tenis running,Calzado,1,130500,10,Cali,online
+2025-10-06,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,online
+2025-10-12,Chaqueta impermeable,Ropa,3,151200,10,Bogotá,online
+2026-03-07,Tenis running,Calzado,2,145000,0,Cali,online
+2025-09-18,Mochila urbana,Accesorios,1,78000,0,Medellín,tienda_fisica
+2026-06-25,Camiseta básica,Ropa,1,35000,0,Bogotá,marketplace
+2026-05-22,Tenis running,Calzado,4,145000,0,Medellín,tienda_fisica
+2025-12-19,Tenis running,Calzado,4,116000,20,Turbo,online
+2025-12-28,Medias pack x3,Accesorios,1,12600,30,Barranquilla,online
+2026-04-01,Tenis running,Calzado,1,145000,0,Medellín,online
+2026-03-26,Medias pack x3,Accesorios,2,18000,0,Cali,online
+2026-04-08,Camiseta básica,Ropa,1,31500,10,Barranquilla,online
+2026-02-19,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,marketplace
+2025-10-22,Chaqueta impermeable,Ropa,1,151200,10,Cali,online
+2026-02-02,Tenis running,Calzado,1,130500,10,Barranquilla,tienda_fisica
+2026-01-17,Sandalias,Calzado,1,62000,0,Medellín,online
+2026-01-26,Medias pack x3,Accesorios,1,18000,0,Cali,online
+2025-09-13,Camiseta básica,Ropa,1,28000,20,Turbo,online
+2026-06-05,Medias pack x3,Accesorios,1,18000,0,Medellín,online
+2026-04-29,Chaqueta impermeable,Ropa,1,168000,0,Medellín,online
+2025-10-14,Sandalias,Calzado,2,49600,20,Barranquilla,online
+2026-05-26,Jean clásico,Ropa,1,71200,20,Medellín,tienda_fisica
+2025-10-12,Medias pack x3,Accesorios,1,16200,10,Turbo,online
+2025-09-16,Camiseta básica,Ropa,1,24500,30,Cali,marketplace
+2025-10-18,Sandalias,Calzado,4,55800,10,Bogotá,online
+2025-12-14,Gorra,Accesorios,3,28000,0,Turbo,tienda_fisica
+2026-05-04,Medias pack x3,Accesorios,1,16200,10,Bogotá,online
+2025-08-31,Camiseta básica,Ropa,2,28000,20,Turbo,tienda_fisica
+2026-06-21,Jean clásico,Ropa,1,89000,0,Turbo,marketplace
+2025-08-22,Sandalias,Calzado,4,62000,0,Cali,online
+2025-10-06,Jean clásico,Ropa,1,89000,0,Barranquilla,online
+2025-10-01,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,online
+2026-02-28,Camiseta básica,Ropa,1,35000,0,Barranquilla,tienda_fisica
+2025-11-22,Mochila urbana,Accesorios,1,62400,20,Bogotá,online
+2026-05-18,Camiseta básica,Ropa,2,24500,30,Bogotá,online
+2026-03-15,Sandalias,Calzado,2,62000,0,Barranquilla,online
+2025-12-03,Tenis running,Calzado,2,130500,10,Bogotá,online
+2025-11-01,Gorra,Accesorios,3,25200,10,Turbo,online
+2026-04-23,Gorra,Accesorios,4,19600,30,Medellín,online
+2026-01-03,Camiseta básica,Ropa,1,28000,20,Bogotá,marketplace
+2026-02-21,Sandalias,Calzado,2,55800,10,Cali,online
+2026-05-25,Mochila urbana,Accesorios,1,78000,0,Bogotá,online
+2026-01-16,Camiseta básica,Ropa,1,35000,0,Cali,tienda_fisica
+2026-04-21,Medias pack x3,Accesorios,1,18000,0,Medellín,online
+2025-11-03,Jean clásico,Ropa,3,89000,0,Bogotá,online
+2025-08-25,Tenis running,Calzado,1,145000,0,Bogotá,online
+2025-12-21,Gorra,Accesorios,2,25200,10,Barranquilla,online
+2025-10-11,Tenis running,Calzado,1,145000,0,Medellín,online
+2026-05-14,Mochila urbana,Accesorios,3,54600,30,Cali,online
+2026-03-26,Camiseta básica,Ropa,1,35000,0,Barranquilla,online
+2026-04-09,Jean clásico,Ropa,2,89000,0,Turbo,online
+2026-01-18,Camiseta básica,Ropa,1,35000,0,Barranquilla,tienda_fisica
+2025-11-08,Jean clásico,Ropa,1,71200,20,Turbo,marketplace
+2025-08-29,Tenis running,Calzado,1,145000,0,Bogotá,online
+2025-09-06,Gorra,Accesorios,2,28000,0,Medellín,online
+2025-12-24,Chaqueta impermeable,Ropa,2,168000,0,Bogotá,online
+2025-11-17,Jean clásico,Ropa,1,89000,0,Medellín,online
+2026-05-17,Mochila urbana,Accesorios,2,78000,0,Barranquilla,marketplace
+2026-01-02,Camiseta básica,Ropa,1,31500,10,Barranquilla,tienda_fisica
+2025-09-24,Tenis running,Calzado,2,116000,20,Medellín,online
+2026-05-31,Tenis running,Calzado,1,145000,0,Turbo,tienda_fisica
+2026-05-15,Chaqueta impermeable,Ropa,1,117600,30,Barranquilla,online
+2025-12-16,Mochila urbana,Accesorios,1,78000,0,Bogotá,marketplace
+2025-09-03,Mochila urbana,Accesorios,1,78000,0,Medellín,marketplace
+2025-08-14,Gorra,Accesorios,3,22400,20,Medellín,tienda_fisica
+2025-08-13,Camiseta básica,Ropa,3,35000,0,Cali,tienda_fisica
+2025-11-18,Jean clásico,Ropa,1,89000,0,Medellín,online
+2025-08-20,Tenis running,Calzado,1,145000,0,Cali,tienda_fisica
+2026-04-08,Gorra,Accesorios,1,28000,0,Medellín,marketplace
+2025-11-01,Tenis running,Calzado,1,145000,0,Turbo,online
+2025-08-23,Mochila urbana,Accesorios,2,54600,30,Cali,marketplace
+2026-04-21,Medias pack x3,Accesorios,1,18000,0,Turbo,online
+2026-04-15,Gorra,Accesorios,1,28000,0,Bogotá,tienda_fisica
+2026-02-17,Mochila urbana,Accesorios,2,78000,0,Turbo,online
+2025-11-24,Jean clásico,Ropa,1,89000,0,Medellín,marketplace
+2026-03-06,Chaqueta impermeable,Ropa,2,168000,0,Medellín,online
+2025-12-10,Sandalias,Calzado,2,62000,0,Cali,tienda_fisica
+2025-09-28,Tenis running,Calzado,2,130500,10,Turbo,online
+2025-12-03,Camiseta básica,Ropa,2,31500,10,Turbo,online
+2026-03-19,Camiseta básica,Ropa,1,28000,20,Cali,online
+2025-10-23,Chaqueta impermeable,Ropa,2,151200,10,Cali,online
+2025-08-12,Mochila urbana,Accesorios,1,78000,0,Barranquilla,online
+2025-09-18,Jean clásico,Ropa,1,71200,20,Bogotá,marketplace
+2025-11-02,Camiseta básica,Ropa,1,35000,0,Bogotá,online
+2025-12-17,Mochila urbana,Accesorios,1,78000,0,Cali,online
+2025-11-24,Medias pack x3,Accesorios,1,18000,0,Barranquilla,marketplace
+2026-02-05,Tenis running,Calzado,1,101500,30,Medellín,tienda_fisica
+2025-11-09,Jean clásico,Ropa,3,89000,0,Barranquilla,marketplace
+2025-12-12,Tenis running,Calzado,1,101500,30,Barranquilla,marketplace
+2025-08-02,Jean clásico,Ropa,2,89000,0,Medellín,online
+2026-03-27,Mochila urbana,Accesorios,1,70200,10,Barranquilla,marketplace
+2025-09-17,Tenis running,Calzado,1,145000,0,Turbo,marketplace
+2025-12-10,Tenis running,Calzado,3,145000,0,Turbo,tienda_fisica
+2026-02-21,Sandalias,Calzado,2,43400,30,Cali,online
+2026-03-31,Gorra,Accesorios,2,22400,20,Barranquilla,online
+2026-02-28,Sandalias,Calzado,1,62000,0,Cali,online
+2026-02-28,Chaqueta impermeable,Ropa,1,134400,20,Medellín,online
+2026-01-10,Jean clásico,Ropa,1,89000,0,Barranquilla,marketplace
+2026-04-10,Camiseta básica,Ropa,4,31500,10,Cali,online
+2025-12-23,Tenis running,Calzado,1,130500,10,Cali,marketplace
+2025-10-05,Tenis running,Calzado,1,130500,10,Turbo,tienda_fisica
+2026-04-07,Gorra,Accesorios,2,25200,10,Cali,marketplace
+2026-03-21,Jean clásico,Ropa,2,89000,0,Bogotá,tienda_fisica
+2026-04-28,Camiseta básica,Ropa,1,35000,0,Medellín,online
+2026-05-06,Gorra,Accesorios,4,28000,0,Cali,marketplace
+2025-08-26,Jean clásico,Ropa,1,80100,10,Cali,online
+2025-10-23,Chaqueta impermeable,Ropa,2,117600,30,Bogotá,online
+2026-05-01,Sandalias,Calzado,1,62000,0,Turbo,online
+2025-11-30,Tenis running,Calzado,2,145000,0,Barranquilla,tienda_fisica
+2025-11-30,Medias pack x3,Accesorios,2,18000,0,Cali,marketplace
+2026-03-03,Sandalias,Calzado,1,62000,0,Medellín,marketplace
+2025-08-03,Sandalias,Calzado,2,62000,0,Barranquilla,online
+2026-06-11,Mochila urbana,Accesorios,2,78000,0,Turbo,online
+2026-04-26,Camiseta básica,Ropa,1,35000,0,Turbo,online
+2026-02-28,Gorra,Accesorios,1,19600,30,Bogotá,online
+2025-09-16,Medias pack x3,Accesorios,2,18000,0,Turbo,online
+2026-03-18,Gorra,Accesorios,1,28000,0,Cali,online
+2025-12-27,Mochila urbana,Accesorios,1,78000,0,Cali,marketplace
+2025-11-28,Camiseta básica,Ropa,2,35000,0,Bogotá,online
+2025-11-30,Camiseta básica,Ropa,1,24500,30,Barranquilla,online
+2026-03-06,Jean clásico,Ropa,4,71200,20,Cali,online
+2025-08-25,Chaqueta impermeable,Ropa,1,117600,30,Turbo,online
+2025-11-30,Chaqueta impermeable,Ropa,1,168000,0,Cali,online
+2026-01-28,Medias pack x3,Accesorios,1,18000,0,Barranquilla,online
+2025-11-27,Tenis running,Calzado,2,116000,20,Bogotá,online
+2025-11-23,Gorra,Accesorios,2,22400,20,Barranquilla,marketplace
+2026-04-07,Medias pack x3,Accesorios,1,18000,0,Barranquilla,online
+2026-02-05,Sandalias,Calzado,1,62000,0,Bogotá,online
+2026-05-05,Camiseta básica,Ropa,1,31500,10,Turbo,online
+2026-01-24,Sandalias,Calzado,1,62000,0,Turbo,tienda_fisica
+2026-03-09,Medias pack x3,Accesorios,1,18000,0,Bogotá,marketplace
+2026-02-21,Sandalias,Calzado,1,43400,30,Medellín,marketplace
+2026-05-16,Tenis running,Calzado,2,145000,0,Bogotá,online
+2025-08-08,Chaqueta impermeable,Ropa,3,117600,30,Barranquilla,online
+2026-02-09,Tenis running,Calzado,3,145000,0,Turbo,online
+2025-12-20,Chaqueta impermeable,Ropa,1,168000,0,Cali,tienda_fisica
+2025-12-10,Mochila urbana,Accesorios,4,78000,0,Medellín,tienda_fisica
+2025-08-13,Tenis running,Calzado,3,145000,0,Cali,online
+2026-02-22,Medias pack x3,Accesorios,2,18000,0,Turbo,online
+2026-06-16,Mochila urbana,Accesorios,1,78000,0,Medellín,online
+2025-11-19,Mochila urbana,Accesorios,1,78000,0,Bogotá,tienda_fisica
+2026-06-08,Gorra,Accesorios,1,19600,30,Turbo,tienda_fisica
+2026-01-04,Jean clásico,Ropa,2,89000,0,Barranquilla,marketplace
+2026-06-01,Gorra,Accesorios,1,28000,0,Medellín,marketplace
+2025-08-16,Jean clásico,Ropa,3,89000,0,Bogotá,online
+2025-09-03,Sandalias,Calzado,3,62000,0,Bogotá,tienda_fisica
+2026-01-02,Sandalias,Calzado,1,62000,0,Bogotá,marketplace
+2025-09-05,Tenis running,Calzado,2,145000,0,Barranquilla,online
+2026-01-20,Jean clásico,Ropa,1,89000,0,Cali,tienda_fisica
+2025-12-31,Gorra,Accesorios,3,28000,0,Bogotá,online
+2026-01-17,Medias pack x3,Accesorios,4,18000,0,Turbo,online
+2026-01-17,Jean clásico,Ropa,2,89000,0,Bogotá,tienda_fisica
+2026-01-27,Tenis running,Calzado,1,145000,0,Bogotá,online
+2026-04-17,Camiseta básica,Ropa,4,35000,0,Barranquilla,online
+2025-11-12,Mochila urbana,Accesorios,1,78000,0,Barranquilla,online
+2026-05-13,Sandalias,Calzado,2,49600,20,Cali,online
+2025-10-30,Tenis running,Calzado,1,145000,0,Bogotá,tienda_fisica
+2025-10-02,Sandalias,Calzado,1,62000,0,Bogotá,marketplace
+2025-10-14,Mochila urbana,Accesorios,1,78000,0,Cali,online
+2025-08-03,Chaqueta impermeable,Ropa,1,151200,10,Medellín,marketplace
+2025-08-01,Chaqueta impermeable,Ropa,2,151200,10,Turbo,marketplace
+2026-02-12,Tenis running,Calzado,1,145000,0,Barranquilla,tienda_fisica
+2026-03-09,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,online
+2026-04-12,Medias pack x3,Accesorios,1,18000,0,Barranquilla,tienda_fisica
+2025-11-17,Tenis running,Calzado,1,130500,10,Cali,tienda_fisica
+2025-08-28,Gorra,Accesorios,1,22400,20,Bogotá,online
+2025-11-21,Sandalias,Calzado,1,55800,10,Medellín,marketplace
+2026-02-05,Chaqueta impermeable,Ropa,2,134400,20,Bogotá,marketplace
+2025-12-09,Medias pack x3,Accesorios,2,14400,20,Bogotá,online
+2026-05-05,Tenis running,Calzado,3,145000,0,Medellín,tienda_fisica
+2026-05-27,Sandalias,Calzado,1,62000,0,Turbo,online
+2025-12-18,Medias pack x3,Accesorios,1,18000,0,Turbo,marketplace
+2026-05-21,Mochila urbana,Accesorios,1,70200,10,Turbo,online
+2025-11-20,Medias pack x3,Accesorios,4,14400,20,Bogotá,online
+2026-05-27,Medias pack x3,Accesorios,2,18000,0,Cali,marketplace
+2026-01-09,Chaqueta impermeable,Ropa,1,151200,10,Bogotá,online
+2026-02-15,Jean clásico,Ropa,1,62300,30,Medellín,online
+2026-03-24,Gorra,Accesorios,1,19600,30,Medellín,marketplace
+2026-06-22,Tenis running,Calzado,1,145000,0,Cali,marketplace
+2026-06-13,Camiseta básica,Ropa,1,35000,0,Cali,online
+2025-08-18,Jean clásico,Ropa,1,89000,0,Barranquilla,online
+2025-10-12,Jean clásico,Ropa,1,89000,0,Cali,online
+2025-11-14,Gorra,Accesorios,1,28000,0,Barranquilla,marketplace
+2026-03-24,Sandalias,Calzado,3,55800,10,Cali,online
+2026-03-31,Camiseta básica,Ropa,2,35000,0,Cali,online
+2025-08-18,Medias pack x3,Accesorios,1,18000,0,Barranquilla,marketplace
+2025-11-25,Sandalias,Calzado,3,62000,0,Bogotá,online
+2026-05-08,Chaqueta impermeable,Ropa,2,151200,10,Medellín,online
+2026-04-20,Jean clásico,Ropa,1,62300,30,Bogotá,online
+2025-10-22,Sandalias,Calzado,1,62000,0,Cali,online
+2025-10-18,Medias pack x3,Accesorios,1,16200,10,Turbo,online
+2025-08-07,Chaqueta impermeable,Ropa,1,134400,20,Bogotá,online
+2026-04-27,Sandalias,Calzado,3,62000,0,Cali,tienda_fisica
+2026-04-23,Gorra,Accesorios,1,28000,0,Turbo,online
+2026-05-20,Jean clásico,Ropa,2,71200,20,Barranquilla,online
+2026-05-13,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,marketplace
+2026-04-28,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,online
+2025-08-02,Camiseta básica,Ropa,2,24500,30,Turbo,online
+2026-03-27,Mochila urbana,Accesorios,1,78000,0,Barranquilla,online
+2026-02-13,Jean clásico,Ropa,1,89000,0,Cali,marketplace
+2025-10-18,Jean clásico,Ropa,1,89000,0,Bogotá,marketplace
+2025-08-28,Mochila urbana,Accesorios,1,78000,0,Medellín,online
+2026-03-19,Tenis running,Calzado,2,116000,20,Turbo,online
+2026-06-05,Mochila urbana,Accesorios,2,54600,30,Barranquilla,online
+2026-05-04,Sandalias,Calzado,1,43400,30,Cali,online
+2026-05-23,Gorra,Accesorios,1,19600,30,Turbo,tienda_fisica
+2025-08-30,Mochila urbana,Accesorios,1,78000,0,Bogotá,online
+2026-01-09,Jean clásico,Ropa,2,89000,0,Cali,online
+2025-08-16,Sandalias,Calzado,1,62000,0,Medellín,online
+2026-06-04,Jean clásico,Ropa,1,89000,0,Barranquilla,marketplace
+2026-02-06,Medias pack x3,Accesorios,2,18000,0,Turbo,tienda_fisica
+2026-02-27,Sandalias,Calzado,1,62000,0,Medellín,online
+2026-01-09,Camiseta básica,Ropa,1,35000,0,Bogotá,tienda_fisica
+2025-08-17,Sandalias,Calzado,1,43400,30,Bogotá,online
+2026-01-28,Jean clásico,Ropa,3,89000,0,Medellín,tienda_fisica
+2025-08-08,Tenis running,Calzado,1,145000,0,Barranquilla,marketplace
+2026-01-14,Camiseta básica,Ropa,2,35000,0,Turbo,marketplace
+2026-04-22,Jean clásico,Ropa,1,71200,20,Turbo,marketplace
+2025-10-05,Mochila urbana,Accesorios,1,62400,20,Turbo,marketplace
+2026-01-31,Camiseta básica,Ropa,2,35000,0,Turbo,tienda_fisica
+2025-08-28,Camiseta básica,Ropa,2,24500,30,Medellín,online
+2025-10-10,Chaqueta impermeable,Ropa,1,168000,0,Cali,online
+2026-04-26,Mochila urbana,Accesorios,1,70200,10,Barranquilla,online
+2025-09-17,Medias pack x3,Accesorios,2,14400,20,Barranquilla,tienda_fisica
+2026-04-02,Medias pack x3,Accesorios,2,18000,0,Bogotá,marketplace
+2026-05-27,Camiseta básica,Ropa,2,35000,0,Cali,online
+2026-06-02,Mochila urbana,Accesorios,3,78000,0,Turbo,marketplace
+2025-08-28,Gorra,Accesorios,1,28000,0,Barranquilla,online
+2025-09-03,Chaqueta impermeable,Ropa,2,168000,0,Turbo,marketplace
+2025-09-09,Chaqueta impermeable,Ropa,2,168000,0,Cali,online
+2026-05-12,Chaqueta impermeable,Ropa,3,168000,0,Medellín,marketplace
+2026-06-01,Medias pack x3,Accesorios,3,18000,0,Bogotá,online
+2025-10-02,Gorra,Accesorios,1,28000,0,Turbo,marketplace
+2025-08-06,Gorra,Accesorios,2,28000,0,Bogotá,online
+2026-01-27,Camiseta básica,Ropa,2,35000,0,Cali,marketplace
+2025-08-05,Medias pack x3,Accesorios,1,18000,0,Turbo,tienda_fisica
+2025-09-02,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,marketplace
+2026-04-28,Tenis running,Calzado,1,145000,0,Bogotá,online
+2025-12-08,Tenis running,Calzado,1,145000,0,Cali,online
+2025-09-25,Camiseta básica,Ropa,3,35000,0,Turbo,online
+2025-12-16,Medias pack x3,Accesorios,2,18000,0,Turbo,online
+2026-05-05,Sandalias,Calzado,1,43400,30,Bogotá,online
+2026-02-01,Gorra,Accesorios,1,28000,0,Medellín,tienda_fisica
+2026-01-01,Camiseta básica,Ropa,1,28000,20,Medellín,online
+2026-04-15,Tenis running,Calzado,1,130500,10,Barranquilla,tienda_fisica
+2025-10-26,Sandalias,Calzado,1,62000,0,Bogotá,online
+2026-05-16,Tenis running,Calzado,2,145000,0,Cali,marketplace
+2026-04-28,Jean clásico,Ropa,1,89000,0,Cali,marketplace
+2025-10-29,Tenis running,Calzado,3,145000,0,Barranquilla,marketplace
+2026-03-05,Medias pack x3,Accesorios,2,18000,0,Cali,online
+2025-12-07,Camiseta básica,Ropa,1,35000,0,Medellín,tienda_fisica
+2026-05-27,Sandalias,Calzado,4,62000,0,Bogotá,online
+2025-08-08,Medias pack x3,Accesorios,2,18000,0,Medellín,online
+2026-06-02,Jean clásico,Ropa,1,80100,10,Cali,online
+2026-01-16,Camiseta básica,Ropa,1,35000,0,Barranquilla,tienda_fisica
+2025-10-24,Jean clásico,Ropa,1,71200,20,Bogotá,online
+2026-01-20,Gorra,Accesorios,1,28000,0,Barranquilla,marketplace
+2025-12-09,Mochila urbana,Accesorios,1,78000,0,Barranquilla,tienda_fisica
+2026-05-14,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,tienda_fisica
+2026-01-16,Chaqueta impermeable,Ropa,3,168000,0,Turbo,online
+2026-03-15,Mochila urbana,Accesorios,4,70200,10,Turbo,tienda_fisica
+2025-08-25,Tenis running,Calzado,2,101500,30,Cali,online
+2025-10-04,Tenis running,Calzado,1,145000,0,Bogotá,online
+2026-05-10,Gorra,Accesorios,1,28000,0,Medellín,online
+2025-08-30,Mochila urbana,Accesorios,1,78000,0,Medellín,marketplace
+2026-04-11,Gorra,Accesorios,4,28000,0,Medellín,online
+2026-06-21,Tenis running,Calzado,1,145000,0,Barranquilla,online
+2026-05-23,Chaqueta impermeable,Ropa,1,168000,0,Cali,online
+2026-05-05,Chaqueta impermeable,Ropa,4,168000,0,Medellín,marketplace
+2025-11-10,Jean clásico,Ropa,3,89000,0,Cali,marketplace
+2025-09-03,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,online
+2025-08-28,Chaqueta impermeable,Ropa,3,168000,0,Turbo,tienda_fisica
+2025-10-30,Camiseta básica,Ropa,1,28000,20,Barranquilla,marketplace
+2025-12-06,Jean clásico,Ropa,2,89000,0,Bogotá,tienda_fisica
+2026-04-03,Tenis running,Calzado,1,130500,10,Barranquilla,marketplace
+2025-10-15,Camiseta básica,Ropa,3,35000,0,Turbo,online
+2026-04-12,Mochila urbana,Accesorios,2,78000,0,Barranquilla,marketplace
+2025-11-20,Gorra,Accesorios,3,28000,0,Cali,online
+2025-09-30,Tenis running,Calzado,1,145000,0,Medellín,tienda_fisica
+2025-09-15,Jean clásico,Ropa,1,89000,0,Cali,marketplace
+2026-02-05,Sandalias,Calzado,3,62000,0,Bogotá,online
+2026-03-14,Mochila urbana,Accesorios,2,78000,0,Turbo,online
+2026-05-25,Gorra,Accesorios,1,28000,0,Turbo,online
+2025-10-18,Gorra,Accesorios,2,25200,10,Medellín,online
+2026-02-18,Camiseta básica,Ropa,1,35000,0,Barranquilla,online
+2026-01-02,Medias pack x3,Accesorios,1,16200,10,Cali,online
+2026-02-08,Gorra,Accesorios,1,28000,0,Cali,marketplace
+2026-06-24,Jean clásico,Ropa,4,89000,0,Barranquilla,online
+2026-03-28,Mochila urbana,Accesorios,1,78000,0,Barranquilla,tienda_fisica
+2026-06-11,Sandalias,Calzado,1,62000,0,Medellín,online
+2025-09-26,Jean clásico,Ropa,1,89000,0,Turbo,online
+2026-04-29,Tenis running,Calzado,1,101500,30,Cali,marketplace
+2025-12-15,Sandalias,Calzado,1,62000,0,Bogotá,tienda_fisica
+2026-06-14,Jean clásico,Ropa,1,89000,0,Turbo,online
+2025-12-17,Medias pack x3,Accesorios,1,18000,0,Turbo,marketplace
+2025-12-16,Camiseta básica,Ropa,1,35000,0,Medellín,marketplace
+2026-05-25,Chaqueta impermeable,Ropa,2,151200,10,Medellín,online
+2026-04-23,Mochila urbana,Accesorios,1,70200,10,Turbo,online
+2025-10-22,Mochila urbana,Accesorios,1,78000,0,Barranquilla,online
+2026-01-31,Medias pack x3,Accesorios,2,18000,0,Cali,online
+2026-05-07,Sandalias,Calzado,2,43400,30,Medellín,tienda_fisica
+2026-05-30,Medias pack x3,Accesorios,1,18000,0,Cali,marketplace
+2026-04-05,Camiseta básica,Ropa,1,35000,0,Bogotá,online
+2026-06-11,Jean clásico,Ropa,1,89000,0,Bogotá,online
+2026-06-17,Medias pack x3,Accesorios,3,16200,10,Medellín,tienda_fisica
+2026-06-02,Mochila urbana,Accesorios,4,70200,10,Cali,online
+2026-05-19,Camiseta básica,Ropa,1,28000,20,Turbo,tienda_fisica
+2026-04-15,Chaqueta impermeable,Ropa,1,168000,0,Turbo,online
+2025-10-22,Mochila urbana,Accesorios,1,70200,10,Bogotá,online
+2026-06-09,Sandalias,Calzado,1,62000,0,Medellín,tienda_fisica
+2025-10-11,Jean clásico,Ropa,2,89000,0,Medellín,tienda_fisica
+2026-06-02,Camiseta básica,Ropa,1,31500,10,Medellín,tienda_fisica
+2026-04-13,Tenis running,Calzado,1,116000,20,Medellín,online
+2025-11-07,Tenis running,Calzado,2,145000,0,Cali,online
+2025-08-29,Tenis running,Calzado,2,130500,10,Turbo,online
+2026-03-19,Tenis running,Calzado,2,101500,30,Turbo,tienda_fisica
+2026-03-10,Chaqueta impermeable,Ropa,1,134400,20,Cali,online
+2025-12-01,Camiseta básica,Ropa,1,35000,0,Barranquilla,online
+2025-09-02,Medias pack x3,Accesorios,1,18000,0,Bogotá,tienda_fisica
+2025-08-31,Tenis running,Calzado,1,145000,0,Cali,online
+2025-09-24,Camiseta básica,Ropa,2,35000,0,Bogotá,online
+2026-02-27,Sandalias,Calzado,3,62000,0,Cali,online
+2025-10-16,Jean clásico,Ropa,1,89000,0,Barranquilla,marketplace
+2026-05-11,Sandalias,Calzado,3,62000,0,Barranquilla,marketplace
+2026-05-21,Medias pack x3,Accesorios,1,14400,20,Bogotá,marketplace
+2025-08-28,Sandalias,Calzado,1,62000,0,Barranquilla,marketplace
+2025-10-21,Tenis running,Calzado,1,145000,0,Medellín,online
+2026-06-22,Gorra,Accesorios,1,22400,20,Turbo,online
+2026-06-26,Chaqueta impermeable,Ropa,2,168000,0,Bogotá,online
+2026-03-02,Camiseta básica,Ropa,1,35000,0,Turbo,marketplace
+2026-01-19,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,online
+2026-02-12,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,marketplace
+2026-04-03,Chaqueta impermeable,Ropa,2,168000,0,Bogotá,online
+2025-10-25,Mochila urbana,Accesorios,2,62400,20,Cali,marketplace
+2026-04-06,Gorra,Accesorios,3,28000,0,Barranquilla,online
+2025-08-18,Medias pack x3,Accesorios,3,14400,20,Barranquilla,online
+2026-03-26,Chaqueta impermeable,Ropa,1,168000,0,Turbo,marketplace
+2026-04-27,Gorra,Accesorios,2,22400,20,Medellín,marketplace
+2025-08-26,Medias pack x3,Accesorios,1,18000,0,Turbo,online
+2026-06-02,Sandalias,Calzado,4,62000,0,Barranquilla,tienda_fisica
+2025-11-30,Camiseta básica,Ropa,1,35000,0,Barranquilla,online
+2025-11-18,Gorra,Accesorios,1,28000,0,Medellín,online
+2026-04-10,Sandalias,Calzado,2,62000,0,Turbo,online
+2026-06-02,Gorra,Accesorios,1,28000,0,Medellín,online
+2025-12-16,Camiseta básica,Ropa,2,35000,0,Bogotá,marketplace
+2025-08-13,Mochila urbana,Accesorios,1,78000,0,Turbo,tienda_fisica
+2026-03-22,Gorra,Accesorios,3,25200,10,Barranquilla,online
+2026-06-11,Medias pack x3,Accesorios,1,18000,0,Barranquilla,tienda_fisica
+2025-08-24,Medias pack x3,Accesorios,1,14400,20,Bogotá,online
+2025-10-24,Gorra,Accesorios,2,28000,0,Medellín,marketplace
+2025-10-20,Camiseta básica,Ropa,1,35000,0,Bogotá,tienda_fisica
+2026-04-10,Tenis running,Calzado,1,145000,0,Medellín,online
+2025-08-14,Sandalias,Calzado,1,43400,30,Barranquilla,online
+2026-06-04,Gorra,Accesorios,1,28000,0,Bogotá,online
+2026-02-21,Sandalias,Calzado,1,62000,0,Bogotá,tienda_fisica
+2026-03-05,Chaqueta impermeable,Ropa,2,168000,0,Cali,online
+2026-03-16,Medias pack x3,Accesorios,2,18000,0,Turbo,tienda_fisica
+2025-11-24,Mochila urbana,Accesorios,1,78000,0,Medellín,online
+2025-08-07,Mochila urbana,Accesorios,1,78000,0,Turbo,marketplace
+2025-12-27,Gorra,Accesorios,1,28000,0,Bogotá,marketplace
+2026-02-28,Jean clásico,Ropa,1,80100,10,Barranquilla,online
+2026-05-19,Tenis running,Calzado,1,145000,0,Cali,marketplace
+2026-03-05,Medias pack x3,Accesorios,3,18000,0,Barranquilla,online
+2025-11-08,Medias pack x3,Accesorios,1,18000,0,Barranquilla,tienda_fisica
+2026-04-26,Chaqueta impermeable,Ropa,1,168000,0,Turbo,tienda_fisica
+2026-06-02,Sandalias,Calzado,4,62000,0,Bogotá,online
+2026-01-15,Sandalias,Calzado,1,62000,0,Bogotá,marketplace
+2025-08-21,Gorra,Accesorios,2,28000,0,Cali,tienda_fisica
+2026-06-17,Tenis running,Calzado,3,145000,0,Cali,online
+2026-03-06,Jean clásico,Ropa,2,89000,0,Medellín,marketplace
+2025-11-29,Tenis running,Calzado,1,145000,0,Bogotá,online
+2025-08-26,Mochila urbana,Accesorios,3,78000,0,Turbo,tienda_fisica
+2025-08-08,Gorra,Accesorios,1,22400,20,Medellín,tienda_fisica
+2025-11-03,Medias pack x3,Accesorios,2,18000,0,Medellín,online
+2026-06-26,Tenis running,Calzado,2,145000,0,Cali,tienda_fisica
+2026-01-24,Sandalias,Calzado,3,62000,0,Medellín,tienda_fisica
+2025-10-24,Medias pack x3,Accesorios,2,18000,0,Cali,online
+2025-08-31,Mochila urbana,Accesorios,3,70200,10,Turbo,tienda_fisica
+2025-08-16,Camiseta básica,Ropa,1,35000,0,Medellín,tienda_fisica
+2026-03-04,Gorra,Accesorios,2,28000,0,Barranquilla,online
+2025-09-17,Jean clásico,Ropa,1,89000,0,Turbo,online
+2025-11-12,Camiseta básica,Ropa,2,35000,0,Barranquilla,marketplace
+2025-10-29,Mochila urbana,Accesorios,1,78000,0,Medellín,online
+2026-04-22,Gorra,Accesorios,1,28000,0,Turbo,marketplace
+2026-04-25,Tenis running,Calzado,2,116000,20,Turbo,online
+2025-11-10,Medias pack x3,Accesorios,1,18000,0,Barranquilla,marketplace
+2026-06-01,Gorra,Accesorios,1,28000,0,Barranquilla,tienda_fisica
+2025-09-11,Medias pack x3,Accesorios,1,14400,20,Bogotá,online
+2026-05-13,Medias pack x3,Accesorios,2,18000,0,Cali,online
+2026-03-24,Camiseta básica,Ropa,1,35000,0,Cali,online
+2025-11-15,Medias pack x3,Accesorios,1,18000,0,Cali,tienda_fisica
+2026-03-24,Sandalias,Calzado,4,62000,0,Medellín,tienda_fisica
+2026-05-02,Camiseta básica,Ropa,1,31500,10,Bogotá,tienda_fisica
+2025-12-30,Medias pack x3,Accesorios,1,18000,0,Bogotá,marketplace
+2026-01-11,Camiseta básica,Ropa,2,35000,0,Bogotá,online
+2026-06-04,Sandalias,Calzado,1,62000,0,Turbo,marketplace
+2025-08-14,Jean clásico,Ropa,1,89000,0,Bogotá,online
+2025-10-02,Mochila urbana,Accesorios,1,70200,10,Barranquilla,online
+2026-05-30,Mochila urbana,Accesorios,1,78000,0,Medellín,marketplace
+2025-10-11,Mochila urbana,Accesorios,1,78000,0,Bogotá,online
+2026-05-30,Camiseta básica,Ropa,2,35000,0,Turbo,online
+2026-03-03,Jean clásico,Ropa,2,89000,0,Bogotá,online
+2026-02-12,Tenis running,Calzado,2,130500,10,Cali,online
+2026-01-20,Gorra,Accesorios,2,25200,10,Barranquilla,marketplace
+2025-10-14,Medias pack x3,Accesorios,1,18000,0,Medellín,online
+2025-10-01,Tenis running,Calzado,1,145000,0,Turbo,tienda_fisica
+2025-11-26,Chaqueta impermeable,Ropa,1,134400,20,Turbo,marketplace
+2025-10-06,Gorra,Accesorios,1,28000,0,Barranquilla,tienda_fisica
+2025-12-25,Tenis running,Calzado,3,116000,20,Bogotá,marketplace
+2025-12-16,Chaqueta impermeable,Ropa,1,168000,0,Medellín,online
+2026-02-02,Camiseta básica,Ropa,2,35000,0,Barranquilla,tienda_fisica
+2025-08-03,Tenis running,Calzado,1,145000,0,Turbo,marketplace
+2026-06-12,Mochila urbana,Accesorios,1,78000,0,Cali,online
+2026-06-12,Medias pack x3,Accesorios,2,18000,0,Turbo,marketplace
+2025-08-14,Medias pack x3,Accesorios,1,12600,30,Cali,online
+2026-06-06,Tenis running,Calzado,3,145000,0,Bogotá,tienda_fisica
+2026-05-21,Medias pack x3,Accesorios,1,18000,0,Medellín,online
+2025-11-14,Sandalias,Calzado,1,62000,0,Turbo,tienda_fisica
+2025-12-03,Camiseta básica,Ropa,1,35000,0,Turbo,online
+2025-10-11,Gorra,Accesorios,1,28000,0,Bogotá,online
+2026-03-11,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,tienda_fisica
+2025-09-27,Jean clásico,Ropa,1,89000,0,Medellín,online
+2025-10-31,Camiseta básica,Ropa,1,35000,0,Cali,online
+2026-06-19,Tenis running,Calzado,2,130500,10,Cali,online
+2026-01-11,Tenis running,Calzado,1,101500,30,Barranquilla,tienda_fisica
+2025-10-08,Gorra,Accesorios,1,28000,0,Medellín,tienda_fisica
+2026-05-26,Sandalias,Calzado,1,62000,0,Turbo,online
+2025-10-20,Mochila urbana,Accesorios,2,78000,0,Bogotá,online
+2025-11-25,Tenis running,Calzado,2,116000,20,Cali,online
+2026-01-12,Medias pack x3,Accesorios,1,18000,0,Barranquilla,online
+2026-01-30,Gorra,Accesorios,2,28000,0,Barranquilla,tienda_fisica
+2025-09-12,Jean clásico,Ropa,2,80100,10,Barranquilla,online
+2026-01-21,Mochila urbana,Accesorios,1,70200,10,Turbo,online
+2026-05-09,Gorra,Accesorios,1,22400,20,Cali,online
+2025-12-30,Tenis running,Calzado,1,145000,0,Medellín,online
+2026-03-26,Gorra,Accesorios,1,28000,0,Bogotá,marketplace
+2026-02-02,Mochila urbana,Accesorios,1,78000,0,Turbo,online
+2025-11-29,Sandalias,Calzado,2,62000,0,Medellín,marketplace
+2026-06-12,Medias pack x3,Accesorios,2,18000,0,Medellín,online
+2025-09-01,Camiseta básica,Ropa,1,35000,0,Barranquilla,online
+2026-05-31,Mochila urbana,Accesorios,1,78000,0,Cali,marketplace
+2026-04-21,Jean clásico,Ropa,1,80100,10,Bogotá,tienda_fisica
+2025-08-22,Camiseta básica,Ropa,2,31500,10,Bogotá,tienda_fisica
+2026-01-15,Sandalias,Calzado,3,62000,0,Medellín,online
+2025-10-24,Chaqueta impermeable,Ropa,1,151200,10,Barranquilla,online
+2025-09-06,Jean clásico,Ropa,3,89000,0,Cali,online
+2026-03-11,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,tienda_fisica
+2026-04-30,Mochila urbana,Accesorios,1,78000,0,Cali,online
+2025-10-01,Mochila urbana,Accesorios,1,54600,30,Barranquilla,online
+2026-02-17,Chaqueta impermeable,Ropa,1,151200,10,Cali,tienda_fisica
+2026-01-01,Jean clásico,Ropa,1,89000,0,Turbo,tienda_fisica
+2026-06-16,Sandalias,Calzado,1,62000,0,Barranquilla,online
+2025-08-17,Sandalias,Calzado,2,62000,0,Barranquilla,tienda_fisica
+2026-06-09,Mochila urbana,Accesorios,2,78000,0,Barranquilla,online
+2026-02-24,Chaqueta impermeable,Ropa,1,168000,0,Turbo,online
+2025-09-14,Sandalias,Calzado,4,62000,0,Cali,online
+2025-09-03,Mochila urbana,Accesorios,3,78000,0,Barranquilla,tienda_fisica
+2026-02-08,Mochila urbana,Accesorios,1,78000,0,Medellín,marketplace
+2026-03-30,Chaqueta impermeable,Ropa,2,168000,0,Bogotá,marketplace
+2026-05-25,Sandalias,Calzado,1,49600,20,Bogotá,marketplace
+2026-01-21,Camiseta básica,Ropa,1,35000,0,Barranquilla,online
+2026-01-28,Chaqueta impermeable,Ropa,3,168000,0,Barranquilla,online
+2026-02-13,Camiseta básica,Ropa,1,35000,0,Cali,tienda_fisica
+2026-01-24,Sandalias,Calzado,1,55800,10,Bogotá,online
+2025-08-03,Tenis running,Calzado,2,130500,10,Bogotá,online
+2026-02-13,Mochila urbana,Accesorios,2,78000,0,Turbo,online
+2026-01-19,Gorra,Accesorios,1,28000,0,Turbo,online
+2025-08-05,Jean clásico,Ropa,1,89000,0,Bogotá,tienda_fisica
+2025-11-24,Gorra,Accesorios,1,28000,0,Medellín,online
+2026-06-14,Sandalias,Calzado,3,62000,0,Medellín,online
+2025-10-04,Sandalias,Calzado,1,62000,0,Bogotá,online
+2026-04-25,Jean clásico,Ropa,1,89000,0,Turbo,marketplace
+2026-04-04,Chaqueta impermeable,Ropa,2,168000,0,Medellín,tienda_fisica
+2025-10-27,Tenis running,Calzado,2,145000,0,Bogotá,marketplace
+2026-03-25,Jean clásico,Ropa,3,62300,30,Turbo,marketplace
+2025-10-02,Tenis running,Calzado,4,116000,20,Medellín,tienda_fisica
+2026-02-21,Chaqueta impermeable,Ropa,1,168000,0,Turbo,online
+2025-09-17,Medias pack x3,Accesorios,1,18000,0,Turbo,online
+2026-02-24,Medias pack x3,Accesorios,1,18000,0,Bogotá,marketplace
+2026-05-15,Tenis running,Calzado,2,145000,0,Barranquilla,online
+2026-03-07,Sandalias,Calzado,1,55800,10,Barranquilla,tienda_fisica
+2026-04-21,Tenis running,Calzado,2,145000,0,Cali,online
+2026-02-14,Jean clásico,Ropa,1,89000,0,Turbo,tienda_fisica
+2025-11-12,Chaqueta impermeable,Ropa,3,117600,30,Turbo,tienda_fisica
+2025-08-31,Chaqueta impermeable,Ropa,1,117600,30,Barranquilla,tienda_fisica
+2025-12-11,Gorra,Accesorios,1,28000,0,Cali,tienda_fisica
+2026-02-14,Gorra,Accesorios,4,28000,0,Cali,marketplace
+2026-02-27,Chaqueta impermeable,Ropa,1,134400,20,Medellín,online
+2025-08-16,Camiseta básica,Ropa,1,24500,30,Medellín,tienda_fisica
+2026-05-06,Chaqueta impermeable,Ropa,3,168000,0,Bogotá,marketplace
+2026-03-29,Medias pack x3,Accesorios,2,18000,0,Medellín,marketplace
+2025-12-26,Sandalias,Calzado,1,62000,0,Medellín,tienda_fisica
+2025-10-05,Jean clásico,Ropa,1,71200,20,Turbo,online
+2026-03-23,Chaqueta impermeable,Ropa,2,134400,20,Barranquilla,marketplace
+2025-09-10,Chaqueta impermeable,Ropa,2,117600,30,Cali,online
+2026-04-07,Camiseta básica,Ropa,1,28000,20,Medellín,online
+2026-02-27,Medias pack x3,Accesorios,1,12600,30,Turbo,marketplace
+2025-09-15,Gorra,Accesorios,1,25200,10,Turbo,online
+2025-11-22,Chaqueta impermeable,Ropa,2,151200,10,Medellín,online
+2025-11-01,Medias pack x3,Accesorios,1,18000,0,Bogotá,tienda_fisica
+2026-03-04,Sandalias,Calzado,1,62000,0,Medellín,online
+2026-01-12,Gorra,Accesorios,4,28000,0,Turbo,marketplace
+2025-10-19,Sandalias,Calzado,2,62000,0,Bogotá,online
+2026-01-24,Mochila urbana,Accesorios,1,70200,10,Bogotá,tienda_fisica
+2025-10-24,Gorra,Accesorios,1,28000,0,Bogotá,tienda_fisica
+2025-08-09,Mochila urbana,Accesorios,2,78000,0,Bogotá,tienda_fisica
+2025-10-01,Jean clásico,Ropa,2,89000,0,Medellín,online
+2026-05-19,Medias pack x3,Accesorios,1,12600,30,Turbo,online
+2026-05-02,Camiseta básica,Ropa,2,35000,0,Cali,tienda_fisica
+2026-04-14,Sandalias,Calzado,1,62000,0,Bogotá,tienda_fisica
+2026-01-07,Medias pack x3,Accesorios,1,18000,0,Turbo,online
+2026-01-24,Sandalias,Calzado,1,62000,0,Medellín,marketplace
+2026-06-15,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,online
+2025-09-12,Jean clásico,Ropa,2,89000,0,Bogotá,online
+2026-04-06,Tenis running,Calzado,1,145000,0,Medellín,online
+2026-01-16,Camiseta básica,Ropa,1,35000,0,Medellín,online
+2026-03-22,Medias pack x3,Accesorios,1,18000,0,Bogotá,online
+2026-06-10,Sandalias,Calzado,1,55800,10,Barranquilla,online
+2025-12-23,Medias pack x3,Accesorios,1,18000,0,Bogotá,marketplace
+2025-09-18,Sandalias,Calzado,1,62000,0,Medellín,online
+2025-11-02,Tenis running,Calzado,1,145000,0,Turbo,online
+2025-10-01,Medias pack x3,Accesorios,1,18000,0,Cali,online
+2025-10-05,Medias pack x3,Accesorios,1,12600,30,Bogotá,online
+2026-03-25,Tenis running,Calzado,1,145000,0,Turbo,online
+2026-04-20,Jean clásico,Ropa,2,80100,10,Turbo,tienda_fisica
+2025-12-24,Chaqueta impermeable,Ropa,1,168000,0,Cali,online
+2026-04-08,Camiseta básica,Ropa,1,35000,0,Medellín,marketplace
+2026-04-12,Mochila urbana,Accesorios,2,54600,30,Medellín,online
+2026-02-12,Medias pack x3,Accesorios,1,18000,0,Medellín,online
+2025-10-05,Medias pack x3,Accesorios,3,12600,30,Medellín,marketplace
+2025-10-26,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,online
+2026-03-25,Chaqueta impermeable,Ropa,1,168000,0,Medellín,tienda_fisica
+2026-01-31,Mochila urbana,Accesorios,1,78000,0,Cali,online
+2025-11-19,Gorra,Accesorios,1,25200,10,Medellín,marketplace
+2025-08-26,Tenis running,Calzado,1,145000,0,Barranquilla,marketplace
+2026-04-15,Mochila urbana,Accesorios,1,62400,20,Turbo,marketplace
+2026-06-09,Jean clásico,Ropa,1,80100,10,Turbo,marketplace
+2026-02-15,Medias pack x3,Accesorios,2,18000,0,Medellín,marketplace
+2025-12-31,Camiseta básica,Ropa,1,35000,0,Bogotá,tienda_fisica
+2026-03-17,Camiseta básica,Ropa,1,35000,0,Barranquilla,online
+2025-08-10,Mochila urbana,Accesorios,2,78000,0,Cali,online
+2026-01-21,Gorra,Accesorios,1,22400,20,Barranquilla,tienda_fisica
+2025-12-15,Jean clásico,Ropa,1,89000,0,Cali,tienda_fisica
+2025-11-30,Sandalias,Calzado,1,55800,10,Cali,marketplace
+2026-05-06,Jean clásico,Ropa,1,80100,10,Turbo,marketplace
+2025-12-09,Tenis running,Calzado,1,116000,20,Barranquilla,marketplace
+2026-03-04,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,online
+2025-12-21,Chaqueta impermeable,Ropa,2,117600,30,Medellín,online
+2026-05-29,Camiseta básica,Ropa,1,35000,0,Barranquilla,marketplace
+2026-01-24,Medias pack x3,Accesorios,2,16200,10,Medellín,tienda_fisica
+2025-08-27,Mochila urbana,Accesorios,1,78000,0,Barranquilla,online
+2025-12-16,Jean clásico,Ropa,1,89000,0,Medellín,tienda_fisica
+2026-03-17,Chaqueta impermeable,Ropa,1,168000,0,Cali,tienda_fisica
+2026-05-03,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,marketplace
+2026-02-23,Camiseta básica,Ropa,1,24500,30,Turbo,tienda_fisica
+2025-10-23,Gorra,Accesorios,1,22400,20,Bogotá,marketplace
+2026-02-03,Medias pack x3,Accesorios,3,18000,0,Turbo,tienda_fisica
+2026-06-14,Chaqueta impermeable,Ropa,1,168000,0,Cali,tienda_fisica
+2026-05-07,Camiseta básica,Ropa,2,28000,20,Turbo,marketplace
+2026-03-21,Chaqueta impermeable,Ropa,3,168000,0,Turbo,online
+2025-08-21,Tenis running,Calzado,3,116000,20,Turbo,online
+2026-03-08,Jean clásico,Ropa,1,89000,0,Bogotá,tienda_fisica
+2026-04-19,Camiseta básica,Ropa,1,35000,0,Turbo,online
+2026-02-22,Tenis running,Calzado,1,130500,10,Medellín,online
+2026-01-05,Chaqueta impermeable,Ropa,2,151200,10,Turbo,tienda_fisica
+2025-08-15,Camiseta básica,Ropa,2,28000,20,Bogotá,marketplace
+2025-09-23,Jean clásico,Ropa,1,89000,0,Cali,online
+2025-09-28,Camiseta básica,Ropa,2,35000,0,Bogotá,marketplace
+2026-02-24,Mochila urbana,Accesorios,3,78000,0,Turbo,online
+2026-04-27,Chaqueta impermeable,Ropa,1,168000,0,Turbo,marketplace
+2026-04-17,Tenis running,Calzado,1,116000,20,Medellín,tienda_fisica
+2025-11-12,Chaqueta impermeable,Ropa,1,168000,0,Turbo,online
+2026-02-11,Medias pack x3,Accesorios,2,18000,0,Bogotá,online
+2026-02-20,Chaqueta impermeable,Ropa,2,168000,0,Cali,online
+2025-08-30,Tenis running,Calzado,2,101500,30,Cali,marketplace
+2025-12-02,Mochila urbana,Accesorios,1,62400,20,Bogotá,online
+2025-12-15,Mochila urbana,Accesorios,1,78000,0,Cali,tienda_fisica
+2025-11-27,Gorra,Accesorios,1,25200,10,Barranquilla,online
+2026-01-21,Camiseta básica,Ropa,1,35000,0,Bogotá,marketplace
+2025-08-19,Camiseta básica,Ropa,1,35000,0,Turbo,marketplace
+2025-08-04,Medias pack x3,Accesorios,2,18000,0,Cali,tienda_fisica
+2026-03-25,Camiseta básica,Ropa,1,35000,0,Bogotá,online
+2026-03-16,Sandalias,Calzado,1,43400,30,Bogotá,marketplace
+2025-09-04,Tenis running,Calzado,1,145000,0,Bogotá,tienda_fisica
+2026-06-21,Chaqueta impermeable,Ropa,2,168000,0,Turbo,online
+2026-02-21,Camiseta básica,Ropa,3,35000,0,Barranquilla,online
+2025-09-19,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,online
+2025-08-03,Chaqueta impermeable,Ropa,1,134400,20,Bogotá,online
+2026-03-30,Tenis running,Calzado,3,145000,0,Medellín,tienda_fisica
+2025-12-06,Chaqueta impermeable,Ropa,1,151200,10,Barranquilla,online
+2025-10-09,Medias pack x3,Accesorios,1,14400,20,Barranquilla,marketplace
+2025-08-05,Gorra,Accesorios,1,22400,20,Cali,online
+2026-01-29,Jean clásico,Ropa,4,80100,10,Turbo,online
+2026-06-26,Tenis running,Calzado,1,145000,0,Cali,tienda_fisica
+2026-06-10,Tenis running,Calzado,2,101500,30,Turbo,online
+2025-10-11,Camiseta básica,Ropa,4,31500,10,Bogotá,online
+2025-11-18,Jean clásico,Ropa,1,89000,0,Bogotá,online
+2026-05-24,Camiseta básica,Ropa,4,35000,0,Bogotá,online
+2026-01-12,Sandalias,Calzado,2,62000,0,Cali,marketplace
+2026-05-30,Gorra,Accesorios,1,28000,0,Turbo,online
+2026-04-27,Sandalias,Calzado,1,43400,30,Turbo,tienda_fisica
+2026-04-20,Gorra,Accesorios,2,22400,20,Medellín,tienda_fisica
+2025-09-13,Jean clásico,Ropa,1,62300,30,Barranquilla,tienda_fisica
+2025-08-31,Jean clásico,Ropa,1,89000,0,Barranquilla,online
+2025-08-27,Chaqueta impermeable,Ropa,1,168000,0,Medellín,online
+2025-09-16,Mochila urbana,Accesorios,2,62400,20,Bogotá,online
+2026-04-03,Mochila urbana,Accesorios,1,54600,30,Medellín,online
+2026-06-23,Medias pack x3,Accesorios,1,14400,20,Bogotá,marketplace
+2025-12-21,Tenis running,Calzado,2,145000,0,Bogotá,tienda_fisica
+2025-10-14,Sandalias,Calzado,1,62000,0,Cali,online
+2025-11-05,Sandalias,Calzado,2,62000,0,Medellín,online
+2025-08-13,Medias pack x3,Accesorios,1,18000,0,Bogotá,marketplace
+2025-08-11,Sandalias,Calzado,2,62000,0,Bogotá,marketplace
+2026-05-27,Gorra,Accesorios,2,28000,0,Cali,online
+2026-06-10,Camiseta básica,Ropa,2,35000,0,Turbo,online
+2025-09-04,Sandalias,Calzado,3,55800,10,Bogotá,online
+2025-08-27,Medias pack x3,Accesorios,2,14400,20,Bogotá,online
+2026-02-27,Sandalias,Calzado,1,62000,0,Cali,tienda_fisica
+2026-06-05,Chaqueta impermeable,Ropa,2,168000,0,Cali,tienda_fisica
+2026-05-22,Chaqueta impermeable,Ropa,1,151200,10,Turbo,online
+2025-10-03,Jean clásico,Ropa,1,89000,0,Bogotá,online
+2025-11-30,Sandalias,Calzado,1,55800,10,Cali,online
+2025-11-10,Gorra,Accesorios,3,25200,10,Medellín,online
+2026-03-22,Medias pack x3,Accesorios,1,18000,0,Barranquilla,tienda_fisica
+2025-12-09,Sandalias,Calzado,1,49600,20,Medellín,online
+2025-09-07,Mochila urbana,Accesorios,2,62400,20,Cali,online
+2026-05-07,Medias pack x3,Accesorios,2,16200,10,Cali,online
+2026-05-22,Tenis running,Calzado,1,145000,0,Medellín,online
+2026-06-04,Jean clásico,Ropa,3,71200,20,Bogotá,tienda_fisica
+2025-12-20,Chaqueta impermeable,Ropa,1,117600,30,Barranquilla,marketplace
+2026-04-05,Medias pack x3,Accesorios,2,14400,20,Bogotá,marketplace
+2026-05-04,Gorra,Accesorios,1,28000,0,Bogotá,tienda_fisica
+2025-08-11,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,online
+2026-06-07,Gorra,Accesorios,1,25200,10,Cali,marketplace
+2026-02-24,Tenis running,Calzado,2,145000,0,Medellín,tienda_fisica
+2026-01-04,Chaqueta impermeable,Ropa,1,168000,0,Turbo,online
+2025-10-19,Chaqueta impermeable,Ropa,1,117600,30,Medellín,online
+2025-09-28,Camiseta básica,Ropa,2,35000,0,Cali,online
+2025-09-08,Medias pack x3,Accesorios,1,18000,0,Bogotá,tienda_fisica
+2026-02-22,Jean clásico,Ropa,1,89000,0,Bogotá,marketplace
+2026-04-17,Sandalias,Calzado,1,62000,0,Turbo,online
+2025-11-08,Sandalias,Calzado,2,62000,0,Cali,marketplace
+2026-04-19,Camiseta básica,Ropa,2,35000,0,Barranquilla,marketplace
+2026-03-11,Sandalias,Calzado,1,62000,0,Cali,marketplace
+2026-05-15,Camiseta básica,Ropa,2,35000,0,Turbo,online
+2026-03-04,Jean clásico,Ropa,1,89000,0,Bogotá,tienda_fisica
+2026-02-17,Chaqueta impermeable,Ropa,3,134400,20,Turbo,online
+2025-12-24,Sandalias,Calzado,1,49600,20,Medellín,online
+2026-03-05,Tenis running,Calzado,1,145000,0,Medellín,online
+2025-10-15,Jean clásico,Ropa,1,80100,10,Turbo,tienda_fisica
+2025-12-12,Gorra,Accesorios,1,28000,0,Bogotá,online
+2025-09-28,Tenis running,Calzado,1,101500,30,Bogotá,online
+2025-08-17,Tenis running,Calzado,1,145000,0,Barranquilla,marketplace
+2025-12-21,Sandalias,Calzado,1,62000,0,Medellín,tienda_fisica
+2026-03-08,Tenis running,Calzado,4,145000,0,Bogotá,online
+2026-04-20,Camiseta básica,Ropa,1,35000,0,Medellín,online
+2026-04-03,Chaqueta impermeable,Ropa,1,168000,0,Turbo,marketplace
+2026-06-21,Jean clásico,Ropa,1,89000,0,Cali,online
+2026-04-24,Jean clásico,Ropa,1,89000,0,Barranquilla,marketplace
+2025-12-05,Gorra,Accesorios,3,28000,0,Bogotá,marketplace
+2026-02-25,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,online
+2025-09-30,Tenis running,Calzado,2,145000,0,Bogotá,marketplace
+2025-10-05,Sandalias,Calzado,1,62000,0,Cali,online
+2026-06-23,Mochila urbana,Accesorios,1,78000,0,Cali,online
+2025-08-08,Camiseta básica,Ropa,2,35000,0,Medellín,marketplace
+2025-09-15,Chaqueta impermeable,Ropa,2,151200,10,Bogotá,online
+2025-09-21,Medias pack x3,Accesorios,1,18000,0,Medellín,online
+2026-05-24,Chaqueta impermeable,Ropa,1,168000,0,Turbo,tienda_fisica
+2026-03-03,Camiseta básica,Ropa,3,24500,30,Medellín,marketplace
+2026-02-01,Mochila urbana,Accesorios,3,78000,0,Medellín,online
+2025-12-12,Tenis running,Calzado,2,145000,0,Bogotá,marketplace
+2026-03-15,Chaqueta impermeable,Ropa,3,168000,0,Medellín,online
+2025-09-07,Mochila urbana,Accesorios,1,78000,0,Turbo,marketplace
+2026-02-19,Medias pack x3,Accesorios,1,18000,0,Bogotá,online
+2026-04-04,Tenis running,Calzado,1,145000,0,Turbo,tienda_fisica
+2026-02-07,Tenis running,Calzado,1,145000,0,Cali,online
+2026-04-26,Gorra,Accesorios,3,19600,30,Bogotá,marketplace
+2026-03-15,Tenis running,Calzado,1,130500,10,Cali,online
+2026-06-07,Camiseta básica,Ropa,2,28000,20,Turbo,online
+2026-04-18,Mochila urbana,Accesorios,1,54600,30,Medellín,online
+2025-11-03,Medias pack x3,Accesorios,1,18000,0,Bogotá,marketplace
+2026-03-08,Mochila urbana,Accesorios,2,78000,0,Cali,online
+2026-01-05,Sandalias,Calzado,1,55800,10,Turbo,marketplace
+2026-01-22,Tenis running,Calzado,1,145000,0,Medellín,marketplace
+2026-02-18,Gorra,Accesorios,2,25200,10,Barranquilla,marketplace
+2026-01-25,Gorra,Accesorios,1,22400,20,Bogotá,online
+2026-04-01,Chaqueta impermeable,Ropa,1,151200,10,Cali,online
+2026-01-08,Sandalias,Calzado,2,62000,0,Medellín,marketplace
+2026-04-28,Medias pack x3,Accesorios,1,14400,20,Cali,marketplace
+2026-05-08,Gorra,Accesorios,1,19600,30,Medellín,marketplace
+2026-03-24,Sandalias,Calzado,1,62000,0,Barranquilla,marketplace
+2026-01-25,Chaqueta impermeable,Ropa,1,117600,30,Cali,marketplace
+2026-05-24,Chaqueta impermeable,Ropa,1,168000,0,Turbo,online
+2025-09-24,Camiseta básica,Ropa,4,28000,20,Medellín,online
+2025-11-08,Jean clásico,Ropa,1,89000,0,Bogotá,online
+2026-01-17,Gorra,Accesorios,2,25200,10,Barranquilla,tienda_fisica
+2026-05-13,Mochila urbana,Accesorios,1,70200,10,Cali,online
+2026-06-07,Tenis running,Calzado,1,145000,0,Barranquilla,tienda_fisica
+2026-02-05,Tenis running,Calzado,1,145000,0,Cali,online
+2026-02-02,Mochila urbana,Accesorios,2,70200,10,Turbo,marketplace
+2026-06-19,Gorra,Accesorios,1,28000,0,Barranquilla,online
+2025-08-31,Tenis running,Calzado,1,130500,10,Cali,online
+2025-10-24,Tenis running,Calzado,2,116000,20,Cali,online
+2026-04-12,Tenis running,Calzado,3,145000,0,Barranquilla,marketplace
+2026-05-03,Sandalias,Calzado,1,62000,0,Medellín,online
+2025-11-17,Medias pack x3,Accesorios,1,18000,0,Medellín,marketplace
+2025-12-22,Sandalias,Calzado,1,49600,20,Medellín,online
+2026-06-07,Jean clásico,Ropa,1,89000,0,Medellín,tienda_fisica
+2025-10-04,Sandalias,Calzado,2,62000,0,Bogotá,marketplace
+2026-06-25,Mochila urbana,Accesorios,3,78000,0,Cali,tienda_fisica
+2026-03-18,Chaqueta impermeable,Ropa,1,168000,0,Medellín,marketplace
+2025-08-05,Gorra,Accesorios,1,25200,10,Bogotá,online
+2026-05-03,Tenis running,Calzado,1,116000,20,Medellín,tienda_fisica
+2025-11-22,Camiseta básica,Ropa,1,24500,30,Barranquilla,online
+2025-11-28,Mochila urbana,Accesorios,1,78000,0,Medellín,online
+2025-10-12,Tenis running,Calzado,2,145000,0,Medellín,online
+2026-06-22,Mochila urbana,Accesorios,3,78000,0,Cali,marketplace
+2026-03-17,Chaqueta impermeable,Ropa,2,134400,20,Medellín,tienda_fisica
+2026-06-26,Mochila urbana,Accesorios,1,78000,0,Barranquilla,online
+2025-09-15,Medias pack x3,Accesorios,2,18000,0,Bogotá,tienda_fisica
+2025-08-25,Camiseta básica,Ropa,2,31500,10,Turbo,tienda_fisica
+2026-04-16,Medias pack x3,Accesorios,4,18000,0,Cali,online
+2025-08-23,Tenis running,Calzado,2,130500,10,Turbo,marketplace
+2025-12-18,Gorra,Accesorios,1,28000,0,Turbo,online
+2026-03-18,Medias pack x3,Accesorios,1,18000,0,Cali,tienda_fisica
+2025-12-01,Chaqueta impermeable,Ropa,2,168000,0,Medellín,online
+2026-05-01,Tenis running,Calzado,1,145000,0,Barranquilla,online
+2025-08-29,Tenis running,Calzado,1,145000,0,Barranquilla,online
+2025-12-18,Gorra,Accesorios,1,28000,0,Bogotá,online
+2026-04-29,Medias pack x3,Accesorios,3,18000,0,Bogotá,online
+2026-02-10,Camiseta básica,Ropa,1,35000,0,Turbo,online
+2025-12-10,Sandalias,Calzado,1,43400,30,Cali,online
+2026-01-21,Mochila urbana,Accesorios,1,78000,0,Barranquilla,online
+2025-10-28,Sandalias,Calzado,1,62000,0,Medellín,tienda_fisica
+2025-09-17,Sandalias,Calzado,2,62000,0,Barranquilla,online
+2026-06-16,Tenis running,Calzado,4,116000,20,Cali,marketplace
+2025-08-29,Tenis running,Calzado,2,145000,0,Cali,online
+2025-10-04,Camiseta básica,Ropa,2,35000,0,Cali,online
+2025-12-10,Tenis running,Calzado,2,145000,0,Turbo,tienda_fisica
+2026-05-12,Sandalias,Calzado,1,62000,0,Cali,online
+2026-05-10,Sandalias,Calzado,1,43400,30,Barranquilla,tienda_fisica
+2025-10-22,Medias pack x3,Accesorios,1,18000,0,Turbo,online
+2026-01-04,Sandalias,Calzado,1,62000,0,Barranquilla,marketplace
+2026-03-02,Chaqueta impermeable,Ropa,2,168000,0,Cali,marketplace
+2025-08-18,Camiseta básica,Ropa,1,35000,0,Bogotá,online
+2025-11-01,Gorra,Accesorios,1,28000,0,Bogotá,marketplace
+2026-03-21,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,online
+2026-05-08,Gorra,Accesorios,1,19600,30,Cali,online
+2026-03-08,Mochila urbana,Accesorios,3,70200,10,Turbo,online
+2025-11-09,Tenis running,Calzado,1,145000,0,Medellín,tienda_fisica
+2026-04-15,Gorra,Accesorios,4,25200,10,Bogotá,marketplace
+2026-01-01,Sandalias,Calzado,1,49600,20,Medellín,online
+2026-05-12,Jean clásico,Ropa,1,89000,0,Cali,online
+2026-01-28,Sandalias,Calzado,1,62000,0,Turbo,online
+2026-01-23,Gorra,Accesorios,1,22400,20,Turbo,online
+2026-06-14,Medias pack x3,Accesorios,1,18000,0,Medellín,tienda_fisica
+2025-12-02,Tenis running,Calzado,2,145000,0,Medellín,online
+2026-02-14,Jean clásico,Ropa,1,89000,0,Turbo,marketplace
+2026-01-19,Camiseta básica,Ropa,2,35000,0,Turbo,marketplace
+2025-08-19,Tenis running,Calzado,1,145000,0,Medellín,online
+2025-09-20,Medias pack x3,Accesorios,1,18000,0,Bogotá,online
+2026-02-17,Medias pack x3,Accesorios,1,18000,0,Cali,marketplace
+2026-03-24,Tenis running,Calzado,1,145000,0,Turbo,online
+2026-04-23,Gorra,Accesorios,2,25200,10,Turbo,marketplace
+2026-04-23,Gorra,Accesorios,1,28000,0,Bogotá,marketplace
+2025-08-25,Jean clásico,Ropa,2,89000,0,Cali,marketplace
+2025-12-27,Sandalias,Calzado,1,62000,0,Bogotá,marketplace
+2025-11-06,Jean clásico,Ropa,1,89000,0,Medellín,tienda_fisica
+2026-02-24,Jean clásico,Ropa,1,71200,20,Turbo,marketplace
+2026-03-28,Camiseta básica,Ropa,1,35000,0,Bogotá,tienda_fisica
+2026-06-18,Chaqueta impermeable,Ropa,2,134400,20,Bogotá,marketplace
+2026-06-26,Mochila urbana,Accesorios,1,78000,0,Barranquilla,online
+2026-02-23,Medias pack x3,Accesorios,1,16200,10,Barranquilla,tienda_fisica
+2025-12-26,Medias pack x3,Accesorios,2,18000,0,Cali,marketplace
+2026-02-26,Medias pack x3,Accesorios,1,16200,10,Bogotá,marketplace
+2025-11-25,Mochila urbana,Accesorios,2,78000,0,Bogotá,marketplace
+2025-11-20,Tenis running,Calzado,2,145000,0,Bogotá,online
+2025-08-02,Sandalias,Calzado,3,43400,30,Bogotá,online
+2026-03-02,Jean clásico,Ropa,2,89000,0,Cali,online
+2026-04-01,Camiseta básica,Ropa,3,28000,20,Bogotá,tienda_fisica
+2026-02-13,Mochila urbana,Accesorios,2,78000,0,Bogotá,tienda_fisica
+2026-01-05,Mochila urbana,Accesorios,1,54600,30,Cali,online
+2025-08-29,Jean clásico,Ropa,1,71200,20,Cali,tienda_fisica
+2025-10-05,Jean clásico,Ropa,1,80100,10,Barranquilla,tienda_fisica
+2025-11-01,Sandalias,Calzado,1,49600,20,Turbo,tienda_fisica
+2025-11-30,Chaqueta impermeable,Ropa,2,168000,0,Turbo,tienda_fisica
+2026-05-10,Gorra,Accesorios,1,25200,10,Bogotá,tienda_fisica
+2026-01-02,Medias pack x3,Accesorios,1,14400,20,Medellín,tienda_fisica
+2026-04-12,Tenis running,Calzado,3,145000,0,Cali,online
+2025-08-06,Tenis running,Calzado,2,145000,0,Barranquilla,online
+2025-11-18,Camiseta básica,Ropa,4,35000,0,Cali,marketplace
+2026-05-28,Sandalias,Calzado,3,62000,0,Turbo,online
+2026-04-11,Camiseta básica,Ropa,3,35000,0,Medellín,marketplace
+2025-12-09,Jean clásico,Ropa,2,89000,0,Bogotá,online
+2026-04-06,Jean clásico,Ropa,1,71200,20,Turbo,marketplace
+2026-04-19,Sandalias,Calzado,1,62000,0,Turbo,tienda_fisica
+2025-09-11,Medias pack x3,Accesorios,1,18000,0,Barranquilla,online
+2026-06-21,Jean clásico,Ropa,1,89000,0,Turbo,online
+2025-08-27,Medias pack x3,Accesorios,1,18000,0,Bogotá,online
+2025-10-09,Gorra,Accesorios,4,19600,30,Cali,online
+2025-11-10,Camiseta básica,Ropa,1,35000,0,Barranquilla,online
+2025-10-08,Sandalias,Calzado,1,62000,0,Turbo,online
+2025-10-24,Mochila urbana,Accesorios,1,54600,30,Turbo,tienda_fisica
+2026-01-05,Jean clásico,Ropa,2,62300,30,Cali,marketplace
+2025-09-20,Chaqueta impermeable,Ropa,1,168000,0,Barranquilla,marketplace
+2026-04-01,Chaqueta impermeable,Ropa,2,134400,20,Cali,tienda_fisica
+2026-02-16,Tenis running,Calzado,1,145000,0,Cali,tienda_fisica
+2025-10-26,Chaqueta impermeable,Ropa,2,168000,0,Cali,online
+2025-08-03,Gorra,Accesorios,1,28000,0,Barranquilla,tienda_fisica
+2025-11-16,Mochila urbana,Accesorios,2,78000,0,Bogotá,online
+2026-05-13,Gorra,Accesorios,1,19600,30,Barranquilla,online
+2026-06-08,Tenis running,Calzado,1,145000,0,Turbo,online
+2025-09-23,Mochila urbana,Accesorios,1,78000,0,Barranquilla,marketplace
+2025-11-08,Chaqueta impermeable,Ropa,1,168000,0,Cali,online
+2026-04-19,Chaqueta impermeable,Ropa,1,168000,0,Cali,tienda_fisica
+2026-06-10,Mochila urbana,Accesorios,1,78000,0,Turbo,tienda_fisica
+2025-08-03,Tenis running,Calzado,1,130500,10,Cali,online
+2025-10-19,Sandalias,Calzado,3,62000,0,Medellín,online
+2026-05-07,Gorra,Accesorios,1,28000,0,Medellín,online
+2026-06-04,Tenis running,Calzado,2,145000,0,Barranquilla,online
+2025-11-17,Jean clásico,Ropa,2,89000,0,Barranquilla,marketplace
+2025-11-15,Tenis running,Calzado,1,145000,0,Barranquilla,tienda_fisica
+2025-09-22,Sandalias,Calzado,1,62000,0,Cali,tienda_fisica
+2025-11-26,Mochila urbana,Accesorios,1,78000,0,Bogotá,tienda_fisica
+2026-03-29,Jean clásico,Ropa,1,89000,0,Turbo,marketplace
+2025-11-30,Chaqueta impermeable,Ropa,1,134400,20,Cali,marketplace
+2026-06-09,Tenis running,Calzado,4,130500,10,Turbo,marketplace
+2025-08-27,Gorra,Accesorios,2,28000,0,Cali,online
+2026-03-18,Jean clásico,Ropa,1,71200,20,Bogotá,marketplace
+2026-03-27,Sandalias,Calzado,1,49600,20,Cali,tienda_fisica
+2025-09-01,Medias pack x3,Accesorios,1,18000,0,Medellín,tienda_fisica
+2026-02-19,Mochila urbana,Accesorios,2,78000,0,Cali,marketplace
+2025-11-07,Sandalias,Calzado,1,62000,0,Bogotá,tienda_fisica
+2025-08-18,Jean clásico,Ropa,1,89000,0,Cali,online
+2025-10-25,Tenis running,Calzado,1,145000,0,Bogotá,online
+2025-09-23,Camiseta básica,Ropa,2,31500,10,Turbo,online
+2025-10-17,Medias pack x3,Accesorios,1,14400,20,Bogotá,tienda_fisica
+2026-03-26,Jean clásico,Ropa,1,89000,0,Cali,marketplace
+2025-11-08,Tenis running,Calzado,2,145000,0,Medellín,online
+2026-04-06,Mochila urbana,Accesorios,1,78000,0,Cali,online
+2025-09-19,Tenis running,Calzado,1,116000,20,Turbo,online
+2025-08-04,Sandalias,Calzado,1,62000,0,Cali,online
+2025-09-27,Camiseta básica,Ropa,3,31500,10,Cali,online
+2025-08-22,Tenis running,Calzado,1,145000,0,Cali,marketplace
+2025-09-30,Medias pack x3,Accesorios,1,18000,0,Barranquilla,marketplace
+2025-12-30,Chaqueta impermeable,Ropa,1,117600,30,Barranquilla,marketplace
+2025-11-27,Gorra,Accesorios,1,28000,0,Barranquilla,marketplace
+2025-11-29,Medias pack x3,Accesorios,1,18000,0,Medellín,tienda_fisica
+2025-12-07,Mochila urbana,Accesorios,1,70200,10,Medellín,marketplace
+2026-06-14,Gorra,Accesorios,4,25200,10,Bogotá,online
+2026-05-30,Mochila urbana,Accesorios,3,54600,30,Turbo,tienda_fisica
+2026-01-09,Chaqueta impermeable,Ropa,2,168000,0,Medellín,online
+2025-09-24,Chaqueta impermeable,Ropa,1,168000,0,Cali,online
+2026-05-20,Sandalias,Calzado,1,49600,20,Medellín,marketplace
+2026-02-01,Camiseta básica,Ropa,2,24500,30,Cali,online
+2026-05-22,Camiseta básica,Ropa,1,35000,0,Cali,online
+2026-05-09,Chaqueta impermeable,Ropa,2,168000,0,Bogotá,online
+2026-01-23,Mochila urbana,Accesorios,2,70200,10,Medellín,tienda_fisica
+2025-12-10,Camiseta básica,Ropa,1,35000,0,Bogotá,online
+2026-01-29,Jean clásico,Ropa,1,89000,0,Cali,tienda_fisica
+2025-09-06,Tenis running,Calzado,2,145000,0,Turbo,tienda_fisica
+2026-01-14,Chaqueta impermeable,Ropa,3,151200,10,Turbo,marketplace
+2025-09-01,Sandalias,Calzado,1,62000,0,Turbo,tienda_fisica
+2026-04-11,Jean clásico,Ropa,2,89000,0,Turbo,tienda_fisica
+2025-08-07,Sandalias,Calzado,2,62000,0,Bogotá,marketplace
+2025-10-17,Chaqueta impermeable,Ropa,2,134400,20,Barranquilla,tienda_fisica
+2026-04-30,Jean clásico,Ropa,2,80100,10,Bogotá,online
+2026-03-25,Gorra,Accesorios,4,28000,0,Barranquilla,marketplace
+2026-05-14,Jean clásico,Ropa,2,89000,0,Medellín,online
+2025-10-26,Tenis running,Calzado,1,145000,0,Cali,marketplace
+2026-06-23,Tenis running,Calzado,4,145000,0,Cali,online
+2025-11-20,Gorra,Accesorios,3,28000,0,Barranquilla,online
+2025-08-06,Jean clásico,Ropa,1,89000,0,Cali,online
+2025-10-28,Camiseta básica,Ropa,1,35000,0,Bogotá,online
+2025-10-01,Tenis running,Calzado,1,145000,0,Turbo,online
+2026-05-17,Medias pack x3,Accesorios,1,18000,0,Turbo,online
+2025-08-04,Tenis running,Calzado,1,130500,10,Cali,online
+2026-06-09,Gorra,Accesorios,3,28000,0,Turbo,tienda_fisica
+2026-03-31,Tenis running,Calzado,1,145000,0,Medellín,marketplace
+2025-11-09,Tenis running,Calzado,1,145000,0,Barranquilla,online
+2026-01-16,Medias pack x3,Accesorios,1,12600,30,Bogotá,tienda_fisica
+2026-04-24,Mochila urbana,Accesorios,1,62400,20,Turbo,marketplace
+2025-08-18,Tenis running,Calzado,2,145000,0,Bogotá,online
+2025-11-26,Medias pack x3,Accesorios,1,16200,10,Barranquilla,tienda_fisica
+2026-03-22,Medias pack x3,Accesorios,1,12600,30,Cali,online
+2025-12-24,Gorra,Accesorios,1,28000,0,Medellín,tienda_fisica
+2026-01-02,Mochila urbana,Accesorios,1,78000,0,Turbo,online
+2026-05-28,Sandalias,Calzado,1,62000,0,Cali,online
+2025-08-10,Mochila urbana,Accesorios,1,54600,30,Turbo,online
+2025-10-31,Camiseta básica,Ropa,1,35000,0,Medellín,marketplace
+2025-08-05,Medias pack x3,Accesorios,1,18000,0,Barranquilla,marketplace
+2026-03-06,Mochila urbana,Accesorios,4,78000,0,Bogotá,tienda_fisica
+2025-09-08,Camiseta básica,Ropa,1,35000,0,Barranquilla,tienda_fisica
+2026-04-26,Mochila urbana,Accesorios,1,78000,0,Medellín,marketplace
+2026-04-04,Tenis running,Calzado,2,116000,20,Cali,marketplace
+2025-11-25,Tenis running,Calzado,1,116000,20,Medellín,tienda_fisica
+2026-03-28,Medias pack x3,Accesorios,1,18000,0,Cali,online
+2026-06-07,Chaqueta impermeable,Ropa,1,151200,10,Turbo,marketplace
+2025-09-16,Jean clásico,Ropa,3,80100,10,Bogotá,marketplace
+2026-04-22,Sandalias,Calzado,1,43400,30,Bogotá,tienda_fisica
+2026-03-23,Camiseta básica,Ropa,2,35000,0,Medellín,marketplace
+2026-05-27,Mochila urbana,Accesorios,1,62400,20,Barranquilla,online
+2026-05-28,Mochila urbana,Accesorios,1,70200,10,Cali,tienda_fisica
+2026-02-13,Jean clásico,Ropa,1,89000,0,Cali,online
+2026-05-01,Medias pack x3,Accesorios,3,12600,30,Turbo,online
+2026-03-04,Chaqueta impermeable,Ropa,1,151200,10,Barranquilla,marketplace
+2025-12-15,Jean clásico,Ropa,3,80100,10,Turbo,online
+2026-01-19,Chaqueta impermeable,Ropa,2,168000,0,Medellín,marketplace
+2025-09-03,Gorra,Accesorios,1,28000,0,Turbo,online
+2026-04-30,Mochila urbana,Accesorios,1,54600,30,Turbo,online
+2025-10-30,Camiseta básica,Ropa,1,35000,0,Bogotá,tienda_fisica
+2026-01-06,Gorra,Accesorios,3,25200,10,Barranquilla,online
+2026-01-12,Chaqueta impermeable,Ropa,4,168000,0,Medellín,marketplace
+2026-01-24,Mochila urbana,Accesorios,1,62400,20,Cali,online
+2026-03-11,Sandalias,Calzado,2,62000,0,Turbo,marketplace
+2025-12-13,Jean clásico,Ropa,2,80100,10,Medellín,online
+2025-10-01,Tenis running,Calzado,2,145000,0,Barranquilla,online
+2025-09-14,Gorra,Accesorios,1,28000,0,Medellín,tienda_fisica
+2026-04-17,Chaqueta impermeable,Ropa,1,151200,10,Turbo,tienda_fisica
+2025-08-18,Sandalias,Calzado,1,55800,10,Bogotá,marketplace
+2026-06-22,Medias pack x3,Accesorios,1,18000,0,Turbo,online
+2025-11-27,Jean clásico,Ropa,1,89000,0,Cali,online
+2025-12-05,Medias pack x3,Accesorios,2,18000,0,Bogotá,online
+2025-09-19,Camiseta básica,Ropa,2,35000,0,Cali,online
+2026-02-09,Chaqueta impermeable,Ropa,1,151200,10,Turbo,online
+2025-09-25,Mochila urbana,Accesorios,1,78000,0,Cali,marketplace
+2026-05-01,Sandalias,Calzado,3,62000,0,Turbo,online
+2026-02-02,Tenis running,Calzado,2,145000,0,Medellín,marketplace
+2025-10-14,Mochila urbana,Accesorios,2,78000,0,Bogotá,tienda_fisica
+2026-02-16,Sandalias,Calzado,1,43400,30,Bogotá,online
+2026-01-28,Mochila urbana,Accesorios,1,78000,0,Turbo,online
+2025-08-31,Gorra,Accesorios,2,28000,0,Barranquilla,marketplace
+2025-11-20,Tenis running,Calzado,1,101500,30,Bogotá,online
+2025-09-11,Gorra,Accesorios,2,25200,10,Barranquilla,marketplace
+2026-05-08,Tenis running,Calzado,1,130500,10,Turbo,tienda_fisica
+2025-08-18,Gorra,Accesorios,1,22400,20,Cali,online
+2025-08-29,Camiseta básica,Ropa,1,35000,0,Turbo,online
+2025-09-29,Jean clásico,Ropa,1,80100,10,Medellín,online
+2026-06-27,Mochila urbana,Accesorios,1,78000,0,Turbo,online
+2025-11-20,Sandalias,Calzado,3,55800,10,Turbo,marketplace
+2026-04-15,Jean clásico,Ropa,2,89000,0,Cali,tienda_fisica
+2026-05-25,Gorra,Accesorios,2,28000,0,Cali,online
+2026-03-01,Mochila urbana,Accesorios,4,78000,0,Bogotá,tienda_fisica
+2025-11-05,Gorra,Accesorios,2,28000,0,Cali,online
+2025-09-19,Tenis running,Calzado,1,145000,0,Cali,online
+2025-11-29,Camiseta básica,Ropa,1,35000,0,Turbo,tienda_fisica
+2025-12-08,Medias pack x3,Accesorios,1,14400,20,Turbo,online
+2026-06-23,Tenis running,Calzado,1,130500,10,Cali,tienda_fisica
+2026-03-30,Medias pack x3,Accesorios,2,18000,0,Medellín,online
+2026-06-19,Jean clásico,Ropa,2,89000,0,Barranquilla,online
+2026-06-12,Mochila urbana,Accesorios,1,78000,0,Bogotá,online
+2025-09-07,Tenis running,Calzado,2,145000,0,Cali,marketplace
+2026-03-23,Mochila urbana,Accesorios,1,78000,0,Cali,online
+2025-08-19,Sandalias,Calzado,1,43400,30,Bogotá,marketplace
+2025-10-01,Gorra,Accesorios,1,28000,0,Barranquilla,tienda_fisica
+2026-05-11,Mochila urbana,Accesorios,4,78000,0,Barranquilla,tienda_fisica
+2025-11-18,Gorra,Accesorios,1,28000,0,Bogotá,online
+2026-04-12,Jean clásico,Ropa,2,89000,0,Cali,online
+2026-04-05,Medias pack x3,Accesorios,1,18000,0,Turbo,tienda_fisica
+2025-09-18,Camiseta básica,Ropa,1,35000,0,Cali,online
+2026-01-07,Mochila urbana,Accesorios,1,70200,10,Bogotá,marketplace
+2026-02-10,Mochila urbana,Accesorios,1,78000,0,Cali,marketplace
+2026-03-16,Camiseta básica,Ropa,1,35000,0,Barranquilla,online
+2026-05-04,Jean clásico,Ropa,1,89000,0,Barranquilla,marketplace
+2025-08-22,Tenis running,Calzado,2,101500,30,Turbo,tienda_fisica
+2026-02-09,Sandalias,Calzado,1,62000,0,Bogotá,online
+2025-08-03,Tenis running,Calzado,1,145000,0,Turbo,marketplace
+2025-08-09,Sandalias,Calzado,3,62000,0,Bogotá,online
+2026-02-15,Chaqueta impermeable,Ropa,1,168000,0,Bogotá,tienda_fisica
+2026-03-04,Medias pack x3,Accesorios,1,18000,0,Medellín,online
+2026-01-02,Jean clásico,Ropa,2,71200,20,Cali,marketplace
+2025-12-07,Mochila urbana,Accesorios,1,78000,0,Medellín,marketplace
+2026-05-05,Gorra,Accesorios,1,25200,10,Bogotá,tienda_fisica
+2026-03-03,Camiseta básica,Ropa,2,31500,10,Turbo,online
+2025-08-28,Mochila urbana,Accesorios,1,70200,10,Turbo,online
+2026-05-21,Jean clásico,Ropa,1,71200,20,Cali,tienda_fisica
+2026-05-11,Sandalias,Calzado,3,62000,0,Barranquilla,tienda_fisica
+2026-05-21,Medias pack x3,Accesorios,1,12600,30,Medellín,tienda_fisica
+2025-09-28,Camiseta básica,Ropa,2,35000,0,Turbo,marketplace
+2026-04-23,Medias pack x3,Accesorios,1,16200,10,Turbo,tienda_fisica
+2025-09-24,Mochila urbana,Accesorios,1,78000,0,Medellín,marketplace
+2026-01-12,Tenis running,Calzado,1,116000,20,Turbo,online
+2026-03-02,Sandalias,Calzado,1,62000,0,Barranquilla,tienda_fisica
+2025-09-07,Mochila urbana,Accesorios,4,78000,0,Medellín,tienda_fisica
+2025-10-07,Camiseta básica,Ropa,1,28000,20,Bogotá,online
+2025-11-20,Chaqueta impermeable,Ropa,1,151200,10,Cali,online
+2026-04-13,Chaqueta impermeable,Ropa,3,134400,20,Bogotá,online
+2025-11-29,Tenis running,Calzado,1,145000,0,Medellín,online
+2025-12-18,Sandalias,Calzado,1,62000,0,Turbo,online
+2026-06-13,Tenis running,Calzado,1,116000,20,Bogotá,online
+2025-11-21,Mochila urbana,Accesorios,1,54600,30,Medellín,online
+2026-03-23,Sandalias,Calzado,2,55800,10,Bogotá,marketplace
+2026-03-04,Chaqueta impermeable,Ropa,3,134400,20,Bogotá,online
+2025-08-06,Sandalias,Calzado,1,62000,0,Cali,tienda_fisica
+2026-04-04,Mochila urbana,Accesorios,1,62400,20,Cali,online
+2026-05-02,Gorra,Accesorios,1,28000,0,Medellín,online
+2026-05-25,Sandalias,Calzado,1,62000,0,Cali,online
+2026-05-13,Tenis running,Calzado,1,130500,10,Bogotá,marketplace
+2026-05-13,Jean clásico,Ropa,3,80100,10,Turbo,marketplace
+2025-09-10,Jean clásico,Ropa,1,71200,20,Barranquilla,online
+2026-03-02,Camiseta básica,Ropa,1,35000,0,Cali,online
+2026-04-25,Gorra,Accesorios,1,28000,0,Bogotá,online
+2026-06-14,Mochila urbana,Accesorios,1,62400,20,Barranquilla,online
+2026-01-01,Sandalias,Calzado,2,55800,10,Bogotá,online
+2025-08-03,Chaqueta impermeable,Ropa,1,168000,0,Medellín,marketplace
+2025-08-09,Chaqueta impermeable,Ropa,1,168000,0,Cali,online
+2025-09-26,Mochila urbana,Accesorios,2,78000,0,Bogotá,marketplace
+2025-10-07,Sandalias,Calzado,1,62000,0,Barranquilla,online
+2025-08-11,Chaqueta impermeable,Ropa,1,168000,0,Turbo,marketplace
+2026-03-09,Gorra,Accesorios,1,28000,0,Cali,tienda_fisica
+2026-04-20,Camiseta básica,Ropa,1,35000,0,Turbo,online
+2025-10-24,Chaqueta impermeable,Ropa,2,168000,0,Medellín,online
+2025-09-24,Chaqueta impermeable,Ropa,3,168000,0,Bogotá,online
+2026-05-03,Gorra,Accesorios,3,25200,10,Bogotá,marketplace
+2026-02-05,Camiseta básica,Ropa,1,35000,0,Barranquilla,tienda_fisica
+2025-12-13,Tenis running,Calzado,2,145000,0,Bogotá,online
+2025-11-07,Chaqueta impermeable,Ropa,3,168000,0,Cali,marketplace
+2026-01-08,Sandalias,Calzado,1,62000,0,Bogotá,online
+2026-05-24,Chaqueta impermeable,Ropa,3,134400,20,Bogotá,online
+2025-12-22,Camiseta básica,Ropa,2,28000,20,Medellín,online
+2025-11-18,Medias pack x3,Accesorios,1,18000,0,Turbo,tienda_fisica
+2026-05-30,Mochila urbana,Accesorios,2,78000,0,Medellín,online
+2026-06-24,Medias pack x3,Accesorios,2,18000,0,Bogotá,marketplace
+2025-12-03,Medias pack x3,Accesorios,1,16200,10,Medellín,tienda_fisica
+2026-06-23,Chaqueta impermeable,Ropa,1,168000,0,Cali,tienda_fisica
+2025-11-18,Chaqueta impermeable,Ropa,1,134400,20,Cali,tienda_fisica
+2026-06-21,Jean clásico,Ropa,2,62300,30,Turbo,marketplace
+2026-01-02,Camiseta básica,Ropa,1,35000,0,Turbo,marketplace
+2026-01-09,Chaqueta impermeable,Ropa,2,117600,30,Barranquilla,online
+2026-05-05,Sandalias,Calzado,1,62000,0,Barranquilla,marketplace
+2026-05-15,Gorra,Accesorios,1,19600,30,Medellín,online
+2026-01-26,Chaqueta impermeable,Ropa,4,168000,0,Barranquilla,online
+2026-02-28,Jean clásico,Ropa,1,89000,0,Turbo,online
+2025-10-24,Sandalias,Calzado,1,62000,0,Turbo,marketplace
+2025-11-30,Jean clásico,Ropa,1,80100,10,Turbo,online
+2025-08-06,Gorra,Accesorios,1,28000,0,Barranquilla,tienda_fisica
+2025-08-12,Chaqueta impermeable,Ropa,2,168000,0,Barranquilla,marketplace
+2026-05-15,Gorra,Accesorios,1,22400,20,Bogotá,tienda_fisica
+2026-01-11,Mochila urbana,Accesorios,1,54600,30,Bogotá,online
+2025-11-08,Gorra,Accesorios,1,28000,0,Barranquilla,online
+2025-09-09,Mochila urbana,Accesorios,1,78000,0,Cali,online
+2025-09-22,Chaqueta impermeable,Ropa,2,117600,30,Bogotá,online
+2025-11-04,Sandalias,Calzado,2,43400,30,Medellín,tienda_fisica
+2026-01-21,Gorra,Accesorios,1,28000,0,Cali,tienda_fisica
